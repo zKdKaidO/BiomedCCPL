@@ -571,13 +571,17 @@ class CustomCLIP(nn.Module):
         They do not depend on the image outside MODE "text"/"text_agnostic",
         so evaluation encodes the prompts once instead of once per batch. The
         cache is keyed on the prompt tensor and its in-place version counter,
-        so optimizer steps and load_state_dict invalidate it.
+        so optimizer steps and load_state_dict invalidate it, and on the
+        class-name token buffers, so a different class set does too.
         """
         if self.training:
             self._text_cache = None
             return self._encode_text(self.ctx_causal)
         ctx = self.ctx_causal
-        key = (ctx.data_ptr(), ctx._version, ctx.device, ctx.dtype)
+        class_buffers = (self.prefix, self.suffix, self.l_tokenized_prompts)
+        key = (ctx.data_ptr(), ctx._version, ctx.device, ctx.dtype) + tuple(
+            (t.data_ptr(), t._version, tuple(t.shape)) for t in class_buffers
+        )
         if self._text_cache is None or self._text_cache[0] != key:
             with torch.no_grad():
                 self._text_cache = (key, self._encode_text(ctx))

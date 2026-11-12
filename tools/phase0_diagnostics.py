@@ -9,7 +9,8 @@ four times through VGAPProbe:
 and reports their accuracies, the relative logit change of (b) and (c)
 against (a), and the class-specificity of each cross-attention module (mean
 pairwise Jensen-Shannon divergence between the classes' attention over the
-prototypes). Takes the same arguments as an evaluation run of train.py:
+prototypes). The relative logit change is |s_a - s_b|_1 / |s_a|_1 over the
+classes, averaged over test images. Takes the same arguments as an evaluation run of train.py:
 
 $ python tools/phase0_diagnostics.py \\
     --root /path/to/data \\
@@ -19,7 +20,8 @@ $ python tools/phase0_diagnostics.py \\
     DATASET.NAME BTMRI DATASET.NUM_SHOTS 16
 
 Results go to results/phase0/<dataset>_k<K>_seed<s>.json (with a _base or _new
-suffix for base-to-novel) unless --out is set.
+suffix for base-to-novel) unless --out is set. The run log goes to
+results/phase0/logs unless --output-dir is set.
 """
 
 import json
@@ -50,6 +52,16 @@ def pairwise_js_divergence(probs):
     n_cls = probs.shape[-2]
     upper = torch.triu(torch.ones(n_cls, n_cls, dtype=torch.bool), diagonal=1)
     return js[..., upper].mean(-1)
+
+
+def relative_logit_change(logits, reference):
+    """Per-image |logits - reference|_1 / |reference|_1 over the classes, (B,).
+
+    Normalizing by the whole logit vector rather than each logit keeps a
+    class whose logit is near 0 from dominating the mean.
+    """
+    change = (logits - reference).abs().sum(-1)
+    return change / reference.abs().sum(-1).clamp_min(1e-12)
 
 
 def _probes(crosslayers):
@@ -86,8 +98,7 @@ def run_phase0(model, batches):
                 correct[name] += (logits[name].argmax(-1) == label).sum().item()
             full = logits["full"]
             for name in rel_change:
-                change = (logits[name] - full).abs() / full.abs().clamp_min(1e-12)
-                rel_change[name] += change.mean(-1).sum().item()
+                rel_change[name] += relative_logit_change(logits[name], full).sum().item()
             for (branch, layer), attn in probes["full"].attn.items():
                 key = f"{branch}_L{layer}"
                 js = pairwise_js_divergence(attn).sum().item()
@@ -115,6 +126,9 @@ def main():
     parser = train.build_parser()
     parser.add_argument("--out", default="", help="output JSON path")
     args = parser.parse_args()
+    if not args.output_dir:
+        # Dassl's default (./output) is the root of the experiment outputs.
+        args.output_dir = osp.join(REPO_ROOT, "results", "phase0", "logs")
     trainer = train.prepare_trainer(args)
     trainer.load_model(args.model_dir, epoch=args.load_epoch)
 

@@ -81,6 +81,29 @@ def test_base_to_novel_passes_mode_to_training_and_evaluation(tmp_path):
     assert option(novel, "--output-dir") == "output/base_to_novel/image/BTMRI/novel/seed1"
 
 
+
+def test_rerun_moves_old_log_aside(tmp_path):
+    """parse_test_res.py reads log.txt only, and Dassl does not overwrite it."""
+    out_root = tmp_path / "out"
+    seed_dirs = [out_root / "few_shot" / "text" / "BTMRI" / "16shot" / "seed1"]
+    seed_dirs += [out_root / "base_to_novel" / "text" / "BTMRI" / s / "seed1"
+                  for s in ("base", "novel")]
+    for seed_dir in seed_dirs:
+        seed_dir.mkdir(parents=True)
+        (seed_dir / "log.txt").write_text("stale run\n")
+
+    for script, args in (("run_few_shot.sh", ["/data", "BTMRI", "16"]),
+                         ("run_base_to_novel.sh", ["/data", "BTMRI"])):
+        (tmp_path / script).mkdir()
+        result, calls = run_script(tmp_path / script, script, args,
+                                   OUTPUT_ROOT=str(out_root))
+        assert result.returncode == 0, result.stderr
+        assert option(calls[0], "--output-dir").startswith(str(out_root))
+    for seed_dir in seed_dirs:
+        assert not (seed_dir / "log.txt").exists()
+        old = list(seed_dir.glob("log.txt.old-*"))
+        assert len(old) == 1 and old[0].read_text() == "stale run\n"
+
 @pytest.mark.parametrize("args", [["/data", "BTMRI", "3"], ["/data", "Nope", "16"]])
 def test_few_shot_rejects_bad_arguments(tmp_path, args):
     result, calls = run_script(tmp_path, "run_few_shot.sh", args)

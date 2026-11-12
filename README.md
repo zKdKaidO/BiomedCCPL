@@ -147,7 +147,7 @@ VGAP_MODE=image RUN_TAG=r2_lr10 bash scripts/run_few_shot.sh /path/to/data BTMRI
 VGAP_MODE=text_agnostic bash scripts/run_few_shot.sh /path/to/data BTMRI 16 0  # R4: shared VGAP query
 ```
 
-Set a distinct `RUN_TAG` whenever two runs share a mode, or the second overwrites the first. `run_base_to_novel.sh` works the same way and applies the mode and overrides to both the base training and the novel evaluation.
+Set a distinct `RUN_TAG` whenever two runs share a mode, or the second overwrites the first. Rerunning into an existing seed folder moves its old `log.txt` to `log.txt.old-<time>`, so the summary reads the new run. `OUTPUT_ROOT` (default `output`) changes the top-level output folder. `run_base_to_novel.sh` works the same way and applies the mode and overrides to both the base training and the novel evaluation.
 
 In `MODE image` each training run also writes `readout_attention.pt` to its output folder: the prototype maps (14×14 patch grid) and readout attention for 20 fixed test images, with labels, predictions and the final gate β. Outside `MODE text`/`text_agnostic`, evaluation encodes the class prompts once and reuses them for every batch.
 

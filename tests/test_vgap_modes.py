@@ -582,6 +582,31 @@ def test_eval_text_features_cached(biomedclip, r2_models):
         assert model._text_cache is None
 
 
+
+def test_eval_text_cache_keyed_on_class_set(biomedclip, r2_models):
+    model = r2_models[0]
+    model.eval()
+    model._text_cache = None
+    saved = {n: getattr(model, n) for n in ("prefix", "suffix", "l_tokenized_prompts")}
+    try:
+        with torch.no_grad():
+            model(images(1))
+            # Another class set, e.g. base -> novel, has new class-name buffers.
+            for name in ("prefix", "suffix"):
+                setattr(model, name, saved[name].flip(0).clone())
+            model.l_tokenized_prompts = saved["l_tokenized_prompts"].flip(0).clone()
+            with count_text_sequences(biomedclip) as sizes:
+                model(images(1))
+            assert sizes == [len(CLASSNAMES)]
+            torch.testing.assert_close(
+                model._text_cache[1], model._encode_text(model.ctx_causal),
+                rtol=0, atol=0,
+            )
+    finally:
+        for name, value in saved.items():
+            setattr(model, name, value)
+        model._text_cache = None
+
 def test_text_mode_is_not_cached(biomedclip, models):
     _, text_model = models
     text_model.eval()

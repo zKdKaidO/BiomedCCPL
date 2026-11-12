@@ -7,7 +7,11 @@ import torch
 
 from conftest import CLASSNAMES, load_original_module, make_cfg
 from test_vgap_modes import ORIGINAL_TRAINABLE, build, images
-from tools.phase0_diagnostics import pairwise_js_divergence, run_phase0
+from tools.phase0_diagnostics import (
+    pairwise_js_divergence,
+    relative_logit_change,
+    run_phase0,
+)
 
 
 @pytest.fixture(scope="module")
@@ -38,6 +42,14 @@ def test_js_divergence_bounds():
     assert pairwise_js_divergence(disjoint).item() == pytest.approx(math.log(2))
     assert pairwise_js_divergence(torch.stack([same, disjoint])).shape == (2,)
 
+
+
+def test_relative_logit_change_ignores_near_zero_logits():
+    full = torch.tensor([[10.0, -10.0, 1e-6, 20.0]])
+    changed = full + torch.tensor([[1.0, -1.0, 1.0, 1.0]])
+    # |change|_1 / |full|_1 = 4 / 40; a per-logit ratio would be ~1e6.
+    assert relative_logit_change(changed, full).tolist() == pytest.approx([0.1])
+    assert relative_logit_change(full, full).tolist() == [0.0]
 
 def test_probe_rejects_unknown_intervention():
     from trainers.biomedccpl import VGAPProbe
