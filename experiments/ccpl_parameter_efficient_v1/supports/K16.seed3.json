@@ -1,0 +1,524 @@
+{
+  "artifact_type": "btmri_ccpl_parameter_efficient_v1_support",
+  "K": 16,
+  "seed": 3,
+  "split_content_sha256": "e08dbc2a43d32c0e3760711b8533d9002c61b318c7de09dc1be2f108d2260e78",
+  "sampling": "tools.gate5_data.support_rows: class-wise random.Random(seed).sample after lexicographic per-hash representative selection on leakage-filtered Gate5 train; identical to Gate5 seed1 and multiseed seed2/3 manifests (regeneration verified)",
+  "records": [
+    {
+      "split": "train",
+      "relative_path": "glioma_tumor/image232.jpg",
+      "label": 0,
+      "class_name": "glioma tumor",
+      "file_sha256": "55947218cd0114e222494ff0d09ee04d4902ce9d116c67830cf308af874995ca",
+      "bytes": 20057
+    },
+    {
+      "split": "train",
+      "relative_path": "glioma_tumor/image906.jpg",
+      "label": 0,
+      "class_name": "glioma tumor",
+      "file_sha256": "de835642c992f0e5cb00035efd4b77bdd69eb7f332348eac0dbcbc1df3125d2e",
+      "bytes": 13936
+    },
+    {
+      "split": "train",
+      "relative_path": "glioma_tumor/image814.jpg",
+      "label": 0,
+      "class_name": "glioma tumor",
+      "file_sha256": "bf17b645d53c5febcb69c8480e1aa5a143d30bc11b06f576286d9d86f353f3ab",
+      "bytes": 20721
+    },
+    {
+      "split": "train",
+      "relative_path": "glioma_tumor/image1223.jpg",
+      "label": 0,
+      "class_name": "glioma tumor",
+      "file_sha256": "00134e6cb229a9954e090cf3a37d1a958559293a82f15779d0177d95173572d9",
+      "bytes": 18340
+    },
+    {
+      "split": "train",
+      "relative_path": "glioma_tumor/image485.jpg",
+      "label": 0,
+      "class_name": "glioma tumor",
+      "file_sha256": "a0de84c5539973c3f14570cad806b71ccbabf0192b8e8d5e902d2b07674dd011",
+      "bytes": 16027
+    },
+    {
+      "split": "train",
+      "relative_path": "glioma_tumor/image932.jpg",
+      "label": 0,
+      "class_name": "glioma tumor",
+      "file_sha256": "f7f99b037da095519f9155a04e79c96567f2c52622066d015e2022bd55bf8857",
+      "bytes": 14097
+    },
+    {
+      "split": "train",
+      "relative_path": "glioma_tumor/image681.jpg",
+      "label": 0,
+      "class_name": "glioma tumor",
+      "file_sha256": "f64ed71ff9207c4cbf29dd45688df606fc3582e7198d1708917a8ddd3f41cb29",
+      "bytes": 10244
+    },
+    {
+      "split": "train",
+      "relative_path": "glioma_tumor/image969.jpg",
+      "label": 0,
+      "class_name": "glioma tumor",
+      "file_sha256": "cbc2894dd4b323a761e525277e492758c027d3b950e056684a6f6d5ff94265c4",
+      "bytes": 13173
+    },
+    {
+      "split": "train",
+      "relative_path": "glioma_tumor/image88.jpg",
+      "label": 0,
+      "class_name": "glioma tumor",
+      "file_sha256": "056f981b02ac611e8b9a4f82ab41f27f5f39dee4ab1ed134f7735460f1251085",
+      "bytes": 11704
+    },
+    {
+      "split": "train",
+      "relative_path": "glioma_tumor/image1117.jpg",
+      "label": 0,
+      "class_name": "glioma tumor",
+      "file_sha256": "042e14063a5435fb6fe49e5b60065e2df07bc41c7b1cdb84352884580b2f078f",
+      "bytes": 13970
+    },
+    {
+      "split": "train",
+      "relative_path": "glioma_tumor/image934.jpg",
+      "label": 0,
+      "class_name": "glioma tumor",
+      "file_sha256": "95bb0262b86a519c610a5a61986f2d6aff2c8ff7d62d0e30b0df92ca9973d0b3",
+      "bytes": 15361
+    },
+    {
+      "split": "train",
+      "relative_path": "glioma_tumor/image101.jpg",
+      "label": 0,
+      "class_name": "glioma tumor",
+      "file_sha256": "95236095aa118c0ef392cc55e4c0124d203cc5d99fa80cbd904237d69f4b7c39",
+      "bytes": 16930
+    },
+    {
+      "split": "train",
+      "relative_path": "glioma_tumor/image670.jpg",
+      "label": 0,
+      "class_name": "glioma tumor",
+      "file_sha256": "d2c34698a8a9fc89ce772be320960506c69461c9b85c85f97c598f01ae01ca5a",
+      "bytes": 22379
+    },
+    {
+      "split": "train",
+      "relative_path": "glioma_tumor/image266.jpg",
+      "label": 0,
+      "class_name": "glioma tumor",
+      "file_sha256": "2b758396564ad8114bc9b0f21617e9c25f6ea60d82d4ae1c6d9cd4044058309f",
+      "bytes": 17858
+    },
+    {
+      "split": "train",
+      "relative_path": "glioma_tumor/image829.jpg",
+      "label": 0,
+      "class_name": "glioma tumor",
+      "file_sha256": "c26a18195da2f33fa6375c887873933e8114c186a8d3888254c4365a5abe6f17",
+      "bytes": 15890
+    },
+    {
+      "split": "train",
+      "relative_path": "glioma_tumor/image227.jpg",
+      "label": 0,
+      "class_name": "glioma tumor",
+      "file_sha256": "3b899b5f7d67123dd4309243a31e88f0fd3b6fed839e69a8b5680540c539a89f",
+      "bytes": 17480
+    },
+    {
+      "split": "train",
+      "relative_path": "meningioma_tumor/image159.jpg",
+      "label": 1,
+      "class_name": "meningioma tumor",
+      "file_sha256": "77f6d22c57b42560f18b18620e35980390cff6650d400bb662c430516c4c0762",
+      "bytes": 17398
+    },
+    {
+      "split": "train",
+      "relative_path": "meningioma_tumor/image77.jpg",
+      "label": 1,
+      "class_name": "meningioma tumor",
+      "file_sha256": "6d03529a4957ca6f32a661fbd38b868e1a240199eb8c279a818afbee2b537426",
+      "bytes": 17515
+    },
+    {
+      "split": "train",
+      "relative_path": "meningioma_tumor/image91.jpg",
+      "label": 1,
+      "class_name": "meningioma tumor",
+      "file_sha256": "d0e22dd9941ca055188507e845b17507fa9f082f7945b80cc2fe1a32118ebf70",
+      "bytes": 17662
+    },
+    {
+      "split": "train",
+      "relative_path": "meningioma_tumor/image931.jpg",
+      "label": 1,
+      "class_name": "meningioma tumor",
+      "file_sha256": "adaaa17741721df38f2e6567c5a7a00f20c6073ca34c95d218086193faf663f9",
+      "bytes": 15515
+    },
+    {
+      "split": "train",
+      "relative_path": "meningioma_tumor/image779.jpg",
+      "label": 1,
+      "class_name": "meningioma tumor",
+      "file_sha256": "96be35213a1f6682d9ecdf217b55e6c1183eb13cae2f8ac1c31751f5b76a19ca",
+      "bytes": 15741
+    },
+    {
+      "split": "train",
+      "relative_path": "meningioma_tumor/image613.jpg",
+      "label": 1,
+      "class_name": "meningioma tumor",
+      "file_sha256": "d7a68193e8905812c43787f230c77df8095d5ae550ec60cb9ae32e4b018a04f1",
+      "bytes": 16385
+    },
+    {
+      "split": "train",
+      "relative_path": "meningioma_tumor/image1280.jpg",
+      "label": 1,
+      "class_name": "meningioma tumor",
+      "file_sha256": "f94b6539e7f45039bdc532034432bbb19406ba7426716e8337bf4fb4b6a8215a",
+      "bytes": 18171
+    },
+    {
+      "split": "train",
+      "relative_path": "meningioma_tumor/image245.jpg",
+      "label": 1,
+      "class_name": "meningioma tumor",
+      "file_sha256": "a970a1d4ed55d5116a69e8a0f344a0706b1112d5be1930e9114876bf1a762b27",
+      "bytes": 11058
+    },
+    {
+      "split": "train",
+      "relative_path": "meningioma_tumor/image1287.jpg",
+      "label": 1,
+      "class_name": "meningioma tumor",
+      "file_sha256": "1c31e09f4efebcd5f4290247e49c4dbc0f76ca15482437e710cbf83157c55bc4",
+      "bytes": 17932
+    },
+    {
+      "split": "train",
+      "relative_path": "meningioma_tumor/image866.jpg",
+      "label": 1,
+      "class_name": "meningioma tumor",
+      "file_sha256": "3e6d7d4e055cb8ee8221eaf348d503981017a6afce8f26f2036f3f793ba8f4ab",
+      "bytes": 15035
+    },
+    {
+      "split": "train",
+      "relative_path": "meningioma_tumor/image593.jpg",
+      "label": 1,
+      "class_name": "meningioma tumor",
+      "file_sha256": "bf1465533c3dfeae982170b02d4a45ba891bb68452936e311f2caedfad914ba5",
+      "bytes": 19915
+    },
+    {
+      "split": "train",
+      "relative_path": "meningioma_tumor/image102.jpg",
+      "label": 1,
+      "class_name": "meningioma tumor",
+      "file_sha256": "9716f92ae5ff93ce2f50fa8b16853e8bc1e4067da73bff06bd98cb4ca6893aa0",
+      "bytes": 22160
+    },
+    {
+      "split": "train",
+      "relative_path": "meningioma_tumor/image112.jpg",
+      "label": 1,
+      "class_name": "meningioma tumor",
+      "file_sha256": "3ae02b3f87bb4bbdf273e3bf267c693edfb9235ac7d8b7b75fbbdd31d88dbae2",
+      "bytes": 19912
+    },
+    {
+      "split": "train",
+      "relative_path": "meningioma_tumor/image13.jpg",
+      "label": 1,
+      "class_name": "meningioma tumor",
+      "file_sha256": "973422735f96b7168984d547da4f18f6fb2f50f8e1fe6b486cb2b048adf58c3c",
+      "bytes": 13205
+    },
+    {
+      "split": "train",
+      "relative_path": "meningioma_tumor/image1077.jpg",
+      "label": 1,
+      "class_name": "meningioma tumor",
+      "file_sha256": "b0b7b68fa2cf2b9689708d4e03e422e48b47ffddcc9a9b41ac96e36c55be39a3",
+      "bytes": 16471
+    },
+    {
+      "split": "train",
+      "relative_path": "meningioma_tumor/image405.jpg",
+      "label": 1,
+      "class_name": "meningioma tumor",
+      "file_sha256": "60b1c7ab690b8c08621a849776f3566846bc642bd5fc04ebbdbf1305041f12c2",
+      "bytes": 18929
+    },
+    {
+      "split": "train",
+      "relative_path": "pituitary_tumor/image1041.jpg",
+      "label": 2,
+      "class_name": "pituitary tumor",
+      "file_sha256": "aa4bb2923be084bd0f423241276881c128e3f58e42ede592f771e5b32d9d2cd8",
+      "bytes": 23584
+    },
+    {
+      "split": "train",
+      "relative_path": "pituitary_tumor/image155.jpg",
+      "label": 2,
+      "class_name": "pituitary tumor",
+      "file_sha256": "c571ced86d6f6f9084331b56252bd4b912055025c7e614b3d81acd6e271e3b79",
+      "bytes": 23362
+    },
+    {
+      "split": "train",
+      "relative_path": "pituitary_tumor/image55.jpg",
+      "label": 2,
+      "class_name": "pituitary tumor",
+      "file_sha256": "dc922520343cafc249ca943bf8554d588bea583aba9879e90324deb124297594",
+      "bytes": 17054
+    },
+    {
+      "split": "train",
+      "relative_path": "pituitary_tumor/image783.jpg",
+      "label": 2,
+      "class_name": "pituitary tumor",
+      "file_sha256": "a1f560d39e31c3138471e9691fbc3f5d422786c70c1a67cc37716daa3d1e9db4",
+      "bytes": 26234
+    },
+    {
+      "split": "train",
+      "relative_path": "pituitary_tumor/image391.jpg",
+      "label": 2,
+      "class_name": "pituitary tumor",
+      "file_sha256": "d1176e7d2518af14cc2e5e2840caf0bc7d346a7cea415a53731828f65e0d9322",
+      "bytes": 22348
+    },
+    {
+      "split": "train",
+      "relative_path": "pituitary_tumor/image455.jpg",
+      "label": 2,
+      "class_name": "pituitary tumor",
+      "file_sha256": "edbd28619b70b7204f8d8a6805344a3afd29cd583377175f6ec7134534c3bf56",
+      "bytes": 23683
+    },
+    {
+      "split": "train",
+      "relative_path": "pituitary_tumor/image409.jpg",
+      "label": 2,
+      "class_name": "pituitary tumor",
+      "file_sha256": "554a52090f97bfc65bc4718f66764dfd21adf40db9a325e64fb0946ad05b7e12",
+      "bytes": 18982
+    },
+    {
+      "split": "train",
+      "relative_path": "pituitary_tumor/image744.jpg",
+      "label": 2,
+      "class_name": "pituitary tumor",
+      "file_sha256": "c0f9b8da493885aa191829769bec2e1ccf305b8c413405be01ed34a73fdb2ee7",
+      "bytes": 21394
+    },
+    {
+      "split": "train",
+      "relative_path": "pituitary_tumor/image492.jpg",
+      "label": 2,
+      "class_name": "pituitary tumor",
+      "file_sha256": "a16e788ebe821a92850ae217d0628c7f59b7f163b38d309befab80179753491a",
+      "bytes": 25374
+    },
+    {
+      "split": "train",
+      "relative_path": "pituitary_tumor/image123.jpg",
+      "label": 2,
+      "class_name": "pituitary tumor",
+      "file_sha256": "c561af67b9d2f3d9612b58c8ff01de278ec376e09c19464821f97db5a67efd88",
+      "bytes": 15917
+    },
+    {
+      "split": "train",
+      "relative_path": "pituitary_tumor/image351.jpg",
+      "label": 2,
+      "class_name": "pituitary tumor",
+      "file_sha256": "d5f9eba0f08f77f9ff87fa6e01d65ad4fd1625e87d19d8083e2e04e5da59b07b",
+      "bytes": 24392
+    },
+    {
+      "split": "train",
+      "relative_path": "pituitary_tumor/image1170.jpg",
+      "label": 2,
+      "class_name": "pituitary tumor",
+      "file_sha256": "110ad1f52c2c82224f36c1e472f4b4c6d95fe0a794687e4a130efc3cf93e8f8d",
+      "bytes": 22812
+    },
+    {
+      "split": "train",
+      "relative_path": "pituitary_tumor/image1048.jpg",
+      "label": 2,
+      "class_name": "pituitary tumor",
+      "file_sha256": "84d7aa3d9967bf5d22686703f30d0745643c465596ad4305f2543c73ad9547fd",
+      "bytes": 20159
+    },
+    {
+      "split": "train",
+      "relative_path": "pituitary_tumor/image1233.jpg",
+      "label": 2,
+      "class_name": "pituitary tumor",
+      "file_sha256": "1e172df4766e8af02157eec7ba6a5004ffe063df29954d38f90b0c89c1c756b4",
+      "bytes": 22995
+    },
+    {
+      "split": "train",
+      "relative_path": "pituitary_tumor/image575.jpg",
+      "label": 2,
+      "class_name": "pituitary tumor",
+      "file_sha256": "a2f215a43c35089d1e81450dbd17a4f84e63836bfb3f996df4a5abfe244e2f42",
+      "bytes": 22229
+    },
+    {
+      "split": "train",
+      "relative_path": "pituitary_tumor/image1377.jpg",
+      "label": 2,
+      "class_name": "pituitary tumor",
+      "file_sha256": "a4d94634c48893ff2a1a1168583a5a6aa90131b037479db9d77ca9d2ea685202",
+      "bytes": 22155
+    },
+    {
+      "split": "train",
+      "relative_path": "normal_brain/image1544.jpg",
+      "label": 3,
+      "class_name": "normal brain",
+      "file_sha256": "64d70416b654d6f332a37fb1a54e5eafedefdc958c74999231ab6bed3b44f9bd",
+      "bytes": 18873
+    },
+    {
+      "split": "train",
+      "relative_path": "normal_brain/image516.jpg",
+      "label": 3,
+      "class_name": "normal brain",
+      "file_sha256": "b67112b9eb46581c5bfed4cd92761c861342f55377a18d05b86070ae5772633d",
+      "bytes": 21240
+    },
+    {
+      "split": "train",
+      "relative_path": "normal_brain/image983.jpg",
+      "label": 3,
+      "class_name": "normal brain",
+      "file_sha256": "200db4ef39a10c9a59a5e2ee08bda52d25aedc8d8d5ac7b2e24c39d64508d32b",
+      "bytes": 23343
+    },
+    {
+      "split": "train",
+      "relative_path": "normal_brain/image203.jpg",
+      "label": 3,
+      "class_name": "normal brain",
+      "file_sha256": "88a627491a75bb65199a74b25ba56c7c688e691b949fdeeedb712ee7189a20f3",
+      "bytes": 24323
+    },
+    {
+      "split": "train",
+      "relative_path": "normal_brain/image483.jpg",
+      "label": 3,
+      "class_name": "normal brain",
+      "file_sha256": "a28f43ec735a516d619cce7352d1e28330d1c70c40af98dff2d91a43055c182f",
+      "bytes": 15382
+    },
+    {
+      "split": "train",
+      "relative_path": "normal_brain/image691.jpg",
+      "label": 3,
+      "class_name": "normal brain",
+      "file_sha256": "da032a284b0cc2e140fb98d78a3f0bb575d4e1f3df1b5335b6905abb45baec5f",
+      "bytes": 17977
+    },
+    {
+      "split": "train",
+      "relative_path": "normal_brain/image410.jpg",
+      "label": 3,
+      "class_name": "normal brain",
+      "file_sha256": "617b0142064550f8fbea4e2879291a39935c59530fbdce8e12cb596c55ec65b5",
+      "bytes": 38285
+    },
+    {
+      "split": "train",
+      "relative_path": "normal_brain/image853.jpg",
+      "label": 3,
+      "class_name": "normal brain",
+      "file_sha256": "f893f63b190646e40081fe3bab2af3be762e64887df414d846d4f9bc1d9f08bb",
+      "bytes": 39005
+    },
+    {
+      "split": "train",
+      "relative_path": "normal_brain/image32.jpg",
+      "label": 3,
+      "class_name": "normal brain",
+      "file_sha256": "cc0a917809201cdb3cb2f8fc1d35fbafb67c82e3f6dafc26e2cb445a64cf2a4b",
+      "bytes": 28115
+    },
+    {
+      "split": "train",
+      "relative_path": "normal_brain/image763.jpg",
+      "label": 3,
+      "class_name": "normal brain",
+      "file_sha256": "0880a90754687700377cd4914c4487e1418f9dbb6bfa7da61a7e296287e9d654",
+      "bytes": 16615
+    },
+    {
+      "split": "train",
+      "relative_path": "normal_brain/image878.jpg",
+      "label": 3,
+      "class_name": "normal brain",
+      "file_sha256": "24b6245a6a9230c700407a7c5d96089b72f6bd3e594d14724ce2d0213fafcbf4",
+      "bytes": 22474
+    },
+    {
+      "split": "train",
+      "relative_path": "normal_brain/image459.jpg",
+      "label": 3,
+      "class_name": "normal brain",
+      "file_sha256": "a4dc4ed95fd50e4a7dac0d30d235aea42361ee5394652ba9a9efbfe79f4616d5",
+      "bytes": 39466
+    },
+    {
+      "split": "train",
+      "relative_path": "normal_brain/image877.jpg",
+      "label": 3,
+      "class_name": "normal brain",
+      "file_sha256": "3564df17bd96ff4042b314e6e08d258b95bbbfc6f3ca4f65fe34199df2e1e5f3",
+      "bytes": 39269
+    },
+    {
+      "split": "train",
+      "relative_path": "normal_brain/image1487.jpg",
+      "label": 3,
+      "class_name": "normal brain",
+      "file_sha256": "7929b3994a25f6ea7d40d6a9ffefeb92f2d882624312b268938fa327f83b12e9",
+      "bytes": 27438
+    },
+    {
+      "split": "train",
+      "relative_path": "normal_brain/image28.jpg",
+      "label": 3,
+      "class_name": "normal brain",
+      "file_sha256": "eea9cd02a86a27f15c77882f18e432f979f12dd4f7cd0ffe9c37505ad9f91ab4",
+      "bytes": 14426
+    },
+    {
+      "split": "train",
+      "relative_path": "normal_brain/image1044.jpg",
+      "label": 3,
+      "class_name": "normal brain",
+      "file_sha256": "a3dfa82eb6a467ec7cf692ebf8a5547bf9e7fd7da17328efa2db371cd22abf53",
+      "bytes": 12423
+    }
+  ],
+  "unique_hashes": 64,
+  "patient_uniqueness_verified": false,
+  "content_sha256": "784904e48ff9ac62453270c80bb07b195cce0101c86db6b71c4a62b0e419b5d9"
+}

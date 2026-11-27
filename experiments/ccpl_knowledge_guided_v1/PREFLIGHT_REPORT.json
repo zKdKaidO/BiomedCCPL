@@ -1,0 +1,125 @@
+{
+  "status": "PASS",
+  "checks": {
+    "bank_provenance_and_class_map": {
+      "source": "F:\\BiomedCCPL\\research\\dual_teacher_ccpl_v1\\SELECTED_KNOWLEDGE.json",
+      "source_sha256": "c254234cfa57024165c8c852e8da4fad8f99318043a1409751da4cd0388d6974",
+      "class_map": {
+        "0": "glioma tumor",
+        "1": "meningioma tumor",
+        "2": "pituitary tumor",
+        "3": "normal brain"
+      },
+      "counts": {
+        "glioma tumor": 6,
+        "meningioma tumor": 6,
+        "pituitary tumor": 6,
+        "normal brain": 6
+      },
+      "modality": "brain MRI",
+      "cache_agreement": {
+        "min_cosine": 0.9999998807907104,
+        "mean_cosine": 1.0
+      },
+      "pass": true
+    },
+    "init_identical_to_m3_record": {
+      "pass": true,
+      "total_params": 1788288
+    },
+    "stage1_trainable_3072": {
+      "value": 3072,
+      "grounding_enabled": false,
+      "pass": true
+    },
+    "shapes": {
+      "bank": [
+        4,
+        6,
+        512
+      ],
+      "teacher_mean": [
+        4,
+        512
+      ],
+      "student_logits": [
+        1,
+        4
+      ],
+      "pass": true
+    },
+    "finite_losses": {
+      "ce": 0.0019179059891030192,
+      "sar": 5.862297985004261e-05,
+      "sccm": 0.19666603207588196,
+      "kdsp": 0.016425196081399918,
+      "pass": true
+    },
+    "nonempty_teacher_selection": {
+      "retained_min": 4.0,
+      "retained_mean": 5.5,
+      "pass": true
+    },
+    "context_gradients_from_ce_sccm_kdsp": {
+      "ce": 5.9058027267456055,
+      "sccm": 15.379464149475098,
+      "kdsp": 14.187314987182617,
+      "pass": true
+    },
+    "frozen_teacher_and_backbone": {
+      "bank_is_parameter": false,
+      "bank_requires_grad": false,
+      "bank_in_state_dict": false,
+      "backbone_trainable": 0,
+      "pass": true
+    },
+    "stage2_trainable_1785216": {
+      "value": 1785216,
+      "pass": true
+    },
+    "context_frozen_stage2": {
+      "ctx_grad_is_none": true,
+      "ctx_unchanged": true,
+      "pass": true
+    },
+    "medical_supervision_disabled_stage2": {
+      "pass": true,
+      "alpha": 0.2,
+      "alpha_is_fixed_target": true
+    },
+    "optimizer_step_budget": {
+      "K1": {
+        "total": 200,
+        "stage1": 40,
+        "stage2": 160
+      },
+      "K2": {
+        "total": 400,
+        "stage1": 80,
+        "stage2": 320
+      },
+      "K4": {
+        "total": 800,
+        "stage1": 160,
+        "stage2": 640
+      },
+      "K8": {
+        "total": 1600,
+        "stage1": 320,
+        "stage2": 1280
+      },
+      "K16": {
+        "total": 3200,
+        "stage1": 640,
+        "stage2": 2560
+      },
+      "pass": true
+    },
+    "exactly_15_m5_jobs": {
+      "pass": true
+    }
+  },
+  "historical_models_executed": 0,
+  "test_access": false,
+  "content_sha256": "ec291045298d4dae9721d69348e14aee53e0e44864d9f57aecac833660d57c3a"
+}

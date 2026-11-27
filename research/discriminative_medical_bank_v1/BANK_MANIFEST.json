@@ -1,0 +1,79 @@
+{
+ "bank": "discriminative_medical_bank_v1",
+ "dataset": "BTMRI",
+ "class_map": {
+  "0": "glioma tumor",
+  "1": "meningioma tumor",
+  "2": "pituitary tumor",
+  "3": "normal brain"
+ },
+ "class_map_source": "experiments/ccpl_parameter_efficient_v1/pe_common.py CLASSNAMES (validated against split rows)",
+ "description_counts": {
+  "glioma tumor": 6,
+  "meningioma tumor": 6,
+  "pituitary tumor": 6,
+  "normal brain": 6
+ },
+ "total_descriptions": 24,
+ "files": {
+  "SELECTED_KNOWLEDGE.json": "085a8ab9efaf42b118aeef42a0081141b956a9bbe845b3102e578de0443d6342",
+  "DIFFERENTIAL_DIAGNOSIS_MATRIX.csv": "68cc2f05266101fe8cbcdf22acbf388f0338c4d0757844bce27575eecb1c1e6a",
+  "build_bank.py": "35c0bc3cf27156698c779af11ba88cfccc5d72a3f5f4527a6e8e1a7477fb4e80",
+  "BANK_REVIEW.md": "bba30495b0e144b669cff93c4f3fe21e58e5ddb4da0e0e1e8741f9484361dac0"
+ },
+ "selected_knowledge_sha256": "085a8ab9efaf42b118aeef42a0081141b956a9bbe845b3102e578de0443d6342",
+ "reference_bank": {
+  "path": "research\\dual_teacher_ccpl_v1\\SELECTED_KNOWLEDGE.json",
+  "sha256": "c254234cfa57024165c8c852e8da4fad8f99318043a1409751da4cd0388d6974",
+  "modified": false,
+  "use": "read as a reference for strengths/weaknesses; no text copied verbatim"
+ },
+ "sources": {
+  "WATTS2014": {
+   "citation": "Watts J, Box G, Galvin A, Brotchie P, Trost N, Sutherland T. Magnetic resonance imaging of meningiomas: a pictorial review. Insights Imaging. 2014;5(1):113-122. doi:10.1007/s13244-013-0302-4",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3948902/",
+   "type": "peer-reviewed neuroradiology review (open access)"
+  },
+  "EVANSON_ENDOTEXT": {
+   "citation": "Evanson J. Radiology of the Pituitary. In: Feingold KR, et al., eds. Endotext. MDText.com; updated 2023-09-14. NCBI Bookshelf NBK279161",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK279161/",
+   "type": "Endotext chapter"
+  },
+  "RA_SYSTEMATIC": {
+   "citation": "Smithuis R, Montanera W. Systematic Approach to Brain Tumors. The Radiology Assistant (Radiological Society of the Netherlands)",
+   "url": "https://radiologyassistant.nl/neuroradiology/brain-tumor/systematic-approach",
+   "type": "authoritative radiology teaching reference"
+  },
+  "BULAKBASI2019": {
+   "citation": "Bulakbasi N, Paksoy Y. Advanced imaging in adult diffusely infiltrating low-grade gliomas. Insights Imaging. 2019;10:122. doi:10.1186/s13244-019-0793-8",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6920302/",
+   "type": "peer-reviewed neuroradiology review (open access)"
+  },
+  "STATPEARLS_SUBFALCINE": {
+   "citation": "Kostecki K, De Jesus O, Pearson-Shaver AL. Subfalcine Herniation. StatPearls. NCBI Bookshelf NBK536946",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK536946/",
+   "type": "clinical reference (StatPearls)"
+  },
+  "RMC_MASS_EFFECT": {
+   "citation": "Radiology Masterclass. Acute CT Brain tutorial - Mass effect",
+   "url": "https://www.radiologymasterclass.co.uk/tutorials/ct/ct_acute_brain/ct_brain_mass_effect",
+   "type": "radiology teaching reference (CT-based description of anatomical mass-effect signs)"
+  }
+ },
+ "generation_provenance": {
+  "author": "Claude (Anthropic), model claude-opus-5-5, authored in a Claude Code session",
+  "date": "2026-11-27",
+  "method": "differential-diagnosis-first authoring from open-access literature read in this session; no LLM API call, no sampling parameters, no image/label/metric/VAL/TEST input",
+  "clinical_expert_validation": false,
+  "GPT4": false
+ },
+ "selection_inputs_excluded": [
+  "training accuracy",
+  "historical prediction errors",
+  "VAL images/labels",
+  "TEST data"
+ ],
+ "frozen_before_training": true,
+ "frozen_utc_date": "2026-11-27",
+ "clinical_expert_validation": false
+}

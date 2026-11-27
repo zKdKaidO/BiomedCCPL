@@ -1,0 +1,11 @@
+component,expected,actual,match
+M0 (historical),14782464,14782464,True
+M1,7692288,7692288,True
+M2,1788288,1788288,True
+M2 bottleneck module (each),394368,394368,True
+M2 bottleneck modules (3),1183104,1183104,True
+Prototype learners (3),602112,602112,True
+Context,3072,3072,True
+M3 stage 1,3072,3072,True
+M3 stage 2,1785216,1785216,True
+M3 total unique adapted,1788288,1788288,True

@@ -1,0 +1,4955 @@
+{
+  "artifact_type": "m9_sampler_audit",
+  "created_utc": "2026-11-27T04:52:47.203949+00:00",
+  "status": "PASS",
+  "policy": "torch.Generator (CPU, private; never the global RNG) seeded with int(sha256('M9-CBCL|seed=<s>|epoch=<e>')[:16], 16) & (2**63-1); draws in order: per-class within-class permutation (class id ascending), group-order permutation, per-group class-order permutation",
+  "stage1": "unchanged: Dassl RandomSampler over the support set using the global torch RNG (as M8)",
+  "stage2": "K groups per epoch, one image per class per group, every image exactly once, shuffled group order and within-group class order; no oversampling/undersampling/replacement/dropping",
+  "augmentation_note": "Stage-2 images are loaded through the same Dassl DatasetWrapper/transform (random_resized_crop + normalize, global torch RNG). Because the presentation order differs from M8 and the RandomSampler no longer draws from the global RNG in Stage 2, the per-image augmentation realisations in Stage 2 differ from M8; the transform distribution is unchanged. Stage 1 order/augmentation are unchanged. No bit-identity of Stage-2 augmentation with M8 is claimed.",
+  "generic_C_checks": {
+    "C2_K3": true,
+    "C3_K5": true,
+    "C5_K2": true,
+    "C7_K4": true,
+    "unequal_counts_rejected": true,
+    "global_torch_rng_untouched": true
+  },
+  "conditions": [
+    {
+      "K": 1,
+      "seed": 1,
+      "stage2_epochs": 40,
+      "all_checks": true,
+      "distinct_epoch_orders": 20,
+      "epochs": [
+        {
+          "epoch": 11,
+          "order_sha256": "76dd7d9f7641cbc26d50f3b6e92236566076495045e3fcd849b962b75ed13ddf",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 12,
+          "order_sha256": "24d62856bfcf1370a5afefd9c5686c620ab4194469cd4b98405aa627030b7d70",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 13,
+          "order_sha256": "f2ab502754e4cc0d16febcb138fa3b33fc09f3546a27638b9f0290c1d5315ee1",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 14,
+          "order_sha256": "3869f21cd688e34ee0e14d4e2653f941b2ca6290cadb2bf9e52ac47972debe2a",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 15,
+          "order_sha256": "24d62856bfcf1370a5afefd9c5686c620ab4194469cd4b98405aa627030b7d70",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 16,
+          "order_sha256": "24d62856bfcf1370a5afefd9c5686c620ab4194469cd4b98405aa627030b7d70",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 17,
+          "order_sha256": "2ee7c5986a5701c9b1370a88221b72e224d42d1e939a7a2262cb0484378b1c4a",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 18,
+          "order_sha256": "2ba64cf272746ab4b661189ca1ef9c727956642da6390173cced63bd0de5668e",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 19,
+          "order_sha256": "f8efc975e80a21d1176c510aae71118756b9a24d5426087b01a2b908e5113547",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 20,
+          "order_sha256": "fe48d1dffd8a19aa6c22a37933126a88cd5400b381bb7e3073c83e36a50860c4",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 21,
+          "order_sha256": "24d62856bfcf1370a5afefd9c5686c620ab4194469cd4b98405aa627030b7d70",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 22,
+          "order_sha256": "88839e0a1a3804b9178eb3e990d51c4173028ec8c041ae316d123fb0d0dabc9b",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 23,
+          "order_sha256": "ef50c497fa73f3dbcc9edb853b8728a326a5fc13c8ca4ea858d4fce9174a67c2",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 24,
+          "order_sha256": "24d62856bfcf1370a5afefd9c5686c620ab4194469cd4b98405aa627030b7d70",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 25,
+          "order_sha256": "f8efc975e80a21d1176c510aae71118756b9a24d5426087b01a2b908e5113547",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 26,
+          "order_sha256": "6615d8f4cf5c571f4462b5ceae1a4df7f0f7ee2ecfa45a660e900174b27e3c00",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 27,
+          "order_sha256": "c190aed751436e6d8f4358603be3ccb686c21716327cc18f324ef65973f60865",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 28,
+          "order_sha256": "eed99e9676f5f8ec5b9bd3f46f83a7ec3dded94195c16a7019bd73734d4c74d3",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 29,
+          "order_sha256": "eed99e9676f5f8ec5b9bd3f46f83a7ec3dded94195c16a7019bd73734d4c74d3",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 30,
+          "order_sha256": "2ee7c5986a5701c9b1370a88221b72e224d42d1e939a7a2262cb0484378b1c4a",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 31,
+          "order_sha256": "c190aed751436e6d8f4358603be3ccb686c21716327cc18f324ef65973f60865",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 32,
+          "order_sha256": "3869f21cd688e34ee0e14d4e2653f941b2ca6290cadb2bf9e52ac47972debe2a",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 33,
+          "order_sha256": "727e2d887f019f22347998d142814718ab6dd984d4647804f44f29405d330741",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 34,
+          "order_sha256": "091ffba6e9c09f790686e964529b7173ca92f1024bc4ab434a5830b966912088",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 35,
+          "order_sha256": "2d6d99e506c180476a50b4171b6e65520c82d44495f3761fec94bc1edc07d2b2",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 36,
+          "order_sha256": "2ee7c5986a5701c9b1370a88221b72e224d42d1e939a7a2262cb0484378b1c4a",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 37,
+          "order_sha256": "570ac76adff38295ed329bc734109d5c41c64ab6b1dc3ef542b7700f3a7a86bc",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 38,
+          "order_sha256": "3869f21cd688e34ee0e14d4e2653f941b2ca6290cadb2bf9e52ac47972debe2a",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 39,
+          "order_sha256": "76dd7d9f7641cbc26d50f3b6e92236566076495045e3fcd849b962b75ed13ddf",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 40,
+          "order_sha256": "76dd7d9f7641cbc26d50f3b6e92236566076495045e3fcd849b962b75ed13ddf",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 41,
+          "order_sha256": "2d6d99e506c180476a50b4171b6e65520c82d44495f3761fec94bc1edc07d2b2",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 42,
+          "order_sha256": "dc623f3ebd62244fc35cfa26841704305811fa533f00565a71441fe38ca4a2c8",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 43,
+          "order_sha256": "00e75dffb95c41b0b388e5f781e50bcd64e8e72ea233ea5f56e942e3e5b70f51",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 44,
+          "order_sha256": "76dd7d9f7641cbc26d50f3b6e92236566076495045e3fcd849b962b75ed13ddf",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 45,
+          "order_sha256": "c190aed751436e6d8f4358603be3ccb686c21716327cc18f324ef65973f60865",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 46,
+          "order_sha256": "88839e0a1a3804b9178eb3e990d51c4173028ec8c041ae316d123fb0d0dabc9b",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 47,
+          "order_sha256": "f8efc975e80a21d1176c510aae71118756b9a24d5426087b01a2b908e5113547",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 48,
+          "order_sha256": "d02532560f279acb47fb5b0f01a464fbf4e4327a9c5418fb4df3866a6a1f905d",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 49,
+          "order_sha256": "24d62856bfcf1370a5afefd9c5686c620ab4194469cd4b98405aa627030b7d70",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 50,
+          "order_sha256": "76dd7d9f7641cbc26d50f3b6e92236566076495045e3fcd849b962b75ed13ddf",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        }
+      ]
+    },
+    {
+      "K": 1,
+      "seed": 2,
+      "stage2_epochs": 40,
+      "all_checks": true,
+      "distinct_epoch_orders": 21,
+      "epochs": [
+        {
+          "epoch": 11,
+          "order_sha256": "2ee7c5986a5701c9b1370a88221b72e224d42d1e939a7a2262cb0484378b1c4a",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 12,
+          "order_sha256": "00e75dffb95c41b0b388e5f781e50bcd64e8e72ea233ea5f56e942e3e5b70f51",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 13,
+          "order_sha256": "c190aed751436e6d8f4358603be3ccb686c21716327cc18f324ef65973f60865",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 14,
+          "order_sha256": "f2ab502754e4cc0d16febcb138fa3b33fc09f3546a27638b9f0290c1d5315ee1",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 15,
+          "order_sha256": "dc623f3ebd62244fc35cfa26841704305811fa533f00565a71441fe38ca4a2c8",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 16,
+          "order_sha256": "6615d8f4cf5c571f4462b5ceae1a4df7f0f7ee2ecfa45a660e900174b27e3c00",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 17,
+          "order_sha256": "ae0abc5daa3a68ca9b641b72d8a6e09da72911c3abea2b80373ae90437a889c0",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 18,
+          "order_sha256": "2c578b7a5bc350769ff0b9c609b03b8c17ca103aff376039036bc8a264816334",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 19,
+          "order_sha256": "dc623f3ebd62244fc35cfa26841704305811fa533f00565a71441fe38ca4a2c8",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 20,
+          "order_sha256": "570ac76adff38295ed329bc734109d5c41c64ab6b1dc3ef542b7700f3a7a86bc",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 21,
+          "order_sha256": "76dd7d9f7641cbc26d50f3b6e92236566076495045e3fcd849b962b75ed13ddf",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 22,
+          "order_sha256": "eed99e9676f5f8ec5b9bd3f46f83a7ec3dded94195c16a7019bd73734d4c74d3",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 23,
+          "order_sha256": "67a9670efa59d94f965f28133f5df666c4527c6686311c2d0766d5a8da7897ef",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 24,
+          "order_sha256": "24d62856bfcf1370a5afefd9c5686c620ab4194469cd4b98405aa627030b7d70",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 25,
+          "order_sha256": "2d6d99e506c180476a50b4171b6e65520c82d44495f3761fec94bc1edc07d2b2",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 26,
+          "order_sha256": "eed99e9676f5f8ec5b9bd3f46f83a7ec3dded94195c16a7019bd73734d4c74d3",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 27,
+          "order_sha256": "d02532560f279acb47fb5b0f01a464fbf4e4327a9c5418fb4df3866a6a1f905d",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 28,
+          "order_sha256": "88839e0a1a3804b9178eb3e990d51c4173028ec8c041ae316d123fb0d0dabc9b",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 29,
+          "order_sha256": "2efd4ae42882a3125634eb171fb217418ee2799848fb2d63219d0ee6ea26cd6f",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 30,
+          "order_sha256": "ae0abc5daa3a68ca9b641b72d8a6e09da72911c3abea2b80373ae90437a889c0",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 31,
+          "order_sha256": "6615d8f4cf5c571f4462b5ceae1a4df7f0f7ee2ecfa45a660e900174b27e3c00",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 32,
+          "order_sha256": "f2ab502754e4cc0d16febcb138fa3b33fc09f3546a27638b9f0290c1d5315ee1",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 33,
+          "order_sha256": "ef50c497fa73f3dbcc9edb853b8728a326a5fc13c8ca4ea858d4fce9174a67c2",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 34,
+          "order_sha256": "3869f21cd688e34ee0e14d4e2653f941b2ca6290cadb2bf9e52ac47972debe2a",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 35,
+          "order_sha256": "f2ab502754e4cc0d16febcb138fa3b33fc09f3546a27638b9f0290c1d5315ee1",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 36,
+          "order_sha256": "f2ab502754e4cc0d16febcb138fa3b33fc09f3546a27638b9f0290c1d5315ee1",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 37,
+          "order_sha256": "3869f21cd688e34ee0e14d4e2653f941b2ca6290cadb2bf9e52ac47972debe2a",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 38,
+          "order_sha256": "67a9670efa59d94f965f28133f5df666c4527c6686311c2d0766d5a8da7897ef",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 39,
+          "order_sha256": "67a9670efa59d94f965f28133f5df666c4527c6686311c2d0766d5a8da7897ef",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 40,
+          "order_sha256": "eed99e9676f5f8ec5b9bd3f46f83a7ec3dded94195c16a7019bd73734d4c74d3",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 41,
+          "order_sha256": "2efd4ae42882a3125634eb171fb217418ee2799848fb2d63219d0ee6ea26cd6f",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 42,
+          "order_sha256": "f8efc975e80a21d1176c510aae71118756b9a24d5426087b01a2b908e5113547",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 43,
+          "order_sha256": "c190aed751436e6d8f4358603be3ccb686c21716327cc18f324ef65973f60865",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 44,
+          "order_sha256": "2ba64cf272746ab4b661189ca1ef9c727956642da6390173cced63bd0de5668e",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 45,
+          "order_sha256": "f8efc975e80a21d1176c510aae71118756b9a24d5426087b01a2b908e5113547",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 46,
+          "order_sha256": "67a9670efa59d94f965f28133f5df666c4527c6686311c2d0766d5a8da7897ef",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 47,
+          "order_sha256": "2ee7c5986a5701c9b1370a88221b72e224d42d1e939a7a2262cb0484378b1c4a",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 48,
+          "order_sha256": "88839e0a1a3804b9178eb3e990d51c4173028ec8c041ae316d123fb0d0dabc9b",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 49,
+          "order_sha256": "2c578b7a5bc350769ff0b9c609b03b8c17ca103aff376039036bc8a264816334",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 50,
+          "order_sha256": "ef50c497fa73f3dbcc9edb853b8728a326a5fc13c8ca4ea858d4fce9174a67c2",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        }
+      ]
+    },
+    {
+      "K": 1,
+      "seed": 3,
+      "stage2_epochs": 40,
+      "all_checks": true,
+      "distinct_epoch_orders": 21,
+      "epochs": [
+        {
+          "epoch": 11,
+          "order_sha256": "ae0abc5daa3a68ca9b641b72d8a6e09da72911c3abea2b80373ae90437a889c0",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 12,
+          "order_sha256": "76dd7d9f7641cbc26d50f3b6e92236566076495045e3fcd849b962b75ed13ddf",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 13,
+          "order_sha256": "eed99e9676f5f8ec5b9bd3f46f83a7ec3dded94195c16a7019bd73734d4c74d3",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 14,
+          "order_sha256": "00e75dffb95c41b0b388e5f781e50bcd64e8e72ea233ea5f56e942e3e5b70f51",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 15,
+          "order_sha256": "2d6d99e506c180476a50b4171b6e65520c82d44495f3761fec94bc1edc07d2b2",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 16,
+          "order_sha256": "00e75dffb95c41b0b388e5f781e50bcd64e8e72ea233ea5f56e942e3e5b70f51",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 17,
+          "order_sha256": "570ac76adff38295ed329bc734109d5c41c64ab6b1dc3ef542b7700f3a7a86bc",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 18,
+          "order_sha256": "eed99e9676f5f8ec5b9bd3f46f83a7ec3dded94195c16a7019bd73734d4c74d3",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 19,
+          "order_sha256": "c190aed751436e6d8f4358603be3ccb686c21716327cc18f324ef65973f60865",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 20,
+          "order_sha256": "727e2d887f019f22347998d142814718ab6dd984d4647804f44f29405d330741",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 21,
+          "order_sha256": "2efd4ae42882a3125634eb171fb217418ee2799848fb2d63219d0ee6ea26cd6f",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 22,
+          "order_sha256": "2ee7c5986a5701c9b1370a88221b72e224d42d1e939a7a2262cb0484378b1c4a",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 23,
+          "order_sha256": "2ee7c5986a5701c9b1370a88221b72e224d42d1e939a7a2262cb0484378b1c4a",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 24,
+          "order_sha256": "fe48d1dffd8a19aa6c22a37933126a88cd5400b381bb7e3073c83e36a50860c4",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 25,
+          "order_sha256": "00e75dffb95c41b0b388e5f781e50bcd64e8e72ea233ea5f56e942e3e5b70f51",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 26,
+          "order_sha256": "091ffba6e9c09f790686e964529b7173ca92f1024bc4ab434a5830b966912088",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 27,
+          "order_sha256": "d02532560f279acb47fb5b0f01a464fbf4e4327a9c5418fb4df3866a6a1f905d",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 28,
+          "order_sha256": "88839e0a1a3804b9178eb3e990d51c4173028ec8c041ae316d123fb0d0dabc9b",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 29,
+          "order_sha256": "24d62856bfcf1370a5afefd9c5686c620ab4194469cd4b98405aa627030b7d70",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 30,
+          "order_sha256": "727e2d887f019f22347998d142814718ab6dd984d4647804f44f29405d330741",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 31,
+          "order_sha256": "fe48d1dffd8a19aa6c22a37933126a88cd5400b381bb7e3073c83e36a50860c4",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 32,
+          "order_sha256": "2c578b7a5bc350769ff0b9c609b03b8c17ca103aff376039036bc8a264816334",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 33,
+          "order_sha256": "2ba64cf272746ab4b661189ca1ef9c727956642da6390173cced63bd0de5668e",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 34,
+          "order_sha256": "570ac76adff38295ed329bc734109d5c41c64ab6b1dc3ef542b7700f3a7a86bc",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 35,
+          "order_sha256": "2efd4ae42882a3125634eb171fb217418ee2799848fb2d63219d0ee6ea26cd6f",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 36,
+          "order_sha256": "570ac76adff38295ed329bc734109d5c41c64ab6b1dc3ef542b7700f3a7a86bc",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 37,
+          "order_sha256": "f8efc975e80a21d1176c510aae71118756b9a24d5426087b01a2b908e5113547",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 38,
+          "order_sha256": "ae0abc5daa3a68ca9b641b72d8a6e09da72911c3abea2b80373ae90437a889c0",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 39,
+          "order_sha256": "6615d8f4cf5c571f4462b5ceae1a4df7f0f7ee2ecfa45a660e900174b27e3c00",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 40,
+          "order_sha256": "88839e0a1a3804b9178eb3e990d51c4173028ec8c041ae316d123fb0d0dabc9b",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 41,
+          "order_sha256": "dc623f3ebd62244fc35cfa26841704305811fa533f00565a71441fe38ca4a2c8",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 42,
+          "order_sha256": "fe48d1dffd8a19aa6c22a37933126a88cd5400b381bb7e3073c83e36a50860c4",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 43,
+          "order_sha256": "2ee7c5986a5701c9b1370a88221b72e224d42d1e939a7a2262cb0484378b1c4a",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 44,
+          "order_sha256": "76dd7d9f7641cbc26d50f3b6e92236566076495045e3fcd849b962b75ed13ddf",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 45,
+          "order_sha256": "3869f21cd688e34ee0e14d4e2653f941b2ca6290cadb2bf9e52ac47972debe2a",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 46,
+          "order_sha256": "727e2d887f019f22347998d142814718ab6dd984d4647804f44f29405d330741",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 47,
+          "order_sha256": "c190aed751436e6d8f4358603be3ccb686c21716327cc18f324ef65973f60865",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 48,
+          "order_sha256": "fe48d1dffd8a19aa6c22a37933126a88cd5400b381bb7e3073c83e36a50860c4",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 49,
+          "order_sha256": "d02532560f279acb47fb5b0f01a464fbf4e4327a9c5418fb4df3866a6a1f905d",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 50,
+          "order_sha256": "570ac76adff38295ed329bc734109d5c41c64ab6b1dc3ef542b7700f3a7a86bc",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        }
+      ]
+    },
+    {
+      "K": 2,
+      "seed": 1,
+      "stage2_epochs": 40,
+      "all_checks": true,
+      "distinct_epoch_orders": 40,
+      "epochs": [
+        {
+          "epoch": 11,
+          "order_sha256": "55bf0a825223d6de816aacceebf3cd7d995b1d4af70b4258230ee2853f22be60",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 12,
+          "order_sha256": "a878522ea91c5bf97677f9bf53ac31c9bc42658c1dcc4b893ee08d161af547b0",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 13,
+          "order_sha256": "38bd2b0873a74143fda13072f4e8df22cea89e4df569108e251fb92e53d360be",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 14,
+          "order_sha256": "c0b7df91d3431c477b2d34c842c4d1e3738e01fdaf976faa44bb766ef38f6100",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 15,
+          "order_sha256": "ecf1a071a2da3c6cd14e9dbe5d301d6487a41e16088d877923d7525fa613322d",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 16,
+          "order_sha256": "9c8bc32c0f40c678cd75a7ac6d872cd6c6ce63325517fd7e1d0daa2fadd0395f",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 17,
+          "order_sha256": "18ac179ab898a6acaf17516857227f95e6865123d0d223f467f88c169af42490",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 18,
+          "order_sha256": "4dd7bdd44989e0dc13c3ee790343c83b75ce81b772ca0ca3fa3107977eafbf07",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 19,
+          "order_sha256": "dd43a96b8f31995da347284740900b1a17c900a94ba1d1cb8a3769dc66217bfb",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 20,
+          "order_sha256": "e63cec83d416e1b32341b3fc959c9fbb5a42e2d49eeac887cd3025e4816d33a3",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 21,
+          "order_sha256": "ba2cf72c20a6e238aabf78c370aaae203439f5a84476261eb3c7f8b1eada2292",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 22,
+          "order_sha256": "e4e33b434e0c921f17900016c4da1ef60ab72e8e589c34b06d14feb390094782",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 23,
+          "order_sha256": "a3b59215c99093b954e7152f6e99e53cff9747ed84b32dbe11425fd78255cdae",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 24,
+          "order_sha256": "3672e978b9e1b9f835a62216e0799e734498a77bb3d7c61e6e05d393133e9251",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 25,
+          "order_sha256": "3bdab4e344f3edb1cee2fc1bd7920d5530c2130f48f7b6f7d97e52ba44561b1c",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 26,
+          "order_sha256": "ed21b12da7908d2371d3524ef9e2a3e84daff63d02798febd42b05be36e11db9",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 27,
+          "order_sha256": "f28681b786dade0fecaa54303f0454ccebc46b59c803be05162b55e896831430",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 28,
+          "order_sha256": "e7121b80c7f2f658f12f764ec4753a753255d0a4068335ccbf32614e48c019c2",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 29,
+          "order_sha256": "7c437a4f8c51eead7ce2e830649b15c1aff0d2ca66a40fe4766d7f7d982a3956",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 30,
+          "order_sha256": "9d3de114319fd1540223cea160fda5eb409ec54af7b4ebe74ec24577a9500751",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 31,
+          "order_sha256": "87aa90a03c9516613ac24c43166801ec96673dedd6fe9924c4ec9979616d37a2",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 32,
+          "order_sha256": "271eff8983a86b56ac584df4213e0ed849f2b7d4ca81d53994087e4d3d86a533",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 33,
+          "order_sha256": "c0fd55634087e1c5f2d1b722b0369af4c4be2f152ec68355bef78610aec29e43",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 34,
+          "order_sha256": "177926e05bfb5ba04267afff56d723b1c105446f7121b5c006cd70344a2d7503",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 35,
+          "order_sha256": "b18e6889762fef48b3a3da41b7a01d83c8d131eb6b228ab9e3182c275ac979b3",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 36,
+          "order_sha256": "cbd4e69b2d40f2ac5e932c87e8064e50f826a392c9890b793dc7fbc0aa41ffae",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 37,
+          "order_sha256": "f85a57e7ff5bacd5634aa571ef560da539850bee11bb66a4f07dbae7a16af1f7",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 38,
+          "order_sha256": "4fdeeb0a93a9f49a25d78b43f74ca846998030714db2736a6e0596c3940544c8",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 39,
+          "order_sha256": "9ccd248898aaa9c867f53d631d4dd35358d09b8fd9e15ae806222e3743b9ecc5",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 40,
+          "order_sha256": "4d0b08dd70780321b1e12f6cdf3ba3b43afcc1a72ff2bd7ca0b9d34762de2788",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 41,
+          "order_sha256": "2fd7633e2d0a3dbce4573c313be6a34ec600f563123bbe677f3a5fa6f1cba86e",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 42,
+          "order_sha256": "38c6f6a8acb32bc51c8df207cbf0a18dee1ada98076bf035e4ad046286a2428b",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 43,
+          "order_sha256": "73abc79c5b29459859d0a97f8843c050f5cd501ad01aad6bc408c1ee2808ea86",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 44,
+          "order_sha256": "93fd671e91df8cc6fd78a4e165620d4597e1f2787b3354911cf3bb9bdbcd9acf",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 45,
+          "order_sha256": "f48889e81d3bbbeab7568abd4ee78064da27fb7c4743bd04f28a8ca0e50d7e5e",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 46,
+          "order_sha256": "dde366205bc9d20874b1986bf5dd2a00910b02bf6ce83a96f058b361f93f5e2e",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 47,
+          "order_sha256": "3b2d82e2c1081b5c8c9c2dd099bcfea27378f8432cbf897e09aff4aaab34a746",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 48,
+          "order_sha256": "7068fc9aa5956d484e27591b12aeffd47629cac1e1f4be1cd4a25644b5844a6d",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 49,
+          "order_sha256": "710922a657f9b836f8fff9dfdeda3783d8ba8eed47fa3103943ba6e9a6eca357",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 50,
+          "order_sha256": "dbfb23078c9cb3778c396f1824ef7ebc6aaa536dc6efbad0bf25fbf9a08e4c4e",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        }
+      ]
+    },
+    {
+      "K": 2,
+      "seed": 2,
+      "stage2_epochs": 40,
+      "all_checks": true,
+      "distinct_epoch_orders": 40,
+      "epochs": [
+        {
+          "epoch": 11,
+          "order_sha256": "d8aafe9a6d93bbceefff0fd5ad9f04b1ef2e5772192fe90bf4da326d7dd591da",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 12,
+          "order_sha256": "8f49772b45b8035c0ed29687df804a3ad66511b75c7e84b035ceebad295558e9",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 13,
+          "order_sha256": "5d73bcc3b848ac24a7c97cc43937d0a30fb93091718910ed7d3f720e9e81f947",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 14,
+          "order_sha256": "40f18a20559963c5257cc1e33c8bb249035106f17fcc5b359339d12a8af3a4ac",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 15,
+          "order_sha256": "1171f35d7437e3864dff9264a6e1309beec956d32a6c2c0346c55dec164b7f94",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 16,
+          "order_sha256": "bb4393c29edaede43a60910731fa076b7704c72a62155b7b53d1493ba5c34d8c",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 17,
+          "order_sha256": "54e08b5dfb3f64f7ae99192947409a9ff2239520306d5a0c5e83edef061c774f",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 18,
+          "order_sha256": "b459898ed8de4abd4573085338f261d54442cd5b37d8044fb724a894370d271b",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 19,
+          "order_sha256": "e948a6b1c007e054f29164bd0dc6bba2cbd36d37e47c8416ff49cf47c564cdb0",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 20,
+          "order_sha256": "98e1f18ea3f8d96348731be5686002bfe102484dd153a977b7157ddc4b90ef36",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 21,
+          "order_sha256": "526f9de5807feb69b9a6e2d91b06e35e18f83c09aa4065158fc42e909932cdb3",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 22,
+          "order_sha256": "da5eba65f5ddf285c268a96d829863d9fc72cc05895582cfe4b74e77c8838ad1",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 23,
+          "order_sha256": "f66db0ce10a5579ff17f876e2604d2fdf9cd1ca0bf362c4c50ef4ad170a24533",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 24,
+          "order_sha256": "382363932761cd279532ba694db944928349810c5b519e503b7a56a31e645a23",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 25,
+          "order_sha256": "0c648ed414516271faf00ed7d6b1139659df689640faed869f0e2d905fd3dd5c",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 26,
+          "order_sha256": "28857d1415d472a4c3058603e1901a3ff13571a3a4e323c3c5cda3ef050075db",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 27,
+          "order_sha256": "d08df4524b25653414a4fccff35ee969c0ee4eaf5719fa8c156eb46e8b592216",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 28,
+          "order_sha256": "1b0c1ac40c7043fa3db54cf919dd539b273b3de2dbb4ef6ceb82b8e35bb569be",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 29,
+          "order_sha256": "20d4bbde47362045addda66647cae3d881b2a8c6aa6a52fa5426f62cb409cbd4",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 30,
+          "order_sha256": "e5317dc132023d57c93607d62a2c26c9a5137986932acdd916d4fff245662486",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 31,
+          "order_sha256": "ab2a0253e24abf7126d88cac91131f6fed9880004206aa529bf3437fe2ebcdb7",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 32,
+          "order_sha256": "850f063f95d7ed644451d425a56e1459dcf3e5495b751ad25e486c43a40ccad6",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 33,
+          "order_sha256": "eda6c74d88265932be5a10cce5de99b645f09f04d344425e84e0caac0f6a8371",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 34,
+          "order_sha256": "4dfbe56da03f790c8be501865d2d84ea4d4701e07ebe7425a94a1a5e427a7888",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 35,
+          "order_sha256": "4994bc04c87ad76870b2d9f8362602581f7cc7ffb53a64337cdb6f48b4e8a6f9",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 36,
+          "order_sha256": "a432f0ed4e473598756e0cbb647bac30455aa7e694f807c09476675cd3a14f9d",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 37,
+          "order_sha256": "b8d73e42520f3cc435ad11e5a2b6c91a01e3580b1f988492903eda06e60e6ae8",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 38,
+          "order_sha256": "462ef9c838646b4c4a6b993dcc2fa882e36cee3edda20434a54eddb9fc8db8aa",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 39,
+          "order_sha256": "dc9aa476b57905fed00427abc8e809086857c80db1bc52bffecce7d3d093cfed",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 40,
+          "order_sha256": "6b27641849ef85ce2280738a045d9d756c7da5febbe1f01cf2929c8340df45ed",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 41,
+          "order_sha256": "56063bdf8ba26e3ad435733c9a496d312bcc25f906d870a02dbedd0526d232a7",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 42,
+          "order_sha256": "d4bf3ce532420bd49509e1cbc2fbb246903ada42281a6f7c536a13c9759f2aa8",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 43,
+          "order_sha256": "659aab7547f489b2c8562d969739607c58f0e5eb46a58522bd98f7b2a0956c23",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 44,
+          "order_sha256": "94af89fae9bae2b64125ee9c6c7aea9226db44be08fe44cfbbb71b7957bc7f02",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 45,
+          "order_sha256": "589a593c5409576f744948a2b85198fc2fa090090e9f1b08fe952a5467ef6197",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 46,
+          "order_sha256": "3c2f312a0c5bb484a8b6898d4440a310a089207df7eade1409c00323377afaf4",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 47,
+          "order_sha256": "03d4973a0275705a8837dbec1b1aaf62de31cfb0e39ae1f45abf193a907ea39b",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 48,
+          "order_sha256": "ed479f496a30b74161ad1a56745a44b62e0b18c523306b3e31e26292c8247772",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 49,
+          "order_sha256": "7ceaeb394d2e83c774bc951c44ce5e9f28cfbe34c06b63e922ddfdcdd1a223f7",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 50,
+          "order_sha256": "7003d4930f69b4c30a2b0e808b32ffa67ac4e324c496d41478ef35ed61fb3a31",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        }
+      ]
+    },
+    {
+      "K": 2,
+      "seed": 3,
+      "stage2_epochs": 40,
+      "all_checks": true,
+      "distinct_epoch_orders": 40,
+      "epochs": [
+        {
+          "epoch": 11,
+          "order_sha256": "c4eefadd9d57ff8b814f9d3ee15222727c80e48f08dd63538eac1862da258e0f",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 12,
+          "order_sha256": "41242e7cf571f362bc9ddc355a2398dd5e2c451516a79c09e16fed75c1ec4d35",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 13,
+          "order_sha256": "7fd13c070591159eaa89c5f20fbbc686aa6eac9662f07748018b83ecd6e9f46a",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 14,
+          "order_sha256": "89d852d5ccf1a551f2f0d3eef7146aac2958bbd97566aaf601fd7a6c4afec217",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 15,
+          "order_sha256": "691f7a09a1cc8f9a85670e9919b0442d76ec551d5cec4c47b57dd8e30e9423f2",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 16,
+          "order_sha256": "8a224b76b11f1875afc3f40dac52dd4283ea4e571d6ee8131e299c3627762a98",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 17,
+          "order_sha256": "a5a49bc225fa42fa7e35f358e2c1c88c1e320aae3bf02c95396b505602d2fc00",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 18,
+          "order_sha256": "d01b88230dafd3a236749596e504a6626f2236da8daa3cadc113f629cbc6adb6",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 19,
+          "order_sha256": "945af06b3365995e6636833d3b8a40350338083e77dc989b46329ab99c7de6a2",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 20,
+          "order_sha256": "568dd06510da44194b3916fea13c0f8a132f9384f1a9d1eead99baaf3be07c59",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 21,
+          "order_sha256": "5c5243e0b41e84a2e3edcb26ad689ba00319374ad0675b6e75bfd4128126f50a",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 22,
+          "order_sha256": "fa0a9e505a09812603407ef8d4c817f2d9aacb63a15a5c747f56e1aa26b8e301",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 23,
+          "order_sha256": "60a9986f31023179dd1b36df0427403a9956e7616ff4202f2f6f2d6f07629d5d",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 24,
+          "order_sha256": "6e6fae04ca2a5eca682ad821b7b737f865ac747e2ad061fc5f47d448a3295cdd",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 25,
+          "order_sha256": "768d0abc3cfa5b1b648dd57b921eef5311bedfddb4a14a4c54ffcbd0dc611017",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 26,
+          "order_sha256": "007641ab5cace60607267cb22a4ede1cbbe24ca731c9f5fbf198df5eb8d82273",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 27,
+          "order_sha256": "2c3fcf977a1719997dab7d5ccb2ab4da86a9c9373df9fd998fbaaaedc13fb5f2",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 28,
+          "order_sha256": "d5456cffb3cf3c75f7c4f329579e24053ab50b45f8fddc02797ef7bc088e55e8",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 29,
+          "order_sha256": "92ae38e986ad8563b5d5915d9921a5f2606cf028660a977a2ff07db6812bd408",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 30,
+          "order_sha256": "08afb109c237e700c3a76a1fa4c04d3de9a4246f0b8f413d31cd5aa0a7d24273",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 31,
+          "order_sha256": "6abf8e1dc0a6b3cb960023b373301a1c85507a4fc00dfc119cbddf744edfc15f",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 32,
+          "order_sha256": "092baf9cb505896640fa59ca6e9ebf38d69c96cc0c81806d33fd0fea239862cc",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 33,
+          "order_sha256": "05153bf7d35ab9d430a2ba1d8ab439650ca6bdcc1bdb8d72034b4f2c4b197d84",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 34,
+          "order_sha256": "5db55942a9ab93bda204e9d1a9ec7b11c20df3730852a2db96d18c0f1c030462",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 35,
+          "order_sha256": "133f0143a78b0d7c81b5c9a036bee44f9e61b3f78e059888d8414c5f23bd9c96",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 36,
+          "order_sha256": "450fd1b6811bcd48a501dd5af1a18a7712670625115d2780ab240c643767a626",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 37,
+          "order_sha256": "5cd6c7fce772143b8607a34d67e4a065b8904a95568f7d5df27b50521db5aa4f",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 38,
+          "order_sha256": "05eca164534113dcb39666fbf87f098406b0ff9ca1e813a16691634ddf7a05db",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 39,
+          "order_sha256": "ee00b9b30fc2c1e4bcd86d92941fd48eeabb9d42f1a94c662df4f5fc2a0d1878",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 40,
+          "order_sha256": "939dbfede1a0a15e0bbf71606751273e7ef3d27e6192ba08a3a5452218afce1a",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 41,
+          "order_sha256": "4e7b262a23b427fdbf123b0e2a2b7f5821bd1b855ba557391a8163705c6553f8",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 42,
+          "order_sha256": "b202b051be86387f0fc8ad742722c37aa8aa83abae1073fc7ed16ca111860ee8",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 43,
+          "order_sha256": "030827d16b3d4f4f4143d341bba86539c434c6cc60a4701d559640ed9075c12f",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 44,
+          "order_sha256": "d6dcb72f948aa2d29ae05d79dd5819ad7ec89868f937f059e8b3af154cf41e61",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 45,
+          "order_sha256": "2031d843e3d6055bc20fef3a78cc87f888b413a247d8dbc921a221a5c5a267cb",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 46,
+          "order_sha256": "7be6980b95a5671e4108a5000388b745f3c22b55ac8d20bb77e2a23c5403cf0c",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 47,
+          "order_sha256": "4e0b59d1b275bd5010d52e3b8524fc83305ab102a73d53cafcdb2a7bd75d4303",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 48,
+          "order_sha256": "f4ac62290603dcd7a7463b23bd6259ff77ebfd819e2bb7463bb1ebd564a04bfb",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 49,
+          "order_sha256": "1db0ae2e8e8974f48c90800bd9ffa2f1494c69881d888ee16b931dc131b45f6d",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 50,
+          "order_sha256": "712fc5755823123c9fd3106051379ab5cca5a475e221ec0d6e24240faf3d664b",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        }
+      ]
+    },
+    {
+      "K": 4,
+      "seed": 1,
+      "stage2_epochs": 40,
+      "all_checks": true,
+      "distinct_epoch_orders": 40,
+      "epochs": [
+        {
+          "epoch": 11,
+          "order_sha256": "bde65d4d617785dbad2b7b185f5b8e1e91b25af7539c9f3e16c8b74e88cb154f",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 12,
+          "order_sha256": "f9dfcfc3fd5a055e4447450fc5cf3d779f76bd16d25a8da5d7514add2e19fec0",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 13,
+          "order_sha256": "b1c0155562a881aa441e4538e5d4c364b3513fa0f213bbf80fa2157678a3721a",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 14,
+          "order_sha256": "98426e30546f6c0c9cd3a308463482fee009462c1b89f0d94dab13ad99aa6fef",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 15,
+          "order_sha256": "d614d1625ff3c6effcd18f18517bbce6426504ee643aa5ac74bb2a9dfcaff2f1",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 16,
+          "order_sha256": "92e4772b694148f0ba6f583c422190b8cc003f0ce217ae15924225e75430b2ec",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 17,
+          "order_sha256": "9bfdf33f1ab297463c7676d93a08315afc46d669e0fe02ec9051812a86c840c2",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 18,
+          "order_sha256": "af2ffc8e582fda6b3b8f222c097242a31bfd0b548574ace5436082c4657dc99a",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 19,
+          "order_sha256": "f838f95a7dd1c771ac4d8196ee7b9dcd1709b6a38a60d82325bbdbfa2203bd67",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 20,
+          "order_sha256": "c48a220e0cf7f834b6b1e29523f6d36edda804ae40d27e0d1fd0dffd8e1a1013",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 21,
+          "order_sha256": "99d4c3f245d020bc0f8aa86b88a7587f91856fd197d36d30d815b6709d86a772",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 22,
+          "order_sha256": "9bc8141f98372e51f50435d0bd2e5f1df313ed20a35d6f6bcf5f1a16157c53eb",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 23,
+          "order_sha256": "ed55d97e33ef70de396f168784257d099da84b5a27e0eb95470db6d821a76f7c",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 24,
+          "order_sha256": "a8520aae07445837aba19b6dfee22d03cbb85107996e49e5cd9e1b01ddad6c93",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 25,
+          "order_sha256": "95f99822d0a784fd9c4cc70bb4972d5ead8d72eb1741ea5f174ac06fc6e9dcd9",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 26,
+          "order_sha256": "2c131994bc9da0b503fd3e685fbd1e19765dea2568eba9e2e8a9385f5d90e65a",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 27,
+          "order_sha256": "148e1aedc4fe4dee712f38fd18146ed002d805bc47de07619a6091189b8a43ab",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 28,
+          "order_sha256": "0377359b858c4d2580cf0d8fe2f4fe40819692c8396b68e94f9c2c323166b39f",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 29,
+          "order_sha256": "e9eea1b87224011475c44b71a511ad11560ae51faeb7c02ea44d53bcdb88adb3",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 30,
+          "order_sha256": "d0afcd2620f70c903b5c9e939a6f5168a33e8c3447ee2efcc70e1808c524ce34",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 31,
+          "order_sha256": "8c991dd082049af709b0ca8d559741003ea56c0ec4947c39165439a7d2cdeaa4",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 32,
+          "order_sha256": "40ea73f62252fe34dd6370a0855540b6b7bcb8cb97eb9aecff2c08c2782309e5",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 33,
+          "order_sha256": "399864b3def5ddf84fbefb905a553f421987aeb74c16cda106387deefd889ffa",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 34,
+          "order_sha256": "08c59eec60aa8f5d9f0456e0e4563db8ed739c3d668c725ac3c8c7103f4187c0",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 35,
+          "order_sha256": "c5e96e052af78bf7de4c37f0413cc3d61b0ab121e66b38f3bbb7798b68899300",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 36,
+          "order_sha256": "70ec57423f2dc07c658966b93cac283043e95f80f03760e190ab19b1b442801c",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 37,
+          "order_sha256": "fbc24cc1dde8f909d5ba1fea3ccaf2c1ae34721208565ff6cece34bfdc29b5f7",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 38,
+          "order_sha256": "83f3a7cb8a5cb49c21384984b54fb2f4ee71da49769e74ae9074f96e231052e3",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 39,
+          "order_sha256": "2b3bcd09901245de162712f48fe0e904e6d2dbe302b4d0e1c41fab8f6068dfce",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 40,
+          "order_sha256": "199ae1b0591803420cd2a4cae06db67f5fd77f28f5549591f8fd2ec188ef689a",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 41,
+          "order_sha256": "8153f87cdd45add2c141bee1f13850e19dd536c936757368020a4081e7f223e6",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 42,
+          "order_sha256": "62d1779e9c956982a186d2dbe4f68dfbfe8763830dab65717eafd12b3f4ddbfe",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 43,
+          "order_sha256": "c7cd3862f9d948fa4e0a22969545e1bb749c6790d921733aa850fda2163af248",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 44,
+          "order_sha256": "5cea81b0bf205d0896c446dec9668f897abab5310c7e98614ca949d4bcac0eab",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 45,
+          "order_sha256": "b6a19454531c61294c0033dc1001678c0a631206e44d2d910b86ea9ce70bcf22",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 46,
+          "order_sha256": "7b8676ad5cb6c04968e0164fdfba37d3570c1a7afd38ec509173071b1621c5a6",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 47,
+          "order_sha256": "1bdaa1817a9d534d345cd1cf6d950e946287112c9122b9f880bcc689d85d2290",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 48,
+          "order_sha256": "f600de7bf657deeb0e850954a6b1f845f67e3edf75e726f41cc33e2f881dc527",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 49,
+          "order_sha256": "1f4c9ec15a61a613b9a2d030d2b0c5b4bb075919d0ac5d6eadcbbc79f0d19cbc",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 50,
+          "order_sha256": "dd9846bfc07df07ff501d095472aea506d7914f09a4f9fda23228153b63a12f6",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        }
+      ]
+    },
+    {
+      "K": 4,
+      "seed": 2,
+      "stage2_epochs": 40,
+      "all_checks": true,
+      "distinct_epoch_orders": 40,
+      "epochs": [
+        {
+          "epoch": 11,
+          "order_sha256": "3dd254a3fa002575974b91a3befc6bfb35d2924ac828846da5afa2893c327975",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 12,
+          "order_sha256": "7fbe11309cee3135bdf8804d447e9a6d9ca69c4e7e8ad26f28961472b815b9a0",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 13,
+          "order_sha256": "202d0d8642e6c88cd82e693d1d1a087f54b63219aaf6025724c8001950b60955",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 14,
+          "order_sha256": "34f07b1c04b4aa8d00771b6beae552dd80c29365ca17ad475efe378aaddd4ec0",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 15,
+          "order_sha256": "831748c335f2db15acf2234b66a0ed9686412208a4b3a52a345123de361cfb1d",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 16,
+          "order_sha256": "ebd7557fde37b25e48e35bdeeeccb0d355afff2db86daa1a9af4c0095c5d9cdc",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 17,
+          "order_sha256": "e61ef690aa6511eac90009ac0d260e7c38055f8f9f015a54cd0902562f42e77f",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 18,
+          "order_sha256": "2ce451a424c7a8142ddba54c68e6dec26ba1588dd7f5818bc38cbf774a2d4467",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 19,
+          "order_sha256": "b6ef422c7c5cb3d993d811472fa8da1928707c6dda29eb041dba679b04b1d624",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 20,
+          "order_sha256": "1f18b9e7b5ce01f073d4f47cbbfd65730f4c2ac816ac8a3644b90ea75f1cc43a",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 21,
+          "order_sha256": "d149dd821511e473e9ce890b24067f9142172e626d1aefddbcc3cf9e5f8ac972",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 22,
+          "order_sha256": "6e319ee63732f345c3a6ba9464d9193ccb015580484a85ce4a091d0d77735f7a",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 23,
+          "order_sha256": "3a93415b0cdfb2235b18a91d4343284f2930c50b192028f09acf094296375819",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 24,
+          "order_sha256": "a37d29b7eed3d815710fe4d8284e71831817e9575bc273e13816444f6cbade60",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 25,
+          "order_sha256": "d9d5f084efd51aaa00a8af2ee800c692791b6ffd3c2a75613de7d3bac8955616",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 26,
+          "order_sha256": "d24d290f0030deaf6c2b821ce26e78ac15f9c6b76b3e8b861bc29a58a2c6bfe4",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 27,
+          "order_sha256": "9c59cf88b45ff6738d7271e439ae3f8a4b5ee629afb8c72a3a0b4e216ae116a0",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 28,
+          "order_sha256": "73d7f3e19e3adf236b35b8a66199d89f9362a7e15c0f2b65d4a07bc512a2de3e",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 29,
+          "order_sha256": "3656b9e5441ac793e84d29079dc7d4c2001c162593bec14db7a512c9da2505b5",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 30,
+          "order_sha256": "7c6b6fda50f97de31fbce7663900e9ab5bafa5145f67f131965422e94ec4577f",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 31,
+          "order_sha256": "0552766c51f70afa6b369025ebd7855ba845c175446553ffcc4a86a52ca514c4",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 32,
+          "order_sha256": "d1f9883515b798f2a7c38bcf344b3fa3cfa7940bf64af2460b04556ebd69493d",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 33,
+          "order_sha256": "73319c5138484a6b506ea75e13e491a86bb2af4e6485160e6ab10862dc365bed",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 34,
+          "order_sha256": "c682e5a10d892d8414e2bfd95ddabdee24499d52f0daa83eb98b4b993baa55f4",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 35,
+          "order_sha256": "bf77a5069ee8f02cd048022c9a23fc89752a07ccf9cd0ac1c5724454a559035d",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 36,
+          "order_sha256": "57d64dd9de8bd0d45d70e6a22aa52b098ec200eb299ae1da995edf967b569372",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 37,
+          "order_sha256": "19e0819fc0c7e9ff079332166fa5554ca68ec99f71bf2bcf60080938b0c6b035",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 38,
+          "order_sha256": "89ba5f02403453961510004d820f74d4da3d1e8b8462ce4d3ef7a7955acd953c",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 39,
+          "order_sha256": "1daf50338856caeaa6b4bae60f3c5daba06ac5460071aebb57cbc9082aba6285",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 40,
+          "order_sha256": "77a6ecfd8023bbc3711deb66d61057681b6453ec2b7ddbed59ee14be81fbf238",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 41,
+          "order_sha256": "799681583139fe6c0b9a204e7a4b4a63ad5f9928c660b9411055aad66f553362",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 42,
+          "order_sha256": "788a2057bbf2789ebaf714c2ac90cc972f50a7578d47664ce91d2387ef73c5f0",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 43,
+          "order_sha256": "a99bee735f0eaa49c9627acb230b1056f81504c1856c5a89f20bcedbe192ac9f",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 44,
+          "order_sha256": "77392e68e069ffa24716df1fb80f6f2a6abc4a33ea49e8f06c0872fcfa730c00",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 45,
+          "order_sha256": "d638923aa0af6ad02b4b7c07f14a57147c534377fac82a73ca3f2eeb4cfe6049",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 46,
+          "order_sha256": "5e5290535926d9d6c1f9a1e100b5c216e19d97b4af0c1a77b996bc0283916c28",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 47,
+          "order_sha256": "59d8bae24491a432311823038cfb27205cab9ea4809374eb73af136acf976da1",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 48,
+          "order_sha256": "e8608b8e5f9c29285604b87e2d98c4f67585861ad71599012408edd8b6643e17",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 49,
+          "order_sha256": "a189366c1338da4167e959e8aa89a67265efe72c2dbef2ace25d0b3dadfedfed",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 50,
+          "order_sha256": "c8fcd5fe7f070dac92040bcc9e6bde74e75f5f5693cff381ee021dfc15b454cc",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        }
+      ]
+    },
+    {
+      "K": 4,
+      "seed": 3,
+      "stage2_epochs": 40,
+      "all_checks": true,
+      "distinct_epoch_orders": 40,
+      "epochs": [
+        {
+          "epoch": 11,
+          "order_sha256": "21174257b011ebf48053482c85d6652fc0ac03b4a202454101c5cdcf38528228",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 12,
+          "order_sha256": "2e416496bac43f7bbf6f1d1b10484275b735aaa03ab21964015e15ad6bb8e66d",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 13,
+          "order_sha256": "91849734d36ba645f2e3544bcf36b61830226901ccce854c7eb126bd204d6552",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 14,
+          "order_sha256": "657ea161f159045933bd02d7df5ec6ff78f92fb6f59cf785b85f9eee4cde05a6",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 15,
+          "order_sha256": "417a73656da0ffa70b3a45eb3a1130eed94d58e6101c7db84857f69909ce6810",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 16,
+          "order_sha256": "3c903682135d5c3a0d645a2f5ed8b1f9745f94bd6608d0bd2037217a452316cb",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 17,
+          "order_sha256": "7ade1f737238d8f6b7bd65a96f1e71649758ae3b77a92b4feef1d709ef63edd5",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 18,
+          "order_sha256": "6e48640e6922c762582720415b4441ecf26833012b0fbd90d3bf454aa8f4b442",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 19,
+          "order_sha256": "770e8039d01c09027e40d025ae27666c39d00749fad5972459247b0d6d892240",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 20,
+          "order_sha256": "052b499c25884e5790698d7d990dc7adf2a5701d2f021b2895e83f9a46c29bcb",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 21,
+          "order_sha256": "9bf2d31765174090c9a65d09107fbfc7016eea1cd673fd0c2f2a5a3bd46faf2a",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 22,
+          "order_sha256": "06b2bddc9abff9dbecb944a5ebb37226edea0a884a533589ebcfa7f1c7a7f5be",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 23,
+          "order_sha256": "efd5990af09e68880cac3d09807d614b20366be5242e78ed77c6f1629c3d60a5",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 24,
+          "order_sha256": "423dd5123f260bfd78e0040ad2f6ab96e163971fc688a0fe0665f75febc86981",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 25,
+          "order_sha256": "2f59715fe42ded4e068cb06b74f4d183474b0fdde87019124390ae056ab042c0",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 26,
+          "order_sha256": "7a6fd7aa259d8d479c1b789372ab6eccfacadfe220c1d484d074a766d04ea3ee",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 27,
+          "order_sha256": "9797f422b946018d26763f23aa9d6241c0bbcb69ed59d673374cd052cf1789a0",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 28,
+          "order_sha256": "b325de3df1caa08279cb44d263b9ff5464bf8c6fbb7a801352617268cfdda1d6",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 29,
+          "order_sha256": "252947094bfb4586c014be28db97e92c98a4cb4b52c969b8aca96883a0b736f9",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 30,
+          "order_sha256": "137dc1099cf060e939910ae43b53462703e47bb36d8b3f03958edc555ac915ac",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 31,
+          "order_sha256": "be5295a15d866e6ce853846ebe8f37298d4606d449f665337209a3db1055bf7c",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 32,
+          "order_sha256": "5ed36157b402956e80fef0e76561398e19a61464a42ac8e7d1794f09739f114b",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 33,
+          "order_sha256": "f7c976fa8fd7eebc635308079f6926fc9967e097adc817a9ad4ed5c3bcfb455e",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 34,
+          "order_sha256": "b1902663c858da4740d255d643c03483954f3e531d387febb6ebcda106a22197",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 35,
+          "order_sha256": "621740d8ddc04435796aeb65d56809d7c3ecda526bdc36678df39c92f86632d2",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 36,
+          "order_sha256": "7295307abd8a7a77345895782f03e2c65ae04b1ddb67ef165b5b6cd74723f3a8",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 37,
+          "order_sha256": "3408bf2f104d13fe083a160eb5fb2d39e34a8841889947dd1c08490519964cba",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 38,
+          "order_sha256": "be1b2630b8483334f4af6871cbf3d4cd26c7521b96cb018a07600a1b7e20610e",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 39,
+          "order_sha256": "5741e3994d30fc8deba21b42df652a20614ab24f9daeef972be1bfbfea3ecc53",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 40,
+          "order_sha256": "52cf044386810ff19e5e9a0613033e62585fc6a4eba400f6dae813cddf0f029f",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 41,
+          "order_sha256": "a2b4a669fef6b62076c8dc815e5dbf7399ed5eb4eafaa8a480fd3b2382f4f375",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 42,
+          "order_sha256": "e49bd99e1a7673959bbbbef93e4719694bcc8a343fcb88bae218467d4ba615bb",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 43,
+          "order_sha256": "ad8462e01a861facf5d603ca0d8c5f3bec6db4ef83c933fe42253434bb740f40",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 44,
+          "order_sha256": "6c2864af89e8262ab4a07904d44aa36cced1b8bedafe4c47c6bf73729ab2abc0",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 45,
+          "order_sha256": "62a9e0d9136d138a49495c9845ef4fbbe2655748bb72350d28f61fa6a40f3069",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 46,
+          "order_sha256": "e59366453dd99ddba0e7836838823f668476e93f53157b8588daf724a70550a0",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 47,
+          "order_sha256": "583d4003ca0ed3f748af00886e6708ec3048936e2f7fcc80af7352067d338284",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 48,
+          "order_sha256": "c3d016d3c8f2df008f660525054f4f81625e37e3737d87d04ebb070d2055bc5c",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 49,
+          "order_sha256": "b9ad79fe7ee41701527e8007f2278666341e59c026ba96e883192237c351e894",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 50,
+          "order_sha256": "8907598603d603cb28be7590a05ab002b745bccdb661745a34264ba4d9b5ca83",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        }
+      ]
+    },
+    {
+      "K": 8,
+      "seed": 1,
+      "stage2_epochs": 40,
+      "all_checks": true,
+      "distinct_epoch_orders": 40,
+      "epochs": [
+        {
+          "epoch": 11,
+          "order_sha256": "d2e96cb955be44a5e42defd429fd40a461c5ba05a1fe44dbcebe23da2152a7f6",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 12,
+          "order_sha256": "5e42e487141713b0854b3ac985448949439326f4cb6987411b00c2bed3d464a2",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 13,
+          "order_sha256": "94d91aea3c4cef8916a2c0738f37d82ca234aa6788ad4f49926c3a90029b2403",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 14,
+          "order_sha256": "7cbb9399404066773ce67e500896a3e9b7d4ada67d1cb5b423f4226bf3421389",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 15,
+          "order_sha256": "5c37f9206afe2f43379f8e429615b945f474c038ef28f167f4e95747fc7fa1cc",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 16,
+          "order_sha256": "af854fe222012d8bfe74592927e5fdd7b53497abab28a02db08831a915b3d1b1",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 17,
+          "order_sha256": "cfd0d2a9fb05d56b480e635f24a3dfcc1d53089e0663e7d74a2c0fb01acff0bb",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 18,
+          "order_sha256": "6cb008e79e82164a78c19fa9f3e6a0ad854d018aad9551a6b5f7b36c049ccbcf",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 19,
+          "order_sha256": "d85035191c9f9529e1408febdb0bbe3570d08f6ff969b493902d11459df1dd71",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 20,
+          "order_sha256": "dda1bbc2c166447164a814236b7e68b605122cd9fc23a82724abd11f1536cf02",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 21,
+          "order_sha256": "5002b81708a7d81d7d59ec34b32f5e356a55de736f298248d5151f27dadd5645",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 22,
+          "order_sha256": "22925a9e5fa6d0ce9ef57adb9f0ae07c708096d088d7fcb8735063350537452b",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 23,
+          "order_sha256": "76e9889ec8649eccac6efa40f08395be33689b329d7dcd58a91e2762fd74ab1e",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 24,
+          "order_sha256": "505835c439d32202044dfb453f088b9156ca3e6aab1d61caacdb598a25c05158",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 25,
+          "order_sha256": "eb7302b7721a67df56cca1ba870c90e85e5f84895332054665bb4d08ab1c1930",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 26,
+          "order_sha256": "8d2a0e5cf80ea3a25c272c6836d2e29cf2488e371c7d43bf001197f01f38a895",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 27,
+          "order_sha256": "c8d089143d9aa581c9abfc59c011fc757e508b61d11f7ed6d9959d1eb59e7beb",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 28,
+          "order_sha256": "eb90f5452b787197f5a355cf6580ebc9cdc0c9feb3789ae42f0ccdfb1a4f58fa",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 29,
+          "order_sha256": "d7bd2295fef7c5f053d0533b6058d67478a6b85010217732f3c14f48a72e17fd",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 30,
+          "order_sha256": "c9eaf55ed749dea164f72d69c0447c2f196a5680987bc2b6262c07338a04e386",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 31,
+          "order_sha256": "27943a3f89ecc9d66b584da6eb4e5cbe7e71bc745410e74f8f5d676e6e2aeaba",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 32,
+          "order_sha256": "e3505b5cec09f7b321859fe09e77d5ad960a03088b1ce1773e18d278e722e367",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 33,
+          "order_sha256": "4a4de47b4e53d33da2bd7558fbbbe0b087714553db189527f02db95a08236cf5",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 34,
+          "order_sha256": "1654a88870269f0033ce5feadd01e1aacc465bd67838cbef69b98f4d2a4e778c",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 35,
+          "order_sha256": "e2077fb9a976ea087e22a1ce787e35507192cbb4181e7faadacf70f0f7ebb0b0",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 36,
+          "order_sha256": "741420e087b1d14edc0ab302b5a546be44598cf1688ad796a7566ce9a9e4bb39",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 37,
+          "order_sha256": "e493490a3538de2f277ee9050edb02a71510234abe46727a3436182a26a0054f",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 38,
+          "order_sha256": "3bfb0ded2e9dc8f6af7335a3e860a327015756d290a1909fe6cf20a2bba3c417",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 39,
+          "order_sha256": "7143b0849ba5c80382f881eae32ae80ad19638dc790290e648dcfed120dd6424",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 40,
+          "order_sha256": "a54c42575eb672ddb3345738ccef9cd20b0ee055f45f945b53e3117d40e2f2ff",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 41,
+          "order_sha256": "c24d1499b583eb1a6c39184fcdfb7ecfbb20c305e1857fcc7d3e1ccacead7cda",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 42,
+          "order_sha256": "fab6e7afb9126933220aee2243f12716b5cc9dbf3a27b65d783f6870bb5fa4a2",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 43,
+          "order_sha256": "4e1483849b2daad94b4fcc55661588db9a6ecb17dfeffff05c46c24646b686d6",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 44,
+          "order_sha256": "e83c0aed0de3c6cfb6a5a832bfd1aed5fb181df85abb385a927fab8374ad775c",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 45,
+          "order_sha256": "4422abf1d5a16c6282a7e60b37967128fc7d0284bc13a81d46dfcc488e9da5a2",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 46,
+          "order_sha256": "2f83fea9503948a3a0bdd53073bf4e24cabe6a935d716cdf3717683a554bccb5",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 47,
+          "order_sha256": "61cdf029cd7041fd5f9db650ae0b08b59cdf603faa190df301defae31cbedaef",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 48,
+          "order_sha256": "142c78fa19f1ba290b6648636224a3a1eea34920edfa653652ac2415255c9c93",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 49,
+          "order_sha256": "86ab17290177ad455e08020c2e790164de489be01c2d02fe39b216667aa08aba",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 50,
+          "order_sha256": "e27bbfff6c326d49927951b602f96ca2dbe719f6ec21e7f48f09730ed5d8ab1a",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        }
+      ]
+    },
+    {
+      "K": 8,
+      "seed": 2,
+      "stage2_epochs": 40,
+      "all_checks": true,
+      "distinct_epoch_orders": 40,
+      "epochs": [
+        {
+          "epoch": 11,
+          "order_sha256": "1ab8c9967da67b526ee0057bfedfec7d3f7dc82696ce50d9118119092a9a42f0",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 12,
+          "order_sha256": "cc611726836d6d077412afa79f5af794487c3a2635da1dd905d5b836b6c4c697",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 13,
+          "order_sha256": "2c2eb2a0f5c39c57e27c8dacadb7d27c2b4e7f19253a909e5ebbd9169a38179e",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 14,
+          "order_sha256": "07e80de565ad9b0ac31f94d14bb8d743209292a3cf551b08900512193ebc3dcc",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 15,
+          "order_sha256": "bbb67872954727ea599c266240a1ec48889fd241301dfa3bdb3b2eb4e74f8671",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 16,
+          "order_sha256": "53c5d29945101ac50b9f9d3d95b300021543e68af3c62a51daff50802ded0139",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 17,
+          "order_sha256": "c69e0dcb9e02d3ce88084f23dea4f217f7748a95add317c5dd1bbfcd09ad90da",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 18,
+          "order_sha256": "1f00c9e88d9baf5c2623fd1995d8e037beb5383471866e8534231b761fcc07c9",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 19,
+          "order_sha256": "4b84ef69dfb7778b9b66f59c648f8ec6ca65b85b600e0f54a9f11bf244b47796",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 20,
+          "order_sha256": "7d4d9ab525206ca25f4c259ca30d132d03b8044b9b16863ac9f4731fa096ebe2",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 21,
+          "order_sha256": "e3da1fa70404120717e606d4392a04d2e692245710acd1dfef3174f6f54f42f4",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 22,
+          "order_sha256": "792abbbf6ef05dccf4eb013bc75571a74c2edfb634ccbf55aa2643b320966b4a",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 23,
+          "order_sha256": "35a9d9942a8568600ec7aaefc60fe0d9aad98a6c59c09ae76a5e6a05fac86c33",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 24,
+          "order_sha256": "3b6f45882885a248ae94d994a038128ec1a7d0258191075809707555e2bdc853",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 25,
+          "order_sha256": "0afe5877d51b5156fd08459bc26b7bb78bd66c35db8512ce72b240c50d66b9b8",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 26,
+          "order_sha256": "9fa943130e2191c5c59f436f4ecb15c30d064e834a6b0c0f7d917bd1c6da1191",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 27,
+          "order_sha256": "a5383508fbcd4c834f1eafe32a70b2c60ac16fdfc925a7444fbda78a4ca7a0b0",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 28,
+          "order_sha256": "eef2bceb276e13635498323b26812ade184912807b1d269d35aef1778fba9a38",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 29,
+          "order_sha256": "8da1cff3d4293e81a4ca71a8cc346581af4a0d6eb4ea19e5c26e17cafa9cd49d",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 30,
+          "order_sha256": "b902b20145474a299dd2ba96c60cd5809a12c16babe6ec5b29007eb32073dbb3",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 31,
+          "order_sha256": "33b16c3ea947b6f551cce0a15f31ea0dc173a640af3155806e1c0c66992e9191",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 32,
+          "order_sha256": "962908504adb7626c6a0f92a4aab0670ad4f533f304540ec7c737a6222d3e159",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 33,
+          "order_sha256": "45241d667834b3b72767ff88933643ed3163dd2ae7a7ff036695f2eb0c731780",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 34,
+          "order_sha256": "c097ad238091e180b186a08653655d679f33f75027bf78bb7a9fbac4b93ac4ae",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 35,
+          "order_sha256": "61a5da29677399418882b2d258cd81e542bea48770bd20af0f79b8679dcf55b1",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 36,
+          "order_sha256": "11402571608623e31b513b351839b290e31ec81089f5b0c0efc59cc74d0de5f7",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 37,
+          "order_sha256": "f84f58b839eea83ba1f79335d4c7da0adde88776ea91810ce480b6f8e6dcd1f2",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 38,
+          "order_sha256": "44b13e3e8af458b4b02d26a81f408bc5381388819f0626f32a057cf9250f4a79",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 39,
+          "order_sha256": "b7fcb4b3c5da7da32d015f87f0ed6ac311408acd4398b352fb681d1467aa1575",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 40,
+          "order_sha256": "f704d703b6b53f7d13b7c64b32be69977187b3c78190149a03a55b98878a0db4",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 41,
+          "order_sha256": "5a2491eef27932f72e96003bd2d73fe7dcd2b7c8431bde51f436157ad4c541b4",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 42,
+          "order_sha256": "71d90021827132b232422c39eea3080931fa8bae1a11ca27524b9bf11fe4cc17",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 43,
+          "order_sha256": "cb026aead9838be3b8e34c6b8532c3cdd1e30f350465b745d74dd0ea95c716f3",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 44,
+          "order_sha256": "9db82ab3cf76ff999b7b0fc01d1da6f4afec4ac0cdd9de0c7a0f20c305fa30a6",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 45,
+          "order_sha256": "e2e8e5837de19ea5e8045f5d80a1cfb9cd5be617ef6eaabb777f59dfb0232d24",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 46,
+          "order_sha256": "f6b771614d0280a865e9b92ae2c20e976671d9fe5a8bb66650f1b6a724777296",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 47,
+          "order_sha256": "babed7cf0c8d092719b41821a1fca46635c11725904324c0596cb26e6a77971b",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 48,
+          "order_sha256": "83cdf6c0c99dc488d9cd19f18956b26f61e5de5845eda55ecdfb85f0211e4713",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 49,
+          "order_sha256": "e2b6a6e6d48d3307faca8c0c271ac56c90b0ba7068a1fae42ba0adb884aeab63",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 50,
+          "order_sha256": "37a6da8074598b5d135c437c3fcac862f293a8857a201ffe06c94c327d80618c",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        }
+      ]
+    },
+    {
+      "K": 8,
+      "seed": 3,
+      "stage2_epochs": 40,
+      "all_checks": true,
+      "distinct_epoch_orders": 40,
+      "epochs": [
+        {
+          "epoch": 11,
+          "order_sha256": "151aa5f0f5fd4cbc299af2761b3aee5aa87194981cc2308db5af0cb6db09a6f9",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 12,
+          "order_sha256": "8c4abb360cacd774c731d2127cb13dd76c00aaea8bf069455c87cc46aad30da6",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 13,
+          "order_sha256": "d8932f41dedb9b07ddbe7e49f1362eb21f0d3d0493e6fe7d07761653b0dd00fb",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 14,
+          "order_sha256": "230513f81ae35eb16b2071bfcc181f1714bfd443a91b8c9206b97842c97b4340",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 15,
+          "order_sha256": "7438b89d421193f1ea8a0f6c1d1206a6184e3219670556abad5e59a289a20d38",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 16,
+          "order_sha256": "c762d1fab6b6db3c1891e5f860e2f4d2080737818e3acdeffdb763154423183d",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 17,
+          "order_sha256": "630d70b5e3ca43655752b2e173cd1d544a54b50f0a0cc10f3003f264f8201c95",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 18,
+          "order_sha256": "8297a7889ccd6773112a53032b6908f53692579d332bc72c5f99444afb813f6e",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 19,
+          "order_sha256": "6a6f9f35e62615a8acc47487adaf16a8c1c6852c18abc705a15ae1f04fb02531",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 20,
+          "order_sha256": "3369588dda00681f7186cf7509f0faaf8e4a0d95012e439ebdd38e2755009d9c",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 21,
+          "order_sha256": "a71a9b5b935e22ec6da1847e1c75d058974705321b9115a8b9a7c91ebfbdf745",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 22,
+          "order_sha256": "a59c91578a4978df2075da9d54df44aca20635599b910b5a71546ec5d91bdf15",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 23,
+          "order_sha256": "ab1a517985ae5a42646a949c25211f3fee9a8a2a8c99c9db3134e38724809f1b",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 24,
+          "order_sha256": "b207daafb37e0e762af782ef425d479e1853e7cb79ce50e667ab65367891b045",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 25,
+          "order_sha256": "b7a2a81429b4b67c4c170da639709a38ab1f0d429bed719ee391731536a10a0f",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 26,
+          "order_sha256": "8fe97394bfb692d84e50d8e86ddf87ea7c857c5a31027787482366f8e62c9fa9",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 27,
+          "order_sha256": "7991f6d4cd26ce05179346b49045a9e4cb05fa88ca2e49263dc99f7344cde999",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 28,
+          "order_sha256": "a3cc71a62f69c30780492a234be7e0fbd72e40cb195faec18ac883a11545a456",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 29,
+          "order_sha256": "ca52e6cdf8f1fb2a7eb034c34d39e3487c2d64d185ce2d82943d675508165551",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 30,
+          "order_sha256": "294de4011a99490ca9bcfdd09dc8237d20fe11f7815921aea17845230dc09fd0",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 31,
+          "order_sha256": "a82dff0a7546c51d69d21d34f7b4e2c521be88eb84f4c43f93871a21e5c8e412",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 32,
+          "order_sha256": "cfd51e7c31d469db2fac9f4226769e01f784e037cace1d15c38b16f1bc8ccd2b",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 33,
+          "order_sha256": "a4fa807bf38aaa233d5b1da6ff3fed48e430674ffcb840115b10b66ac11fba9c",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 34,
+          "order_sha256": "20423118a1ede8892389c91fc9a48c34111e1692b3218ff8e1609d0bd0ca5aab",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 35,
+          "order_sha256": "26ecf0c25479a7efad6791effcc0aa0b13de33427994810918971488e1ca1df6",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 36,
+          "order_sha256": "45cc478015de426b82344472c8469810604a6fbdac11f2cff6dcc710c7dc0d61",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 37,
+          "order_sha256": "84f0f3e5b376a52ed56c746f1dc7b3f0555ba88c120e25c0add71cfa42415148",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 38,
+          "order_sha256": "a11fc019310e227defa30da38c0c829b082ba4aa84ab2ead091b0a82e8fe284d",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 39,
+          "order_sha256": "ce4ae39273e01a7994b1925efd64058f2e0db5498194cfcf15359602e3efc49b",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 40,
+          "order_sha256": "42c2373d65d699453945365a7ef28b439c67be6de387c0c577d320244653d0b6",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 41,
+          "order_sha256": "6e512ccac3668e1f8290049e36ad8d39ff4948588422aaa18779a55e9f6072a3",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 42,
+          "order_sha256": "49dc0a8ee7b96f5635f33817d2a8450e78bbe53dc72649c322e0603de28a2934",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 43,
+          "order_sha256": "0073fb740dce9892cff74998940505f844422f31e9fe884a8b74ad7d6b6eab51",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 44,
+          "order_sha256": "7456b12e93324002664cf0a27287d11f13132004ae4af23ed55f449e5efe70b8",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 45,
+          "order_sha256": "0e8e7177157ceaf1ffab6a73660b20aaab94bd35ce2e6c2f649e0ff54cbb79a2",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 46,
+          "order_sha256": "b12942375fee57a2efebfeb2350fbc7bfc7904a04bb1dbd3c6793e154b906719",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 47,
+          "order_sha256": "f9f2955171b88f16c357fb48fab7a4e6f347c752cb4e369a3bbb1ed682e69614",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 48,
+          "order_sha256": "d9fc7a9b65ee6614f581ac173a3238fcda6071f66b47aaae75282eabdbbd305f",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 49,
+          "order_sha256": "0299aee75b11944368834645cb173fa333144a89d840700fe6129c019ed7f32b",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 50,
+          "order_sha256": "6c3107bda3a5a3c6aded15040b56cda6f91557e49f39fdd4049368955955dcd9",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        }
+      ]
+    },
+    {
+      "K": 16,
+      "seed": 1,
+      "stage2_epochs": 40,
+      "all_checks": true,
+      "distinct_epoch_orders": 40,
+      "epochs": [
+        {
+          "epoch": 11,
+          "order_sha256": "349a86fb811784bf4692f26dce7cba6470595447b37d6ce27678224cc3a356ab",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 12,
+          "order_sha256": "ca11b4e071c607685ab7fb158d812902f682af4c622ccc8d3c7e79faaad61c94",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 13,
+          "order_sha256": "1da7ecf887ef164449d1ccfaf28feee38a9893cc5648d5a8675557855a2be067",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 14,
+          "order_sha256": "1147f8fa6523085cabe096dd6f224c7282c256fd526fcee41e94b850a873c425",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 15,
+          "order_sha256": "6017314b256da9148f8e3d76e3d66a87ccc4293c2102c197c3b86aa0b4bdef9b",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 16,
+          "order_sha256": "62ca09385ca8729d424554b09c040cf788a7b86ff8871fd984f71a92565d1db6",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 17,
+          "order_sha256": "4064d2d7186bab7ae5398fe7a8a035c4c95da10be708fbc29d95bcee3a4d30a1",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 18,
+          "order_sha256": "36c627e47de440d0ec6f80634ef2f05c3c92446cedd27ce29f16df9b054bb747",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 19,
+          "order_sha256": "720719bfad646aa791a88fa434abcca43765fe92d94f7576deeac66460c29725",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 20,
+          "order_sha256": "93608b31db228a7f91451bfb10a3be2a9b8e12299089d61d58e28f1e2adf8473",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 21,
+          "order_sha256": "456db69e0a60267fd3190648ce1283e2d4e12c288c56584106ef96471b3ae065",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 22,
+          "order_sha256": "a1e7a6000bfd3d9c31ac28b9cf58403e692421ba541d92a717bf208ca9ca2f70",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 23,
+          "order_sha256": "7c366e5c6824acbf33ea2ea0b2b2cb9078126ea8bf42f213cf4a72d15ad47e2b",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 24,
+          "order_sha256": "820b791de978da579190cbe49cf18420b70a96b07fffaa545aa69ea52c264f29",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 25,
+          "order_sha256": "8b5f16024ea390010bf57c84867682d64465d352652429cf858bbd07e5b61285",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 26,
+          "order_sha256": "ebc77b69fc27c3fb1e1ea9518128c5e7804ceeb7e9033baf0809322b0a19f6b6",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 27,
+          "order_sha256": "f323b789b3452ea005e2d9bce890e49d05603cb2fea52e6260fc102ddc6a7635",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 28,
+          "order_sha256": "aed78b90cf6c7d70cf0f07039e1208d83bceca3432e7fa16d4a040b93339c151",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 29,
+          "order_sha256": "7ca078480cb3d152be28d7a3b2b5e583a6aab2c8bb3a3d2a78d57054a5d83646",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 30,
+          "order_sha256": "7387bdd88c5b22db6f2e06120ecc364628da13aaab61b3fe31d904748f245155",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 31,
+          "order_sha256": "772276b5e3abe0f8e3e0555fcf43f41603ade2fd740c7cd30028e1147911f29d",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 32,
+          "order_sha256": "52f4451216f09ea15e36483c24b78567782a2202b85bf484318f9c0450ea20ce",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 33,
+          "order_sha256": "afb1ab9f002fa62b0676dce64a7d342491893848d1734a3653f9e43feba89255",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 34,
+          "order_sha256": "18dab5f349519fe7395a472ca0d3647cee1aec378ec5dfa9fe116ed67b32592c",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 35,
+          "order_sha256": "3c3903ce8e6cf2ef20208d1234766548ed955783d54162de23b84a8222912437",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 36,
+          "order_sha256": "83346dc441135f928cd2897917db97775b59298cec780fcfce183c649818b1b8",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 37,
+          "order_sha256": "66192051432896e63c8cd17c7a6c87670f8cd7b40affa82dd76a1884474e0ca2",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 38,
+          "order_sha256": "f5e4f8de72b59f5597ea094399dcd8702a858fedae7f5ae235f5ca2b29719747",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 39,
+          "order_sha256": "ae727ddc7f6a306beeb7abc52cdaf868c1da1bee2c79ad8e510225904fda0fd0",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 40,
+          "order_sha256": "095e59a942513ee3b45bf6afdef7b155c2b562bd8fde62345641046ee62eeb9b",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 41,
+          "order_sha256": "fae311ba9f6561345d38a0820525abfdf6a81283a55f35581c06320689643c56",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 42,
+          "order_sha256": "7fa4b4e60a7d29fcd174fe1ef343c9b039804ab0f50ef7174abe8b6971564de8",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 43,
+          "order_sha256": "f4c9639753d89af537af76f6da5b80c7c2a9a5c7d7dcc77db13f82c7f7367c63",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 44,
+          "order_sha256": "e341c072906587e15e37f7da55a5558b62c2a65c729bc3e7d131c759738e3c8d",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 45,
+          "order_sha256": "fb4b04296477dc74a129bbd7f8b4f628f7b52e6c80665cc3b83060007e89a592",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 46,
+          "order_sha256": "0704997e565bbf429b6c7c7e340cca1d6fd28dd63a28b57087542cc16f9d6758",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 47,
+          "order_sha256": "d2986ef39f55cd7030db74120790ad16dbd103b4f006aec42d4a884cd671138e",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 48,
+          "order_sha256": "172617f7094680e855b3936e966fa82654fed4f3c78d902dc353cd2e4173c7b4",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 49,
+          "order_sha256": "4758d380217e1c995001956f33aa74dd01c02fc04f3e76152602ac5b65dcb155",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 50,
+          "order_sha256": "bfe572b4e981276eeff3616d11df9dcdc69452dc6ccececd16c99cb0bddfabb0",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        }
+      ]
+    },
+    {
+      "K": 16,
+      "seed": 2,
+      "stage2_epochs": 40,
+      "all_checks": true,
+      "distinct_epoch_orders": 40,
+      "epochs": [
+        {
+          "epoch": 11,
+          "order_sha256": "6f275f1f16df5c0d52492b44eb530555aa41c58c0cfaaed6f62bbae81042fd21",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 12,
+          "order_sha256": "79382d7b52f3d2dafb648d6071ae1f8adc5b3925f99fd24363f0f05831213e96",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 13,
+          "order_sha256": "f51e1361089f5cbd2274c89e9b08367d3fb6e09fba03a4948c5966f31eee2798",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 14,
+          "order_sha256": "4c555dc7dc11037db8e0efa923bc04312be56ddaba1ebbf6120b63f2bf842a90",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 15,
+          "order_sha256": "08fc6b450e8017dc0e168a261896ad47f27ebcd847a1e3170c6ddfbc07515ad6",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 16,
+          "order_sha256": "296db999ea8d22d8fdebb451ac10f7edb0d94b07d692536804297bac3dabdec6",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 17,
+          "order_sha256": "1701424d0fd59d6ba91dbd451b7c5c729beeca5f1fe6c19ec930a4a8f5bb3210",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 18,
+          "order_sha256": "369ac21f21700833a0498d72aa3a1d829a3398649ec99e2860769086e18185cd",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 19,
+          "order_sha256": "f7ebe73ad3d49d4e2960be34be34d24717f08f276ef2c4f3afecd55614f7828b",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 20,
+          "order_sha256": "39a67be08bf146f0f73713449fc569ae45233b4dbd44110c0ab89b568f05890b",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 21,
+          "order_sha256": "2934d67293119d3f88184ed233ab753a74bd8f3df2b37916cf91732d8ebdcc88",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 22,
+          "order_sha256": "67e7de568a568887d081a5907b4256045f3765fb2cc5e669c030cd0093168925",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 23,
+          "order_sha256": "10004f64db5524f08625c0a23c6a820a0583f5b8c2f5d4f81b9902ac98642824",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 24,
+          "order_sha256": "f8f40add15d19d31c675dac2acb5f5d6564829d7705f5e2e7184b11012987f4f",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 25,
+          "order_sha256": "90248fd7e24da2e95e37d44f3b461c7b7d8c3f9067fbef9461ee4cebc100ebc3",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 26,
+          "order_sha256": "b98f085dea9d982ca1bac73a6110d4ba0ac511a117dceef686153f87ded89775",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 27,
+          "order_sha256": "d34d2913be613e6a0f95ad0b12957e905a59cd0c2cfc6102ebe7c3b2c3c582c9",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 28,
+          "order_sha256": "aa7b983d33f362c18cd0d87babd7043480bea8eb5a352096cd496af574e20bc6",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 29,
+          "order_sha256": "750b2b0b2211076479637bc94e388cae5958ed66cb6f12c6f4745838e0ece085",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 30,
+          "order_sha256": "cb755653f1eca8bea81aaea2f02afe6f158127b2396cd3f180368309b32b980f",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 31,
+          "order_sha256": "267d8ee3a7af37f1d5a585f258bfefabb0822539e5f1f4bbe13739f36c8d7667",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 32,
+          "order_sha256": "17b0505ab2532a162647f21a5c254840153675e252acfe54c8deaf2cfc2e0e4f",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 33,
+          "order_sha256": "8cdccc10645b017932766e4cb7b133bebeba38b7957555c3883a1b2b73bf4bae",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 34,
+          "order_sha256": "b0572ee368021a3b7dd850f50753523007ed7d3a23867ab525152f728480d7fa",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 35,
+          "order_sha256": "5a0853c3d7c3679bf2f6aa6667e48ae3b6fa7e2fb06848577e5574c9dfb97939",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 36,
+          "order_sha256": "ef52c323e42f574c0b72c1c8ccad8e2d6529df7b66b9be0cc8cd2b345c6679ac",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 37,
+          "order_sha256": "b5da7da79d0187348c6db14e0fdce70f9753bdb0db23c0f430cfc3f75f3f9645",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 38,
+          "order_sha256": "ada747e2956bb8115c58f658cb32ca38f9bbec0b0d54b33d2dc2dc6eef6ea4d0",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 39,
+          "order_sha256": "a86920a83be4d86657041f94f3bdf658d321db9bcf2f6b7bc9ec954a80115445",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 40,
+          "order_sha256": "bff48124e03d28088eb0a42f6bd2a7c5b6101ccb18a729c71cbff2f8f47aa06a",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 41,
+          "order_sha256": "72acefc709521fd8555c807330245ec5f9f47216be8fd78d75999b14cd70a7d4",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 42,
+          "order_sha256": "e74d96bb81cf2979b089be5b448816e723f9e5a3873dc5f2a08c8ba331b332a8",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 43,
+          "order_sha256": "3d00a55a1a8a842eae750b3fa4eae49e32848a2736aefa3ec45d4a16bb6962d6",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 44,
+          "order_sha256": "2f31f4b9e3fcb82d7f2f91742b61368c8154349a0d6ae2037900197b274b1613",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 45,
+          "order_sha256": "df3aeb809be4ea02cafa9c72b174e4bb3a1239f0dc36b70e88456667ac4c2fea",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 46,
+          "order_sha256": "6e43d9642e722561e94f9bb7c2ada332949aa4daf2f9790e2d80709110c3c653",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 47,
+          "order_sha256": "36413abf763285d6ba85cb74f29fdbf0592f4c44c30a321730befabbbe210491",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 48,
+          "order_sha256": "5ef8a6c35f93f6a9c2938b6e046a10385b59694b75eb4469463948de596f5782",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 49,
+          "order_sha256": "79f93ebf4e7ea05d7d2fb15c00f1b35fb102b9eeed9f8d1dbdf5a3167945831f",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 50,
+          "order_sha256": "772805c258965467c3bae39191a10082f53ba83c09a726d1c85cec9f27708d71",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        }
+      ]
+    },
+    {
+      "K": 16,
+      "seed": 3,
+      "stage2_epochs": 40,
+      "all_checks": true,
+      "distinct_epoch_orders": 40,
+      "epochs": [
+        {
+          "epoch": 11,
+          "order_sha256": "99d043a79b3f5a1b24b16c807c6b0f90b26d962202507549119433a59fd94d88",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 12,
+          "order_sha256": "3ddb90e71a9878c641c20baae5240eef38c8185aa9ca94c8a1e405dd5665e810",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 13,
+          "order_sha256": "64b18761b1863673e8aad0f1b2e6af90e859bf6f19a5f5f73be592ed75788dfb",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 14,
+          "order_sha256": "cbca74203b3e9473b3c079b6c9aa31032b4b477f21cfac9800ae7c06744be45c",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 15,
+          "order_sha256": "dc353aec9ce1ae8126fdef18d6f77672dfc376bd4205b5e9c738515f92dd9382",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 16,
+          "order_sha256": "eb704dcd7ec368d034f2fc0feafbd8da0bc2510769dcbf501a23cbb5173f81f2",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 17,
+          "order_sha256": "6a2e1fc5946395670a41b220587ea041216d6c42e09e4cfe994b1a9701e38090",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 18,
+          "order_sha256": "7fea03b09eea91992a3cefc2a609bab625c18d68ffca5f206140b5777ab6820f",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 19,
+          "order_sha256": "4902129a46dd9e290dbde8cb8afbe1d90349e4e42a4c81803c4c3dfa1b4a795c",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 20,
+          "order_sha256": "a5917894648d11801467b492f7f66954d23d6da7bf0571b2bf97846235ef36e8",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 21,
+          "order_sha256": "3efd1b3b531671ea928bd2ff793028a7e74f8186c59fae2f354d659e2e8cf817",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 22,
+          "order_sha256": "a4f97e5c202e0483722b96f5da8e9aba62f133bc1bac4daa2fee01e8e7ab5d21",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 23,
+          "order_sha256": "da75dcb07cd86684bbe2f286870d9ab584808d8d4819c2915f3ff5667311e067",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 24,
+          "order_sha256": "abd388b05d4c60044af26a3c98a6c700f947ada9cf728162cfcdf9c521c6de27",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 25,
+          "order_sha256": "ad297ed6e4abb97bbd90c80e581cc296cdd9fe44a81d5e8d4f5a10852a5009f5",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 26,
+          "order_sha256": "d2e73129b51521be8e5c65ef9be243df4dd7cebcb237f44eba9f91095c42f663",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 27,
+          "order_sha256": "a29b16b4a8113cfbb7d7fbdfe09f4e62652f0081bd534e077a8a6cf4459e3bb4",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 28,
+          "order_sha256": "dc8c623bab5e6edc1a1bf77c343300c1325c7646808d5e6d37f71a98b4ae05dd",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 29,
+          "order_sha256": "caf1f4fd2b273b037436da3563894d0e3d3b0d741a7738045ca4e637a82917bb",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 30,
+          "order_sha256": "89d41f825474e7cce50b7f9628b9835a9b6b8d76374982611d703ff44003a193",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 31,
+          "order_sha256": "477cb84dfe9f056d663b7a73a27872c7a8e1e9c1064280e5cdde5e0dc37ad42d",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 32,
+          "order_sha256": "4abe07a3d7ce38e258f2818b30073134ccaa61052ce955f2482a30d827c45b3f",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 33,
+          "order_sha256": "efc5e445806b67823b5180276d13d6214e87642b09c8f0de1aa77163b6c94058",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 34,
+          "order_sha256": "13d252c40160758381f8094289fdfefaaa1cbb0a4b84d1f41187fe84d64c8d57",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 35,
+          "order_sha256": "501ef9995a3dea68a7797accca88aca10b2c352590d2963b6479eccc7c033c10",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 36,
+          "order_sha256": "b8186bfe71927760290107f0bd96a481a2ad81fabe833f03153d92ba16a05d6b",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 37,
+          "order_sha256": "528391a1dac1c088f30274662ef68a66ae893bc7300e18f0f77c99222e3f719e",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 38,
+          "order_sha256": "8904a24d1aa255a85d1ee7e4dd853274ff95f081bbb409d4b05ff78daccc27dd",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 39,
+          "order_sha256": "6e85d001af41b85fd1bd05e703e4cbc337890b543ff926149d3d0b00b79e3851",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 40,
+          "order_sha256": "77b8087092b4d3bd09b0deca0a3ebffa0931fb4a3ec8aa0bee2aa43cb97255ed",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 41,
+          "order_sha256": "6a66a58c68f3b56e13ed860d89cf114c940c7d3fb82612a45163a809d6da2ed5",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 42,
+          "order_sha256": "cd4df122bda9208153dfde8cbad2f07397d0dd49ac7d37f5fd5a7ecc100ac574",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 43,
+          "order_sha256": "8e202acf56fcc82bdc52ebb502ef800ad93c38ebac54cceb8e47b1b65cc03416",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 44,
+          "order_sha256": "5ffa0d164fa16b5d5b8576c6f4afd7ac7adcacda20d58603e0ab5fab642a13eb",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 45,
+          "order_sha256": "14f0afdfd89a022d816d1151d24246a146e507f2ad74b278a564bc79698d747e",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 46,
+          "order_sha256": "dc3a8d2386421c1bd720bec4a0ca46bc5c81495518fb271830620726cd26af2d",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 47,
+          "order_sha256": "c1f719b8cf507cc7bca59f15483d73f21b5e674f0d9939dfba4778a437867ca7",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 48,
+          "order_sha256": "a2acd67514eb785d87702c75a03253e08299a25b5fc7040b87db0f6ca5ceae16",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 49,
+          "order_sha256": "b3b959769fe34e7da8d1c6983b4bbbdd2e16eb223e98dfcd17340ca85ef46f94",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        },
+        {
+          "epoch": 50,
+          "order_sha256": "ca40de4bd25541c347a7ef00f24391d54cd9ab6325d52a0de0a86b2282ebfd1e",
+          "groups_eq_K": true,
+          "each_group_one_per_class": true,
+          "each_image_once": true,
+          "deterministic": true
+        }
+      ]
+    }
+  ],
+  "content_sha256": "265cbe37777c93fe4cfd749105e9bf20255cf01d5ee3c3ff02acdce80a370ad7"
+}

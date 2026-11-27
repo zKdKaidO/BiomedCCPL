@@ -1,0 +1,46 @@
+run_id,K,seed,path,late_training_objective_ce_last5,flag_high_late_training_ce,max_predicted_class_share,flag_single_class_collapse,min_class_recall,low_recall_classes,flag_low_class_recall,val_margin_median,interclass_std_ratio_vs_global,flag_severe_logit_compression
+BTMRI.K1.seed1.M8,1,1,combined,0.499725,False,0.324593,False,0.32549,,False,0.815172,0.51207,False
+BTMRI.K1.seed1.M8,1,1,global,,,0.322785,False,0.32549,,False,1.558292,1.0,False
+BTMRI.K1.seed1.M8,1,1,vgap,,,0.380651,False,0.184314,meningioma tumor,True,0.063636,0.026731,True
+BTMRI.K1.seed2.M8,1,2,combined,0.536529,False,0.545208,False,0.078431,meningioma tumor,True,0.809675,0.59927,False
+BTMRI.K1.seed2.M8,1,2,global,,,0.497288,False,0.137255,meningioma tumor,True,1.119003,1.0,False
+BTMRI.K1.seed2.M8,1,2,vgap,,,0.553345,False,0.0,meningioma tumor,True,0.422113,0.213563,True
+BTMRI.K1.seed3.M8,1,3,combined,0.52047,False,0.377939,False,0.266667,meningioma tumor,True,1.259306,0.776718,False
+BTMRI.K1.seed3.M8,1,3,global,,,0.462025,False,0.078431,meningioma tumor,True,1.702393,1.0,False
+BTMRI.K1.seed3.M8,1,3,vgap,,,0.316456,False,0.439216,,False,0.915051,0.583658,False
+BTMRI.K2.seed1.M8,2,1,combined,0.731313,True,0.349005,False,0.159091,glioma tumor,True,0.582779,0.674155,False
+BTMRI.K2.seed1.M8,2,1,global,,,0.394213,False,0.060606,glioma tumor,True,0.993116,1.0,False
+BTMRI.K2.seed1.M8,2,1,vgap,,,0.320072,False,0.219608,meningioma tumor,True,0.246302,0.376133,True
+BTMRI.K2.seed2.M8,2,2,combined,0.342583,False,0.342676,False,0.458824,,False,1.224586,0.81304,False
+BTMRI.K2.seed2.M8,2,2,global,,,0.266727,False,0.619608,,False,1.380489,1.0,False
+BTMRI.K2.seed2.M8,2,2,vgap,,,0.507233,False,0.160784,meningioma tumor,True,1.237434,0.637599,False
+BTMRI.K2.seed3.M8,2,3,combined,0.192267,False,0.37613,False,0.212121,glioma tumor,True,1.532963,0.900429,False
+BTMRI.K2.seed3.M8,2,3,global,,,0.425859,False,0.141176,meningioma tumor,True,2.311483,1.0,False
+BTMRI.K2.seed3.M8,2,3,vgap,,,0.509042,False,0.026515,glioma tumor;normal brain,True,1.824139,0.986211,False
+BTMRI.K4.seed1.M8,4,1,combined,0.707199,True,0.375226,False,0.32549,,False,0.861996,0.534411,False
+BTMRI.K4.seed1.M8,4,1,global,,,0.383363,False,0.290196,meningioma tumor,True,1.591684,1.0,False
+BTMRI.K4.seed1.M8,4,1,vgap,,,0.475588,False,0.382759,,False,0.161367,0.083601,True
+BTMRI.K4.seed2.M8,4,2,combined,0.559792,False,0.396926,False,0.117647,meningioma tumor,True,1.59601,0.66448,False
+BTMRI.K4.seed2.M8,4,2,global,,,0.34358,False,0.341176,,False,1.838726,1.0,False
+BTMRI.K4.seed2.M8,4,2,vgap,,,0.622966,False,0.003922,meningioma tumor,True,0.94075,0.396528,False
+BTMRI.K4.seed3.M8,4,3,combined,0.403664,False,0.333635,False,0.305882,,False,2.068439,0.96943,False
+BTMRI.K4.seed3.M8,4,3,global,,,0.311031,False,0.439394,,False,1.575499,1.0,False
+BTMRI.K4.seed3.M8,4,3,vgap,,,0.420434,False,0.247059,meningioma tumor,True,1.64543,1.322256,False
+BTMRI.K8.seed1.M8,8,1,combined,0.297951,False,0.275769,False,0.690196,,False,2.525764,1.223334,False
+BTMRI.K8.seed1.M8,8,1,global,,,0.294756,False,0.662069,,False,1.20237,1.0,False
+BTMRI.K8.seed1.M8,8,1,vgap,,,0.300181,False,0.556863,,False,2.914612,1.572796,False
+BTMRI.K8.seed2.M8,8,2,combined,0.43496,False,0.360759,False,0.333333,,False,2.302431,0.826058,False
+BTMRI.K8.seed2.M8,8,2,global,,,0.297468,False,0.412879,,False,1.611454,1.0,False
+BTMRI.K8.seed2.M8,8,2,vgap,,,0.414105,False,0.184314,meningioma tumor,True,2.54796,0.741218,False
+BTMRI.K8.seed3.M8,8,3,combined,0.580234,False,0.379747,False,0.501961,,False,1.535624,0.713484,False
+BTMRI.K8.seed3.M8,8,3,global,,,0.380651,False,0.321569,,False,2.130676,1.0,False
+BTMRI.K8.seed3.M8,8,3,vgap,,,0.327306,False,0.443182,,False,0.869226,0.452196,False
+BTMRI.K16.seed1.M8,16,1,combined,0.488285,False,0.333635,False,0.654902,,False,1.868057,1.000483,False
+BTMRI.K16.seed1.M8,16,1,global,,,0.308318,False,0.627586,,False,0.989037,1.0,False
+BTMRI.K16.seed1.M8,16,1,vgap,,,0.384268,False,0.580392,,False,2.15032,1.07056,False
+BTMRI.K16.seed2.M8,16,2,combined,0.380087,False,0.327306,False,0.628788,,False,3.385914,2.414561,False
+BTMRI.K16.seed2.M8,16,2,global,,,0.355335,False,0.234848,glioma tumor,True,1.303143,1.0,False
+BTMRI.K16.seed2.M8,16,2,vgap,,,0.341772,False,0.643939,,False,4.643229,4.056799,False
+BTMRI.K16.seed3.M8,16,3,combined,0.281973,False,0.266727,False,0.813793,,False,2.382061,1.340661,False
+BTMRI.K16.seed3.M8,16,3,global,,,0.304702,False,0.552941,,False,1.185793,1.0,False
+BTMRI.K16.seed3.M8,16,3,vgap,,,0.326401,False,0.617241,,False,3.926762,1.747435,False

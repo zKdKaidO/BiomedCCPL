@@ -1,0 +1,202 @@
+DATALOADER:
+  K_TRANSFORMS: 1
+  NUM_WORKERS: 0
+  RETURN_IMG0: false
+  TEST:
+    BATCH_SIZE: 16
+    SAMPLER: SequentialSampler
+  TRAIN_U:
+    BATCH_SIZE: 32
+    N_DOMAIN: 0
+    N_INS: 16
+    SAME_AS_X: true
+    SAMPLER: RandomSampler
+  TRAIN_X:
+    BATCH_SIZE: 1
+    N_DOMAIN: 0
+    N_INS: 16
+    SAMPLER: RandomSampler
+DATASET:
+  ALL_AS_UNLABELED: false
+  CIFAR_C_LEVEL: 1
+  CIFAR_C_TYPE: ''
+  NAME: BTMRI
+  NUM_LABELED: -1
+  NUM_SHOTS: 1
+  ROOT: F:\FewShotMedicalVLM\datasets\biomedcoop_official
+  SOURCE_DOMAINS: []
+  STL10_FOLD: -1
+  SUBSAMPLE_CLASSES: all
+  TARGET_DOMAINS: []
+  VAL_PERCENT: 0.1
+EVAL:
+  FULL_VAL: true
+INPUT:
+  COLORJITTER_B: 0.4
+  COLORJITTER_C: 0.4
+  COLORJITTER_H: 0.1
+  COLORJITTER_S: 0.4
+  CROP_PADDING: 4
+  CUTOUT_LEN: 16
+  CUTOUT_N: 1
+  GB_K: 21
+  GB_P: 0.5
+  GN_MEAN: 0.0
+  GN_STD: 0.15
+  INTERPOLATION: bicubic
+  NO_TRANSFORM: false
+  PIXEL_MEAN:
+  - 0.48145466
+  - 0.4578275
+  - 0.40821073
+  PIXEL_STD:
+  - 0.26862954
+  - 0.26130258
+  - 0.27577711
+  RANDAUGMENT_M: 10
+  RANDAUGMENT_N: 2
+  RGS_P: 0.2
+  RRCROP_SCALE:
+  - 0.08
+  - 1.0
+  SIZE:
+  - 224
+  - 224
+  TRANSFORMS:
+  - random_resized_crop
+  - normalize
+MODEL:
+  BACKBONE:
+    NAME: ViT-B/16
+    PRETRAINED: true
+  HEAD:
+    ACTIVATION: relu
+    BN: true
+    DROPOUT: 0.0
+    HIDDEN_LAYERS: []
+    NAME: ''
+  INIT_WEIGHTS: ''
+OPTIM:
+  ADAM_BETA1: 0.9
+  ADAM_BETA2: 0.999
+  BASE_LR_MULT: 0.1
+  GAMMA: 0.1
+  LR: 0.0025
+  LR_SCHEDULER: cosine
+  MAX_EPOCH: 50
+  MOMENTUM: 0.9
+  NAME: sgd
+  NEW_LAYERS: []
+  RMSPROP_ALPHA: 0.99
+  SGD_DAMPNING: 0
+  SGD_NESTEROV: false
+  STAGED_LR: false
+  STEPSIZE:
+  - -1
+  WARMUP_CONS_LR: 1.0e-05
+  WARMUP_EPOCH: 1
+  WARMUP_MIN_LR: 1.0e-05
+  WARMUP_RECOUNT: true
+  WARMUP_TYPE: constant
+  WEIGHT_DECAY: 0.0005
+OUTPUT_DIR: F:\BiomedCCPL\outputs\btmri_gate5_multiseed_v1\K1\E3M\seed3
+RESUME: ''
+SEED: 3
+TEST:
+  COMPUTE_CMAT: false
+  EVALUATOR: Classification
+  FINAL_MODEL: last_step
+  NO_TEST: true
+  PER_CLASS_RESULT: false
+  SPLIT: val
+TRAIN:
+  CHECKPOINT_FREQ: 0
+  COUNT_ITER: train_x
+  PRINT_FREQ: 20
+TRAINER:
+  BIOMEDCCPL:
+    ALPHA: 0.2
+    CROSSLAYERS:
+    - 3
+    - 7
+    - 11
+    LAMBDA_NEM: 1.0
+    LAMBDA_ORTHO: 0.25
+    PREC: fp32
+    PROTONUM: 14
+    SEMANTIC:
+      ALLOW_RESEARCH: true
+      ALLOW_SYNTHETIC: false
+      BETA1: 0.1
+      CACHE_PATH: knowledge/cache/research_only/medgemma15_4b/v1/BTMRI.pt
+      CONTROL: correct
+      CONTROL_SEED: 17
+      DESCRIPTIONS_PATH: knowledge/local/v1/research_approvals/v1/MEDGEMMA15_4B.BTMRI.APPROVED_RESEARCH.json
+      GAMMA: 0.5
+      MODE: query
+      MODEL_REVISION: 9f341de24bfb00180f1b847274256e9b65a3a32e
+      RESEARCH_APPROVAL_PATH: knowledge/local/v1/research_approvals/v1/RESEARCH_APPROVAL.json
+      RESEARCH_AUTHORIZATION_PATH: knowledge/local/v1/research_approvals/v2/ENCODING_AUTHORIZATION.json
+      SCHEDULE: adaptive
+  CDAC:
+    CLASS_LR_MULTI: 10
+    P_THRESH: 0.95
+    RAMPUP_COEF: 30
+    RAMPUP_ITRS: 1000
+    STRONG_TRANSFORMS: []
+    TOPK_MATCH: 5
+  CROSSGRAD:
+    ALPHA_D: 0.5
+    ALPHA_F: 0.5
+    EPS_D: 1.0
+    EPS_F: 1.0
+  DAEL:
+    CONF_THRE: 0.95
+    STRONG_TRANSFORMS: []
+    WEIGHT_U: 0.5
+  DAELDG:
+    CONF_THRE: 0.95
+    STRONG_TRANSFORMS: []
+    WEIGHT_U: 0.5
+  DDAIG:
+    ALPHA: 0.5
+    CLAMP: false
+    CLAMP_MAX: 1.0
+    CLAMP_MIN: -1.0
+    G_ARCH: ''
+    LMDA: 0.3
+    WARMUP: 0
+  DOMAINMIX:
+    ALPHA: 1.0
+    BETA: 1.0
+    TYPE: crossdomain
+  ENTMIN:
+    LMDA: 0.001
+  FIXMATCH:
+    CONF_THRE: 0.95
+    STRONG_TRANSFORMS: []
+    WEIGHT_U: 1.0
+  M3SDA:
+    LMDA: 0.5
+    N_STEP_F: 4
+  MCD:
+    N_STEP_F: 4
+  MEANTEACHER:
+    EMA_ALPHA: 0.999
+    RAMPUP: 5
+    WEIGHT_U: 1.0
+  MIXMATCH:
+    MIXUP_BETA: 0.75
+    RAMPUP: 20000
+    TEMP: 2.0
+    WEIGHT_U: 100.0
+  MME:
+    LMDA: 0.1
+  NAME: BIOMEDCCPL_BiomedCLIP
+  SE:
+    CONF_THRE: 0.95
+    EMA_ALPHA: 0.999
+    RAMPUP: 300
+USE_CUDA: true
+VERBOSE: true
+VERSION: 1

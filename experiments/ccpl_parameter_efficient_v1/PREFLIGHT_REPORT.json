@@ -1,0 +1,170 @@
+{
+  "status": "PASS",
+  "utc": "2026-11-26T08:53:42.578514+00:00",
+  "checks": {
+    "1_M1_no_noncausal_branch": true,
+    "2_M2_attention_io_768": true,
+    "3_M2_internal_128_two_64d_heads": true,
+    "4_M3_architecture_identical_to_M2": true,
+    "5_M3_stage1_updates_only_context": true,
+    "6_M3_stage2_context_frozen_grounding_updates": true,
+    "7_frozen_encoder_unchanged": true,
+    "8_gradients_reach_trainable_components": true,
+    "9_forward_backward_finite": true,
+    "10_parameter_counts_match": true,
+    "11_all_45_jobs_BTMRI": true,
+    "12_M0_jobs_in_queue_zero": true
+  },
+  "details": {
+    "environment": {
+      "cuda": true,
+      "gpu": "NVIDIA GeForce RTX 5060 Ti",
+      "torch": "2.7.1+cu128",
+      "vram_free_mib": 15172,
+      "vram_total_mib": 16310,
+      "disk_free_gib": 316.5
+    },
+    "encoder_identity": {
+      "model_id": "microsoft/BiomedCLIP-PubMedBERT_256-vit_base_patch16_224",
+      "model_revision": "9f341de24bfb00180f1b847274256e9b65a3a32e",
+      "weights_sha256": "52cc993c5c5ff962bd0c60931874bc001e7e9b41666a385530f4a036294576be",
+      "model_fingerprint": "d3d19e00a7a8e8eb9c2209cac31de247296ace4a73feff9cd360f03d86458f88",
+      "tokenizer_id": "microsoft/BiomedNLP-BiomedBERT-base-uncased-abstract",
+      "tokenizer_revision": "d673b8835373c6fa116d6d8006b33d48734e305d",
+      "tokenizer_sha256": "8ffd11a5b41606c98c0f7b5cb10722e00cd1ec6bbde230afdededa4d226e601d",
+      "libraries": {
+        "torch": "2.7.1+cu128",
+        "open_clip_torch": "2.23.0",
+        "transformers": "4.35.2",
+        "timm": "0.9.12"
+      }
+    },
+    "M2_attention_module_params": [
+      394368,
+      394368,
+      394368
+    ],
+    "M1_init_equals_historical_M0_init_seed1": true,
+    "M2_M3_ctx_and_prototype_equal_M0_init_seed1": true,
+    "stage_check_lr": 0.0025,
+    "M3_stage_param_counts": {
+      "stage1": 3072,
+      "stage2": 1785216
+    },
+    "smoke": {
+      "M1": {
+        "steps": 3,
+        "first_step": {
+          "step": 1,
+          "epoch": 1,
+          "batch": 1,
+          "stage": null,
+          "loss_total": 3.1772541999816895,
+          "loss_ce": 3.17531681060791,
+          "loss_sar": 0.0019374361727386713,
+          "lr": 1e-05,
+          "acc": 0.0
+        },
+        "params_finite": true,
+        "grads_reach_all_trainable": true,
+        "trainable_now": 7692288,
+        "encoder_unchanged": true,
+        "init_sha256": "04831589619175cf2fb1148dfa59c05795331b687f45157dbed1345b1c86b0cd",
+        "data_stream_first3": "63fb0ec4314a906d83a7a4d4a474680a0fa0e9bf6c7c0aaf11d2f90623dae7cc"
+      },
+      "M2": {
+        "steps": 3,
+        "first_step": {
+          "step": 1,
+          "epoch": 1,
+          "batch": 1,
+          "stage": null,
+          "loss_total": 2.3642280101776123,
+          "loss_ce": 2.3611369132995605,
+          "loss_sar": 0.0030911783687770367,
+          "lr": 1e-05,
+          "acc": 0.0
+        },
+        "params_finite": true,
+        "grads_reach_all_trainable": true,
+        "trainable_now": 1788288,
+        "encoder_unchanged": true,
+        "init_sha256": "97afa8a115ef326fe3fba92537dd4fca7dc1cc414b2969458bc7bb6ef8b29796",
+        "data_stream_first3": "63fb0ec4314a906d83a7a4d4a474680a0fa0e9bf6c7c0aaf11d2f90623dae7cc"
+      },
+      "M3": {
+        "steps": 3,
+        "first_step": {
+          "step": 1,
+          "epoch": 1,
+          "batch": 1,
+          "stage": 1,
+          "loss_total": 7.1081013679504395,
+          "loss_ce": 7.1080427169799805,
+          "loss_sar": 5.862297985004261e-05,
+          "lr": 1e-05,
+          "acc": 0.0
+        },
+        "params_finite": true,
+        "grads_reach_all_trainable": true,
+        "trainable_now": 3072,
+        "encoder_unchanged": true,
+        "init_sha256": "97afa8a115ef326fe3fba92537dd4fca7dc1cc414b2969458bc7bb6ef8b29796",
+        "data_stream_first3": "63fb0ec4314a906d83a7a4d4a474680a0fa0e9bf6c7c0aaf11d2f90623dae7cc"
+      }
+    },
+    "data_stream_identical_across_variants": true,
+    "smoke_init_matches_constructed_init": true,
+    "queue_variant_counts": {
+      "M0": 0,
+      "M1": 15,
+      "M2": 15,
+      "M3": 15
+    }
+  },
+  "parameter_counts": {
+    "M0 (historical)": {
+      "expected": 14782464,
+      "actual": 14782464
+    },
+    "M1": {
+      "expected": 7692288,
+      "actual": 7692288
+    },
+    "M2": {
+      "expected": 1788288,
+      "actual": 1788288
+    },
+    "M2 bottleneck module (each)": {
+      "expected": 394368,
+      "actual": 394368
+    },
+    "M2 bottleneck modules (3)": {
+      "expected": 1183104,
+      "actual": 1183104
+    },
+    "Prototype learners (3)": {
+      "expected": 602112,
+      "actual": 602112
+    },
+    "Context": {
+      "expected": 3072,
+      "actual": 3072
+    },
+    "M3 stage 1": {
+      "expected": 3072,
+      "actual": 3072
+    },
+    "M3 stage 2": {
+      "expected": 1785216,
+      "actual": 1785216
+    },
+    "M3 total unique adapted": {
+      "expected": 1788288,
+      "actual": 1788288
+    }
+  },
+  "manifest_content_sha256": "48fd613695918803cc66828ca2c162ee302e74fc06faa6ff942b5ed37a9fe297",
+  "smoke_tests_saved_any_state": false,
+  "smoke_counted_as_research_runs": false
+}

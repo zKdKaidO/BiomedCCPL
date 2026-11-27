@@ -1,0 +1,140 @@
+{
+  "artifact_type": "btmri_gate5_v4_support",
+  "K": 4,
+  "seed": 3,
+  "split_content_sha256": "e08dbc2a43d32c0e3760711b8533d9002c61b318c7de09dc1be2f108d2260e78",
+  "sampling": "Existing class-wise random.sample after hash-dedup; explicit seed",
+  "records": [
+    {
+      "split": "train",
+      "relative_path": "glioma_tumor/image232.jpg",
+      "label": 0,
+      "class_name": "glioma tumor",
+      "file_sha256": "55947218cd0114e222494ff0d09ee04d4902ce9d116c67830cf308af874995ca",
+      "bytes": 20057
+    },
+    {
+      "split": "train",
+      "relative_path": "glioma_tumor/image906.jpg",
+      "label": 0,
+      "class_name": "glioma tumor",
+      "file_sha256": "de835642c992f0e5cb00035efd4b77bdd69eb7f332348eac0dbcbc1df3125d2e",
+      "bytes": 13936
+    },
+    {
+      "split": "train",
+      "relative_path": "glioma_tumor/image814.jpg",
+      "label": 0,
+      "class_name": "glioma tumor",
+      "file_sha256": "bf17b645d53c5febcb69c8480e1aa5a143d30bc11b06f576286d9d86f353f3ab",
+      "bytes": 20721
+    },
+    {
+      "split": "train",
+      "relative_path": "glioma_tumor/image1223.jpg",
+      "label": 0,
+      "class_name": "glioma tumor",
+      "file_sha256": "00134e6cb229a9954e090cf3a37d1a958559293a82f15779d0177d95173572d9",
+      "bytes": 18340
+    },
+    {
+      "split": "train",
+      "relative_path": "meningioma_tumor/image558.jpg",
+      "label": 1,
+      "class_name": "meningioma tumor",
+      "file_sha256": "67e7698fbd9e1fe708d151d673525a29e1ad360dc0bfd97de553eb86cd9d9e2a",
+      "bytes": 13082
+    },
+    {
+      "split": "train",
+      "relative_path": "meningioma_tumor/image774.jpg",
+      "label": 1,
+      "class_name": "meningioma tumor",
+      "file_sha256": "26dcd5e935dddeff7b4111c4666ff026ff45059b0c7fa6ef81ffbc2ac9848f35",
+      "bytes": 16156
+    },
+    {
+      "split": "train",
+      "relative_path": "meningioma_tumor/image985.jpg",
+      "label": 1,
+      "class_name": "meningioma tumor",
+      "file_sha256": "7431ebf9ac4c9c2f87935eb06d1d590961253235a3ed2a53924d73561fe9a7fe",
+      "bytes": 16501
+    },
+    {
+      "split": "train",
+      "relative_path": "meningioma_tumor/image1121.jpg",
+      "label": 1,
+      "class_name": "meningioma tumor",
+      "file_sha256": "0f8b25a107c42896259878fb725c906b9bc5e2b0279b6b378ef5cff65f1a0a72",
+      "bytes": 13871
+    },
+    {
+      "split": "train",
+      "relative_path": "pituitary_tumor/image812.jpg",
+      "label": 2,
+      "class_name": "pituitary tumor",
+      "file_sha256": "c3e84dc3393ddb35c25c9041fae70834f72b7e416df1b407e94592b5349078ce",
+      "bytes": 20905
+    },
+    {
+      "split": "train",
+      "relative_path": "pituitary_tumor/image1009.jpg",
+      "label": 2,
+      "class_name": "pituitary tumor",
+      "file_sha256": "d955fc7da529c444f4553db7ed336c0d6578714b3cc819df269ec47e9c588708",
+      "bytes": 18013
+    },
+    {
+      "split": "train",
+      "relative_path": "pituitary_tumor/image540.jpg",
+      "label": 2,
+      "class_name": "pituitary tumor",
+      "file_sha256": "df03403ee4690495864ca2d7455997d7b71eea9f3992d395ceb4f4f79cf2736a",
+      "bytes": 24286
+    },
+    {
+      "split": "train",
+      "relative_path": "pituitary_tumor/image145.jpg",
+      "label": 2,
+      "class_name": "pituitary tumor",
+      "file_sha256": "b083f282e127b6635edd0d9499eb28602eea25ccde594de143f5293a72e58351",
+      "bytes": 24190
+    },
+    {
+      "split": "train",
+      "relative_path": "normal_brain/image805.jpg",
+      "label": 3,
+      "class_name": "normal brain",
+      "file_sha256": "24158d90219f01cdc1d8fd526a09e0bef87b0624d26befa1fb3550458e50c330",
+      "bytes": 19884
+    },
+    {
+      "split": "train",
+      "relative_path": "normal_brain/image1491.jpg",
+      "label": 3,
+      "class_name": "normal brain",
+      "file_sha256": "c03a22788f72ac8a1fc7de1bc48cd94e7cda5059e34e8274d1d62968436d9b49",
+      "bytes": 17710
+    },
+    {
+      "split": "train",
+      "relative_path": "normal_brain/image1406.jpg",
+      "label": 3,
+      "class_name": "normal brain",
+      "file_sha256": "617e70ff274c3018f8ae607fdb6370f0a1a4650da64b4d662de4ae31144f2dc7",
+      "bytes": 28894
+    },
+    {
+      "split": "train",
+      "relative_path": "normal_brain/image604.jpg",
+      "label": 3,
+      "class_name": "normal brain",
+      "file_sha256": "13f7b6d6be1cc0afdbd5665553bce98af8881c6716d957bd6611741b6d8096e6",
+      "bytes": 22201
+    }
+  ],
+  "unique_hashes": 16,
+  "patient_uniqueness_verified": false,
+  "content_sha256": "b03c7a4b014749babab7d051a3a68b761dfcfe6c2f2e6571e005ca0605e561e2"
+}

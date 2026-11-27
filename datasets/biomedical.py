@@ -35,6 +35,19 @@ class BiomedicalDataset(DatasetBase):
         image_dir = os.path.join(dataset_root, self.dataset_dir)
         split_path = os.path.join(dataset_root, f"split_{self.dataset_dir}.json")
         fewshot_dir = os.path.join(dataset_root, "split_fewshot")
+        full_val = cfg.get("EVAL", {}).get("FULL_VAL", False)
+        if full_val:
+            from .full_validation import full_validation_rows, LockedTestRecords
+            if not cfg.TEST.NO_TEST or cfg.TEST.SPLIT != "val":
+                raise ValueError("FULL_VAL requires TEST.NO_TEST=True and TEST.SPLIT=val")
+            if cfg.DATASET.SUBSAMPLE_CLASSES != "all":
+                raise ValueError("FULL_VAL initially requires all classes")
+            rows_train, rows_val = full_validation_rows(split_path, cfg.DATASET.NUM_SHOTS, cfg.SEED)
+            _, _, test = self.read_split(split_path, image_dir)
+            convert = lambda rows: [Datum(impath=os.path.join(image_dir, r[0]), label=r[1], classname=r[2]) for r in rows]
+            super().__init__(train_x=convert(rows_train), val=convert(rows_val), test=test)
+            self._test = LockedTestRecords(test)
+            return
         mkdir_if_missing(fewshot_dir)
 
         if os.path.exists(split_path):

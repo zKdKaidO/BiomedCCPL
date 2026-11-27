@@ -1,0 +1,27 @@
+{
+  "source_url": "https://huggingface.co/datasets/TahaKoleilat/BiomedCoOp/resolve/main/BTMRI.zip",
+  "archive_repository_metadata": {
+    "type": "file",
+    "oid": "df605cea7355b3b92846328e188e82b440bc9d6c",
+    "size": 111816363,
+    "lfs": {
+      "oid": "33bf2521f29daff197859ff85ed2e5659a109b67d0513fed06a18848df09a001",
+      "size": 111816363,
+      "pointerSize": 134
+    },
+    "xetHash": "050acd7a7aedceb388c224f2a353d35b8127c28844b433a5be88a015231ecac2",
+    "path": "BTMRI.zip"
+  },
+  "split_member": null,
+  "release_split_sha256": null,
+  "local_split_sha256": "ddb419bb5313c52c8c74d4f6c174789892ec48394edda820dd3a8b996e97d49c",
+  "byte_identity": null,
+  "parsed_partition_identity": null,
+  "remote_bytes_read": 657036,
+  "image_members_downloaded": 0,
+  "patient_metadata_members": [],
+  "release_member_count": 5717,
+  "directory_sha256": "78f7a92f9c3693c91ad6c0650d7ebed09244116857d6e8c5e2baedd5ad31f318",
+  "finding": "Current official HF archive contains only images/directories, no split JSON or patient metadata; exact local assignment identity to a released partition cannot be verified. Preserve existing local benchmark-compatible partition under Case B.",
+  "prior_attempt": "Initial member lookup raised StopIteration because no split JSON was packaged; directory-only inspection clarified absence. No source data changed."
+}

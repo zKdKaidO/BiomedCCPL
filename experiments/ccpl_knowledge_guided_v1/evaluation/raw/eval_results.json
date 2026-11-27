@@ -1,0 +1,1074 @@
+{
+  "evaluation_manifest_sha256": "f0ebfa81ab182dc619aa280c519a7f988eb72ca06d56047bd72b9d2c07655be6",
+  "runs": {
+    "BTMRI.K1.seed1.M5": {
+      "K": 1,
+      "seed": 1,
+      "metrics": {
+        "sample_count": 1106,
+        "accuracy": 63.20072332730561,
+        "balanced_accuracy": 62.622493528933695,
+        "macro_f1": 56.964242988130685,
+        "confusion_matrix": [
+          [
+            9,
+            237,
+            16,
+            2
+          ],
+          [
+            0,
+            239,
+            13,
+            3
+          ],
+          [
+            0,
+            99,
+            185,
+            6
+          ],
+          [
+            3,
+            22,
+            6,
+            266
+          ]
+        ],
+        "per_class": [
+          {
+            "class_id": 0,
+            "n": 264,
+            "precision": 0.75,
+            "recall": 0.03409090909090909,
+            "f1": 0.06521739130434782
+          },
+          {
+            "class_id": 1,
+            "n": 255,
+            "precision": 0.40033500837520936,
+            "recall": 0.9372549019607843,
+            "f1": 0.5610328638497653
+          },
+          {
+            "class_id": 2,
+            "n": 290,
+            "precision": 0.8409090909090909,
+            "recall": 0.6379310344827587,
+            "f1": 0.7254901960784313
+          },
+          {
+            "class_id": 3,
+            "n": 297,
+            "precision": 0.9602888086642599,
+            "recall": 0.8956228956228957,
+            "f1": 0.926829268292683
+          }
+        ]
+      },
+      "evaluation_seconds": 62.39442780000536,
+      "checkpoint_sha256": "f5110380dcfa43029be0c154ff5221be512d678d08bff89983699a51472ddbda",
+      "alpha_inference": 0.2,
+      "grounding_enabled": true,
+      "adaptable_parameters": 1788288
+    },
+    "BTMRI.K1.seed2.M5": {
+      "K": 1,
+      "seed": 2,
+      "metrics": {
+        "sample_count": 1106,
+        "accuracy": 54.61121157323689,
+        "balanced_accuracy": 54.02707347306739,
+        "macro_f1": 49.04056789207463,
+        "confusion_matrix": [
+          [
+            261,
+            2,
+            0,
+            1
+          ],
+          [
+            229,
+            22,
+            0,
+            4
+          ],
+          [
+            131,
+            86,
+            66,
+            7
+          ],
+          [
+            32,
+            10,
+            0,
+            255
+          ]
+        ],
+        "per_class": [
+          {
+            "class_id": 0,
+            "n": 264,
+            "precision": 0.3996937212863706,
+            "recall": 0.9886363636363636,
+            "f1": 0.569247546346783
+          },
+          {
+            "class_id": 1,
+            "n": 255,
+            "precision": 0.18333333333333332,
+            "recall": 0.08627450980392157,
+            "f1": 0.11733333333333333
+          },
+          {
+            "class_id": 2,
+            "n": 290,
+            "precision": 1.0,
+            "recall": 0.22758620689655173,
+            "f1": 0.3707865168539326
+          },
+          {
+            "class_id": 3,
+            "n": 297,
+            "precision": 0.9550561797752809,
+            "recall": 0.8585858585858586,
+            "f1": 0.9042553191489362
+          }
+        ]
+      },
+      "evaluation_seconds": 62.62091799999325,
+      "checkpoint_sha256": "da1750ad7d9a488eb1aab1dc5a03e32a429c7bf93930a11a79b86e385cf5d69e",
+      "alpha_inference": 0.2,
+      "grounding_enabled": true,
+      "adaptable_parameters": 1788288
+    },
+    "BTMRI.K1.seed3.M5": {
+      "K": 1,
+      "seed": 3,
+      "metrics": {
+        "sample_count": 1106,
+        "accuracy": 70.88607594936708,
+        "balanced_accuracy": 69.26397596656217,
+        "macro_f1": 66.17387483204703,
+        "confusion_matrix": [
+          [
+            189,
+            5,
+            64,
+            6
+          ],
+          [
+            128,
+            51,
+            69,
+            7
+          ],
+          [
+            2,
+            3,
+            283,
+            2
+          ],
+          [
+            22,
+            3,
+            11,
+            261
+          ]
+        ],
+        "per_class": [
+          {
+            "class_id": 0,
+            "n": 264,
+            "precision": 0.5542521994134897,
+            "recall": 0.7159090909090909,
+            "f1": 0.6247933884297521
+          },
+          {
+            "class_id": 1,
+            "n": 255,
+            "precision": 0.8225806451612904,
+            "recall": 0.2,
+            "f1": 0.3217665615141956
+          },
+          {
+            "class_id": 2,
+            "n": 290,
+            "precision": 0.6627634660421545,
+            "recall": 0.9758620689655172,
+            "f1": 0.7894002789400278
+          },
+          {
+            "class_id": 3,
+            "n": 297,
+            "precision": 0.9456521739130435,
+            "recall": 0.8787878787878788,
+            "f1": 0.9109947643979057
+          }
+        ]
+      },
+      "evaluation_seconds": 62.409071800000675,
+      "checkpoint_sha256": "7f9ac55ace11563639038584d9dfac18ccd51c1e34a1a1883fb7e0e5e94f5b93",
+      "alpha_inference": 0.2,
+      "grounding_enabled": true,
+      "adaptable_parameters": 1788288
+    },
+    "BTMRI.K2.seed1.M5": {
+      "K": 2,
+      "seed": 1,
+      "metrics": {
+        "sample_count": 1106,
+        "accuracy": 71.42857142857143,
+        "balanced_accuracy": 70.89788606142562,
+        "macro_f1": 71.53557357829565,
+        "confusion_matrix": [
+          [
+            163,
+            95,
+            5,
+            1
+          ],
+          [
+            73,
+            163,
+            17,
+            2
+          ],
+          [
+            24,
+            52,
+            209,
+            5
+          ],
+          [
+            28,
+            4,
+            10,
+            255
+          ]
+        ],
+        "per_class": [
+          {
+            "class_id": 0,
+            "n": 264,
+            "precision": 0.5659722222222222,
+            "recall": 0.6174242424242424,
+            "f1": 0.5905797101449275
+          },
+          {
+            "class_id": 1,
+            "n": 255,
+            "precision": 0.5191082802547771,
+            "recall": 0.6392156862745098,
+            "f1": 0.5729349736379613
+          },
+          {
+            "class_id": 2,
+            "n": 290,
+            "precision": 0.8672199170124482,
+            "recall": 0.7206896551724138,
+            "f1": 0.7871939736346516
+          },
+          {
+            "class_id": 3,
+            "n": 297,
+            "precision": 0.9695817490494296,
+            "recall": 0.8585858585858586,
+            "f1": 0.9107142857142857
+          }
+        ]
+      },
+      "evaluation_seconds": 62.37916470000346,
+      "checkpoint_sha256": "477969f0d40dd933abba6de9ee85e7d09f60f658d3e0487339871ce8e04f31e0",
+      "alpha_inference": 0.4,
+      "grounding_enabled": true,
+      "adaptable_parameters": 1788288
+    },
+    "BTMRI.K2.seed2.M5": {
+      "K": 2,
+      "seed": 2,
+      "metrics": {
+        "sample_count": 1106,
+        "accuracy": 69.8010849909584,
+        "balanced_accuracy": 68.08656630537969,
+        "macro_f1": 64.30975968218146,
+        "confusion_matrix": [
+          [
+            193,
+            21,
+            12,
+            38
+          ],
+          [
+            159,
+            40,
+            33,
+            23
+          ],
+          [
+            15,
+            1,
+            255,
+            19
+          ],
+          [
+            7,
+            0,
+            6,
+            284
+          ]
+        ],
+        "per_class": [
+          {
+            "class_id": 0,
+            "n": 264,
+            "precision": 0.516042780748663,
+            "recall": 0.7310606060606061,
+            "f1": 0.6050156739811913
+          },
+          {
+            "class_id": 1,
+            "n": 255,
+            "precision": 0.6451612903225806,
+            "recall": 0.1568627450980392,
+            "f1": 0.25236593059936907
+          },
+          {
+            "class_id": 2,
+            "n": 290,
+            "precision": 0.8333333333333334,
+            "recall": 0.8793103448275862,
+            "f1": 0.8557046979865772
+          },
+          {
+            "class_id": 3,
+            "n": 297,
+            "precision": 0.7802197802197802,
+            "recall": 0.9562289562289562,
+            "f1": 0.859304084720121
+          }
+        ]
+      },
+      "evaluation_seconds": 62.54367359999742,
+      "checkpoint_sha256": "0d67fb18f61e4f26993b987ddee4186f87061a8a2d13aa8cc8ea62f5bc5d824a",
+      "alpha_inference": 0.4,
+      "grounding_enabled": true,
+      "adaptable_parameters": 1788288
+    },
+    "BTMRI.K2.seed3.M5": {
+      "K": 2,
+      "seed": 3,
+      "metrics": {
+        "sample_count": 1106,
+        "accuracy": 63.47197106690777,
+        "balanced_accuracy": 62.54712438789518,
+        "macro_f1": 61.14219030888188,
+        "confusion_matrix": [
+          [
+            52,
+            184,
+            27,
+            1
+          ],
+          [
+            38,
+            177,
+            40,
+            0
+          ],
+          [
+            6,
+            54,
+            224,
+            6
+          ],
+          [
+            28,
+            7,
+            13,
+            249
+          ]
+        ],
+        "per_class": [
+          {
+            "class_id": 0,
+            "n": 264,
+            "precision": 0.41935483870967744,
+            "recall": 0.19696969696969696,
+            "f1": 0.26804123711340205
+          },
+          {
+            "class_id": 1,
+            "n": 255,
+            "precision": 0.4194312796208531,
+            "recall": 0.6941176470588235,
+            "f1": 0.5228951255539144
+          },
+          {
+            "class_id": 2,
+            "n": 290,
+            "precision": 0.7368421052631579,
+            "recall": 0.7724137931034483,
+            "f1": 0.7542087542087542
+          },
+          {
+            "class_id": 3,
+            "n": 297,
+            "precision": 0.97265625,
+            "recall": 0.8383838383838383,
+            "f1": 0.9005424954792043
+          }
+        ]
+      },
+      "evaluation_seconds": 62.41696000000229,
+      "checkpoint_sha256": "1aefe190b4850bcef5e34c66714821ba9b38bafec41ef6c4005f6806a0556ba1",
+      "alpha_inference": 0.4,
+      "grounding_enabled": true,
+      "adaptable_parameters": 1788288
+    },
+    "BTMRI.K4.seed1.M5": {
+      "K": 4,
+      "seed": 1,
+      "metrics": {
+        "sample_count": 1106,
+        "accuracy": 62.38698010849909,
+        "balanced_accuracy": 61.784106275739134,
+        "macro_f1": 62.750505347676956,
+        "confusion_matrix": [
+          [
+            201,
+            61,
+            1,
+            1
+          ],
+          [
+            154,
+            92,
+            6,
+            3
+          ],
+          [
+            107,
+            29,
+            154,
+            0
+          ],
+          [
+            44,
+            10,
+            0,
+            243
+          ]
+        ],
+        "per_class": [
+          {
+            "class_id": 0,
+            "n": 264,
+            "precision": 0.39723320158102765,
+            "recall": 0.7613636363636364,
+            "f1": 0.522077922077922
+          },
+          {
+            "class_id": 1,
+            "n": 255,
+            "precision": 0.4791666666666667,
+            "recall": 0.3607843137254902,
+            "f1": 0.4116331096196868
+          },
+          {
+            "class_id": 2,
+            "n": 290,
+            "precision": 0.9565217391304348,
+            "recall": 0.5310344827586206,
+            "f1": 0.6829268292682927
+          },
+          {
+            "class_id": 3,
+            "n": 297,
+            "precision": 0.9838056680161943,
+            "recall": 0.8181818181818182,
+            "f1": 0.8933823529411765
+          }
+        ]
+      },
+      "evaluation_seconds": 62.37898450000648,
+      "checkpoint_sha256": "009af3f8edc0f9235c604109a50319f5d76976214300316ede5675c885645139",
+      "alpha_inference": 0.1,
+      "grounding_enabled": true,
+      "adaptable_parameters": 1788288
+    },
+    "BTMRI.K4.seed2.M5": {
+      "K": 4,
+      "seed": 2,
+      "metrics": {
+        "sample_count": 1106,
+        "accuracy": 69.62025316455697,
+        "balanced_accuracy": 68.20449679349274,
+        "macro_f1": 65.45231169318932,
+        "confusion_matrix": [
+          [
+            201,
+            12,
+            32,
+            19
+          ],
+          [
+            126,
+            60,
+            35,
+            34
+          ],
+          [
+            13,
+            20,
+            218,
+            39
+          ],
+          [
+            2,
+            0,
+            4,
+            291
+          ]
+        ],
+        "per_class": [
+          {
+            "class_id": 0,
+            "n": 264,
+            "precision": 0.5877192982456141,
+            "recall": 0.7613636363636364,
+            "f1": 0.6633663366336634
+          },
+          {
+            "class_id": 1,
+            "n": 255,
+            "precision": 0.6521739130434783,
+            "recall": 0.23529411764705882,
+            "f1": 0.345821325648415
+          },
+          {
+            "class_id": 2,
+            "n": 290,
+            "precision": 0.754325259515571,
+            "recall": 0.7517241379310344,
+            "f1": 0.7530224525043178
+          },
+          {
+            "class_id": 3,
+            "n": 297,
+            "precision": 0.7597911227154047,
+            "recall": 0.9797979797979798,
+            "f1": 0.8558823529411764
+          }
+        ]
+      },
+      "evaluation_seconds": 62.5147866000043,
+      "checkpoint_sha256": "b6811c51393ddd50d9e5398c9c2c298028f27a15b36eeeabd339b8496a5cd505",
+      "alpha_inference": 0.1,
+      "grounding_enabled": true,
+      "adaptable_parameters": 1788288
+    },
+    "BTMRI.K4.seed3.M5": {
+      "K": 4,
+      "seed": 3,
+      "metrics": {
+        "sample_count": 1106,
+        "accuracy": 67.54068716094032,
+        "balanced_accuracy": 66.2775831335669,
+        "macro_f1": 63.23255583572956,
+        "confusion_matrix": [
+          [
+            236,
+            10,
+            17,
+            1
+          ],
+          [
+            194,
+            36,
+            15,
+            10
+          ],
+          [
+            64,
+            19,
+            205,
+            2
+          ],
+          [
+            10,
+            7,
+            10,
+            270
+          ]
+        ],
+        "per_class": [
+          {
+            "class_id": 0,
+            "n": 264,
+            "precision": 0.46825396825396826,
+            "recall": 0.8939393939393939,
+            "f1": 0.6145833333333334
+          },
+          {
+            "class_id": 1,
+            "n": 255,
+            "precision": 0.5,
+            "recall": 0.1411764705882353,
+            "f1": 0.22018348623853212
+          },
+          {
+            "class_id": 2,
+            "n": 290,
+            "precision": 0.8299595141700404,
+            "recall": 0.7068965517241379,
+            "f1": 0.7635009310986964
+          },
+          {
+            "class_id": 3,
+            "n": 297,
+            "precision": 0.9540636042402827,
+            "recall": 0.9090909090909091,
+            "f1": 0.9310344827586207
+          }
+        ]
+      },
+      "evaluation_seconds": 62.506345599998895,
+      "checkpoint_sha256": "022f43912cae7823b5a43459e306a814da07b6fb14f74b33878e1c433ab3fb71",
+      "alpha_inference": 0.1,
+      "grounding_enabled": true,
+      "adaptable_parameters": 1788288
+    },
+    "BTMRI.K8.seed1.M5": {
+      "K": 8,
+      "seed": 1,
+      "metrics": {
+        "sample_count": 1106,
+        "accuracy": 79.29475587703436,
+        "balanced_accuracy": 78.66066855164217,
+        "macro_f1": 78.32123234456469,
+        "confusion_matrix": [
+          [
+            238,
+            11,
+            11,
+            4
+          ],
+          [
+            93,
+            135,
+            21,
+            6
+          ],
+          [
+            27,
+            32,
+            228,
+            3
+          ],
+          [
+            14,
+            4,
+            3,
+            276
+          ]
+        ],
+        "per_class": [
+          {
+            "class_id": 0,
+            "n": 264,
+            "precision": 0.6397849462365591,
+            "recall": 0.9015151515151515,
+            "f1": 0.7484276729559748
+          },
+          {
+            "class_id": 1,
+            "n": 255,
+            "precision": 0.7417582417582418,
+            "recall": 0.5294117647058824,
+            "f1": 0.6178489702517163
+          },
+          {
+            "class_id": 2,
+            "n": 290,
+            "precision": 0.8669201520912547,
+            "recall": 0.7862068965517242,
+            "f1": 0.8245931283905967
+          },
+          {
+            "class_id": 3,
+            "n": 297,
+            "precision": 0.9550173010380623,
+            "recall": 0.9292929292929293,
+            "f1": 0.9419795221843004
+          }
+        ]
+      },
+      "evaluation_seconds": 62.49509950000356,
+      "checkpoint_sha256": "ee992f4847a7b7c4b707040f79e78f9604a01352bb319579e4d78127ac0cfbb2",
+      "alpha_inference": 0.2,
+      "grounding_enabled": true,
+      "adaptable_parameters": 1788288
+    },
+    "BTMRI.K8.seed2.M5": {
+      "K": 8,
+      "seed": 2,
+      "metrics": {
+        "sample_count": 1106,
+        "accuracy": 77.84810126582279,
+        "balanced_accuracy": 76.7427187698486,
+        "macro_f1": 75.77095834528039,
+        "confusion_matrix": [
+          [
+            217,
+            34,
+            12,
+            1
+          ],
+          [
+            103,
+            103,
+            46,
+            3
+          ],
+          [
+            7,
+            9,
+            274,
+            0
+          ],
+          [
+            4,
+            17,
+            9,
+            267
+          ]
+        ],
+        "per_class": [
+          {
+            "class_id": 0,
+            "n": 264,
+            "precision": 0.6555891238670695,
+            "recall": 0.821969696969697,
+            "f1": 0.7294117647058823
+          },
+          {
+            "class_id": 1,
+            "n": 255,
+            "precision": 0.6319018404907976,
+            "recall": 0.403921568627451,
+            "f1": 0.49282296650717705
+          },
+          {
+            "class_id": 2,
+            "n": 290,
+            "precision": 0.8035190615835777,
+            "recall": 0.9448275862068966,
+            "f1": 0.8684627575277337
+          },
+          {
+            "class_id": 3,
+            "n": 297,
+            "precision": 0.985239852398524,
+            "recall": 0.898989898989899,
+            "f1": 0.9401408450704225
+          }
+        ]
+      },
+      "evaluation_seconds": 62.379751899999974,
+      "checkpoint_sha256": "f2ce3c6ba34bd84871e051dd8f9745c690115db84de02b382994b0aa6b657e02",
+      "alpha_inference": 0.2,
+      "grounding_enabled": true,
+      "adaptable_parameters": 1788288
+    },
+    "BTMRI.K8.seed3.M5": {
+      "K": 8,
+      "seed": 3,
+      "metrics": {
+        "sample_count": 1106,
+        "accuracy": 81.374321880651,
+        "balanced_accuracy": 80.63658047684416,
+        "macro_f1": 80.61830599216415,
+        "confusion_matrix": [
+          [
+            174,
+            67,
+            22,
+            1
+          ],
+          [
+            38,
+            180,
+            36,
+            1
+          ],
+          [
+            1,
+            17,
+            272,
+            0
+          ],
+          [
+            7,
+            8,
+            8,
+            274
+          ]
+        ],
+        "per_class": [
+          {
+            "class_id": 0,
+            "n": 264,
+            "precision": 0.7909090909090909,
+            "recall": 0.6590909090909091,
+            "f1": 0.71900826446281
+          },
+          {
+            "class_id": 1,
+            "n": 255,
+            "precision": 0.6617647058823529,
+            "recall": 0.7058823529411765,
+            "f1": 0.683111954459203
+          },
+          {
+            "class_id": 2,
+            "n": 290,
+            "precision": 0.8047337278106509,
+            "recall": 0.9379310344827586,
+            "f1": 0.8662420382165605
+          },
+          {
+            "class_id": 3,
+            "n": 297,
+            "precision": 0.9927536231884058,
+            "recall": 0.9225589225589226,
+            "f1": 0.956369982547993
+          }
+        ]
+      },
+      "evaluation_seconds": 62.358024599998316,
+      "checkpoint_sha256": "cfe0a73e581033be2bfd9f421ee43a7bb5c1072d5a5e360036d5c70aae86b46b",
+      "alpha_inference": 0.2,
+      "grounding_enabled": true,
+      "adaptable_parameters": 1788288
+    },
+    "BTMRI.K16.seed1.M5": {
+      "K": 16,
+      "seed": 1,
+      "metrics": {
+        "sample_count": 1106,
+        "accuracy": 79.56600361663652,
+        "balanced_accuracy": 79.09714112046771,
+        "macro_f1": 79.32744940763993,
+        "confusion_matrix": [
+          [
+            212,
+            49,
+            2,
+            1
+          ],
+          [
+            70,
+            168,
+            15,
+            2
+          ],
+          [
+            42,
+            15,
+            228,
+            5
+          ],
+          [
+            16,
+            1,
+            8,
+            272
+          ]
+        ],
+        "per_class": [
+          {
+            "class_id": 0,
+            "n": 264,
+            "precision": 0.6235294117647059,
+            "recall": 0.803030303030303,
+            "f1": 0.7019867549668874
+          },
+          {
+            "class_id": 1,
+            "n": 255,
+            "precision": 0.721030042918455,
+            "recall": 0.6588235294117647,
+            "f1": 0.6885245901639344
+          },
+          {
+            "class_id": 2,
+            "n": 290,
+            "precision": 0.9011857707509882,
+            "recall": 0.7862068965517242,
+            "f1": 0.8397790055248618
+          },
+          {
+            "class_id": 3,
+            "n": 297,
+            "precision": 0.9714285714285714,
+            "recall": 0.9158249158249159,
+            "f1": 0.9428076256499134
+          }
+        ]
+      },
+      "evaluation_seconds": 62.47755170000164,
+      "checkpoint_sha256": "0800e283bbc1164fd215fabff5414e291ad709621da542314f1598c15777f15d",
+      "alpha_inference": 0.3,
+      "grounding_enabled": true,
+      "adaptable_parameters": 1788288
+    },
+    "BTMRI.K16.seed2.M5": {
+      "K": 16,
+      "seed": 2,
+      "metrics": {
+        "sample_count": 1106,
+        "accuracy": 85.17179023508137,
+        "balanced_accuracy": 84.53658884313042,
+        "macro_f1": 84.5303614930946,
+        "confusion_matrix": [
+          [
+            203,
+            50,
+            9,
+            2
+          ],
+          [
+            31,
+            184,
+            33,
+            7
+          ],
+          [
+            3,
+            12,
+            274,
+            1
+          ],
+          [
+            3,
+            8,
+            5,
+            281
+          ]
+        ],
+        "per_class": [
+          {
+            "class_id": 0,
+            "n": 264,
+            "precision": 0.8458333333333333,
+            "recall": 0.7689393939393939,
+            "f1": 0.8055555555555556
+          },
+          {
+            "class_id": 1,
+            "n": 255,
+            "precision": 0.7244094488188977,
+            "recall": 0.7215686274509804,
+            "f1": 0.7229862475442044
+          },
+          {
+            "class_id": 2,
+            "n": 290,
+            "precision": 0.8535825545171339,
+            "recall": 0.9448275862068966,
+            "f1": 0.8968903436988543
+          },
+          {
+            "class_id": 3,
+            "n": 297,
+            "precision": 0.9656357388316151,
+            "recall": 0.9461279461279462,
+            "f1": 0.95578231292517
+          }
+        ]
+      },
+      "evaluation_seconds": 62.54237780000403,
+      "checkpoint_sha256": "261ea94c05c0282f2618b4665f77f59524bd8becd4877d372d94c3f4842fa00f",
+      "alpha_inference": 0.3,
+      "grounding_enabled": true,
+      "adaptable_parameters": 1788288
+    },
+    "BTMRI.K16.seed3.M5": {
+      "K": 16,
+      "seed": 3,
+      "metrics": {
+        "sample_count": 1106,
+        "accuracy": 84.9005424954792,
+        "balanced_accuracy": 84.72537665362209,
+        "macro_f1": 84.7824116724484,
+        "confusion_matrix": [
+          [
+            215,
+            40,
+            9,
+            0
+          ],
+          [
+            24,
+            212,
+            18,
+            1
+          ],
+          [
+            10,
+            42,
+            238,
+            0
+          ],
+          [
+            10,
+            7,
+            6,
+            274
+          ]
+        ],
+        "per_class": [
+          {
+            "class_id": 0,
+            "n": 264,
+            "precision": 0.8301158301158301,
+            "recall": 0.8143939393939394,
+            "f1": 0.8221797323135756
+          },
+          {
+            "class_id": 1,
+            "n": 255,
+            "precision": 0.7043189368770764,
+            "recall": 0.8313725490196079,
+            "f1": 0.762589928057554
+          },
+          {
+            "class_id": 2,
+            "n": 290,
+            "precision": 0.8782287822878229,
+            "recall": 0.8206896551724138,
+            "f1": 0.8484848484848485
+          },
+          {
+            "class_id": 3,
+            "n": 297,
+            "precision": 0.9963636363636363,
+            "recall": 0.9225589225589226,
+            "f1": 0.958041958041958
+          }
+        ]
+      },
+      "evaluation_seconds": 62.356154799999786,
+      "checkpoint_sha256": "997297f9673b55b31d0c768f8c5a55d092e87d5b6001a8ae8d068f3a4536f0c4",
+      "alpha_inference": 0.3,
+      "grounding_enabled": true,
+      "adaptable_parameters": 1788288
+    }
+  },
+  "gpu": "NVIDIA GeForce RTX 5060 Ti",
+  "optimizer_constructed": false,
+  "test_access": false,
+  "historical_models_executed": 0
+}

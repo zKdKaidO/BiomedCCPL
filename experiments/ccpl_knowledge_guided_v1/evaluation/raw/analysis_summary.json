@@ -1,0 +1,79 @@
+{
+  "status": "PASS",
+  "validated_runs": 15,
+  "discrepancies": [],
+  "collapsed_runs": [
+    "BTMRI.K1.seed1.M5",
+    "BTMRI.K1.seed3.M5"
+  ],
+  "collapse_rule": "final-5-epoch mean train CE >= 1.0 (chance ln4 = 1.386) or >= 90% of validation predictions in one class",
+  "knowledge_supervision_by_K": [
+    {
+      "K": 1,
+      "loss_ce": 1.3011240374813344,
+      "loss_sar": 0.0005306396291416604,
+      "loss_sccm": 0.20050555163373548,
+      "loss_kdsp": 0.8262162543547068,
+      "share_sccm": 0.12924425762898017,
+      "share_kdsp": 0.24835832643186845,
+      "retained_mean_of_6": 5.677083333333333,
+      "retained_min": 4.0,
+      "sccm_epoch1": 0.20257790262500444,
+      "sccm_epoch10": 0.18525441301365694
+    },
+    {
+      "K": 2,
+      "loss_ce": 1.0376160282699136,
+      "loss_sar": 0.00040337196357237795,
+      "loss_sccm": 0.1583587521997591,
+      "loss_kdsp": 0.5746795246015457,
+      "share_sccm": 0.1208575002837528,
+      "share_kdsp": 0.20598516159819721,
+      "retained_mean_of_6": 5.661458333333333,
+      "retained_min": 4.0,
+      "sccm_epoch1": 0.20265724261601767,
+      "sccm_epoch10": 0.13115477996567884
+    },
+    {
+      "K": 4,
+      "loss_ce": 1.3079433340253401,
+      "loss_sar": 0.0006760073788124525,
+      "loss_sccm": 0.2071538192840914,
+      "loss_kdsp": 0.7467968320534661,
+      "share_sccm": 0.12069109336721595,
+      "share_kdsp": 0.1973658496867239,
+      "retained_mean_of_6": 5.6875,
+      "retained_min": 4.0,
+      "sccm_epoch1": 0.20199163009723028,
+      "sccm_epoch10": 0.17406865675002337
+    },
+    {
+      "K": 8,
+      "loss_ce": 1.0658386584409114,
+      "loss_sar": 0.0006713219401679756,
+      "loss_sccm": 0.1264932455883051,
+      "loss_kdsp": 0.5757993610603762,
+      "share_sccm": 0.08963820860449712,
+      "share_kdsp": 0.20000340317463863,
+      "retained_mean_of_6": 5.690625,
+      "retained_min": 4.0,
+      "sccm_epoch1": 0.2014458483705918,
+      "sccm_epoch10": 0.09619403351098299
+    },
+    {
+      "K": 16,
+      "loss_ce": 1.0272496634543715,
+      "loss_sar": 0.0007123704742923564,
+      "loss_sccm": 0.12202853192963327,
+      "loss_kdsp": 0.5097360127594887,
+      "share_sccm": 0.0884212862778686,
+      "share_kdsp": 0.18055401827642734,
+      "retained_mean_of_6": 5.711979166666667,
+      "retained_min": 4.0,
+      "sccm_epoch1": 0.20000022502305606,
+      "sccm_epoch10": 0.08655300092262526
+    }
+  ],
+  "historical_models_executed": 0,
+  "test_access": false
+}

@@ -13,6 +13,8 @@ from dassl.utils import load_checkpoint
 from dassl.optim import build_optimizer, build_lr_scheduler
 from dassl.metrics import compute_accuracy
 from trainers.prompt_templates import CUSTOM_TEMPLATES
+from trainers.semantic_knowledge import build_semantic_guidance
+from trainers.srcr_p1 import validate_p1_controller
 from open_clip import create_model_from_pretrained, get_tokenizer
 
 
@@ -116,6 +118,21 @@ class CustomCLIP(nn.Module):
             ]
         )
 
+        # No new parameters or RNG consumption; disabled mode keeps original state keys.
+        self.semantic = build_semantic_guidance(cfg, classnames, self.biomedclip_model, tokenizer)
+        # P1 is absent by default. The plain-Python controller is attached only by
+        # the versioned evaluator after checkpoint load, so state_dict/optimizers
+        # remain byte-for-byte compatible with historical native checkpoints.
+        self._srcr_p1_controller = None
+
+    def configure_srcr_p1(self, controller=None):
+        """Attach/detach a frozen-checkpoint evaluation-only SRCR controller."""
+        if controller is not None:
+            if self.training:
+                raise RuntimeError("SRCR P1 cannot be activated while model.training is True")
+            controller = validate_p1_controller(controller)
+        self._srcr_p1_controller = controller
+
     def forward(self, image, label=None):
         logit_scale = self.logit_scale.exp()
         batch_size = image.shape[0]
@@ -184,8 +201,11 @@ class CustomCLIP(nn.Module):
                     batch_size, self.n_cls, seq_len, -1
                 )
 
+                causal_query = text_emb_causal_batch[:, :, 0, :]
+                guided_query = (self.semantic.guide(causal_query, counter)
+                                if self.semantic is not None else causal_query)
                 crossatt_out_c, _ = self.crossattention_layer[counter](
-                    query=text_emb_causal_batch[:, :, 0, :],  # (B, ncls, 768)
+                    query=guided_query,  # (B, ncls, 768); original query retained below
                     key=prototype,  # (B, protonum, 768)
                     value=prototype,
                 )
@@ -231,6 +251,15 @@ class CustomCLIP(nn.Module):
         logits = logit_scale * torch.einsum(
             "bd,bcd->bc", image_features, cau_text_feature
         )
+
+        if self._srcr_p1_controller is not None:
+            if self.training:
+                raise RuntimeError("SRCR P1 is evaluation-only and cannot modify training")
+            logits = self._srcr_p1_controller.apply(
+                native_logits=logits,
+                image_features=image_features,
+                native_scale=logit_scale,
+            )
 
         if self.training:
             loss_ce = F.cross_entropy(logits, label)
@@ -310,10 +339,23 @@ class CustomCLIP(nn.Module):
         return image_features_proj / image_features_proj.norm(dim=-1, keepdim=True)
 
     def _compute_sar_loss(self, text_features):
-        target = self.hand_feas
+        target = (self.semantic.t if self.semantic is not None and self.semantic.mode == "sar"
+                  else self.hand_feas)
         if text_features.dim() == 3:
             target = target.unsqueeze(0).expand_as(text_features)
         return F.mse_loss(text_features, target)
+
+    def load_state_dict(self, state_dict, strict=True, **kwargs):
+        # Dassl evaluates with strict=False. Still reject missing or mismatched guidance
+        # metadata rather than silently changing K/beta/cache at inference/resumption.
+        key = "semantic._extra_state"
+        if self.semantic is not None:
+            if key not in state_dict:
+                raise ValueError("Guided checkpoint is missing semantic metadata")
+            self.semantic.set_extra_state(state_dict[key])
+        elif key in state_dict:
+            raise ValueError("Guided checkpoint requires its recorded semantic configuration")
+        return super().load_state_dict(state_dict, strict=strict, **kwargs)
 
 
 @TRAINER_REGISTRY.register()

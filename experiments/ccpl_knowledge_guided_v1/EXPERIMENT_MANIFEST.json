@@ -1,0 +1,44 @@
+{
+  "experiment": "ccpl_knowledge_guided_v1",
+  "dataset": "BTMRI",
+  "variant": "M5",
+  "runs": 15,
+  "conditions": [
+    "BTMRI.K1.seed1.M5",
+    "BTMRI.K1.seed2.M5",
+    "BTMRI.K1.seed3.M5",
+    "BTMRI.K2.seed1.M5",
+    "BTMRI.K2.seed2.M5",
+    "BTMRI.K2.seed3.M5",
+    "BTMRI.K4.seed1.M5",
+    "BTMRI.K4.seed2.M5",
+    "BTMRI.K4.seed3.M5",
+    "BTMRI.K8.seed1.M5",
+    "BTMRI.K8.seed2.M5",
+    "BTMRI.K8.seed3.M5",
+    "BTMRI.K16.seed1.M5",
+    "BTMRI.K16.seed2.M5",
+    "BTMRI.K16.seed3.M5"
+  ],
+  "lambda_sccm": 1.0,
+  "lambda_kdsp": 0.5,
+  "kd_temperature": 1.0,
+  "mad": {
+    "k": 3.0,
+    "scale": 1.4826
+  },
+  "code_sha256": {
+    "kg_common.py": "8073afbf48269c00dca6c2e252ab1646b56f9ea6742f6846cd1a45ad4a34a8d9",
+    "kg_model.py": "1b16f0818bb397c168a126bf310774903edd7298680d291dd4b8dd679a53fe29",
+    "kg_train.py": "a202b46963a95292c65cc86f0fe6589cc5a88bae1022ae811c03eaf634563718",
+    "runner.py": "cab5be1a687b2df071e2522e3c072ceb154ee11f4e38df58170271df357135dc"
+  },
+  "reused_code_sha256": {
+    "pe_common.py": "e3065df016e46dc94290acc0f9770f61c7ef24718080acb9f2135cc7816aedc9",
+    "pe_model.py": "18fb1a06a94840a4b2aa8c458dc70be04e33e35f5cbcd22d03de254c4da9d6be",
+    "pe_train.py": "445bf6f9c96546e9d62c0b9def39808ef568145064aa343ec21d2626c86eabd9"
+  },
+  "medical_bank_manifest_sha256": "b498973c4ef394b3cad504018233ce9d29dd62a17f22d40f28bd5b30c37547eb",
+  "split_content_sha256": "e08dbc2a43d32c0e3760711b8533d9002c61b318c7de09dc1be2f108d2260e78",
+  "content_sha256": "92f8f266bffd919b35f61d5c60112913538c20d0f934d623740abe682fb9ca21"
+}

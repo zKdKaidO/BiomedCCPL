@@ -17,6 +17,8 @@ from dassl.utils import collect_env_info, set_random_seed, setup_logger
 
 def extend_cfg(cfg):
     cfg.DATASET.SUBSAMPLE_CLASSES = "all"
+    cfg.EVAL = CN()
+    cfg.EVAL.FULL_VAL = False
     cfg.TRAINER.BIOMEDCCPL = CN()
     cfg.TRAINER.BIOMEDCCPL.PREC = "fp32"
     cfg.TRAINER.BIOMEDCCPL.ALPHA = 1.0
@@ -24,6 +26,21 @@ def extend_cfg(cfg):
     cfg.TRAINER.BIOMEDCCPL.LAMBDA_NEM = 0.1
     cfg.TRAINER.BIOMEDCCPL.LAMBDA_ORTHO = 0.01
     cfg.TRAINER.BIOMEDCCPL.CROSSLAYERS = [3, 7, 11]
+    cfg.TRAINER.BIOMEDCCPL.SEMANTIC = CN()
+    semantic = cfg.TRAINER.BIOMEDCCPL.SEMANTIC
+    semantic.MODE = "none"  # Independent controls: none (A0), sar (A2), query (A3–A6).
+    semantic.CACHE_PATH = ""
+    semantic.DESCRIPTIONS_PATH = ""
+    semantic.MODEL_REVISION = "9f341de24bfb00180f1b847274256e9b65a3a32e"
+    semantic.BETA1 = 0.1
+    semantic.GAMMA = 0.5
+    semantic.SCHEDULE = "adaptive"
+    semantic.CONTROL = "correct"
+    semantic.CONTROL_SEED = 17
+    semantic.ALLOW_SYNTHETIC = False
+    semantic.ALLOW_RESEARCH = False
+    semantic.RESEARCH_APPROVAL_PATH = ""
+    semantic.RESEARCH_AUTHORIZATION_PATH = ""
 
 
 def setup_cfg(args):
@@ -31,6 +48,8 @@ def setup_cfg(args):
     extend_cfg(cfg)
     if args.config_file:
         cfg.merge_from_file(args.config_file)
+    if getattr(args, "experiment_config", ""):
+        cfg.merge_from_file(args.experiment_config)
 
     if args.root:
         cfg.DATASET.ROOT = args.root
@@ -85,6 +104,7 @@ def build_parser():
     parser.add_argument("--resume", default="", help="directory containing checkpoints")
     parser.add_argument("--seed", type=int, default=1)
     parser.add_argument("--config-file", default="", help="BiomedCCPL YAML config")
+    parser.add_argument("--experiment-config", default="", help="optional experimental YAML overlay")
     parser.add_argument("--trainer", default="BIOMEDCCPL_BiomedCLIP")
     parser.add_argument("--eval-only", action="store_true")
     parser.add_argument(

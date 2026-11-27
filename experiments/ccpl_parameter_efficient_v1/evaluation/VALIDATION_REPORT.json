@@ -1,0 +1,1292 @@
+{
+  "status": "PASS",
+  "experiment": "ccpl_parameter_efficient_v1",
+  "dataset": "BTMRI",
+  "status_json_state": "COMPLETE",
+  "status_completed": 45,
+  "status_failed": 0,
+  "preflight_status": "PASS",
+  "experiment_manifest_content_sha256": "48fd613695918803cc66828ca2c162ee302e74fc06faa6ff942b5ed37a9fe297",
+  "validated_training_runs": 45,
+  "runs_total": 45,
+  "evaluated_new_checkpoints": 45,
+  "matched_m0_conditions": 11,
+  "m0_reevaluated_checkpoints": [
+    "K1.seed1",
+    "K1.seed2",
+    "K1.seed3",
+    "K2.seed1",
+    "K2.seed2",
+    "K2.seed3",
+    "K4.seed1",
+    "K4.seed2"
+  ],
+  "m0_reused_historical_predictions": [
+    "K4.seed3",
+    "K8.seed1",
+    "K16.seed1"
+  ],
+  "m0_reevaluation_note": "eval_runs.py was stopped on user instruction after 8/11 M0 parity checks; the in-memory summary was rebuilt from persisted prediction files and checkpoints by rebuild_summary.py (no inference, no model construction).",
+  "new_training_runs": 0,
+  "test_evaluation_runs": 0,
+  "optimizer_constructed_during_evaluation": false,
+  "evaluation_manifest_sha256": "f0ebfa81ab182dc619aa280c519a7f988eb72ca06d56047bd72b9d2c07655be6",
+  "validation_sample_count": 1106,
+  "split_content_sha256": "e08dbc2a43d32c0e3760711b8533d9002c61b318c7de09dc1be2f108d2260e78",
+  "frozen_encoder": {
+    "model_id": "microsoft/BiomedCLIP-PubMedBERT_256-vit_base_patch16_224",
+    "model_revision": "9f341de24bfb00180f1b847274256e9b65a3a32e",
+    "weights_sha256": "52cc993c5c5ff962bd0c60931874bc001e7e9b41666a385530f4a036294576be",
+    "model_fingerprint": "d3d19e00a7a8e8eb9c2209cac31de247296ace4a73feff9cd360f03d86458f88",
+    "tokenizer_id": "microsoft/BiomedNLP-BiomedBERT-base-uncased-abstract",
+    "tokenizer_revision": "d673b8835373c6fa116d6d8006b33d48734e305d",
+    "tokenizer_sha256": "8ffd11a5b41606c98c0f7b5cb10722e00cd1ec6bbde230afdededa4d226e601d",
+    "libraries": {
+      "torch": "2.7.1+cu128",
+      "open_clip_torch": "2.23.0",
+      "transformers": "4.35.2",
+      "timm": "0.9.12"
+    }
+  },
+  "evaluation_batch_invariance_spot_checks": {
+    "BTMRI.K1.seed1.M1": {
+      "max_abs_logit_difference": 1.1444091796875e-05,
+      "prediction_mismatches": 0,
+      "alternate": "reversed order, batch 8"
+    },
+    "BTMRI.K1.seed1.M2": {
+      "max_abs_logit_difference": 2.09808349609375e-05,
+      "prediction_mismatches": 0,
+      "alternate": "reversed order, batch 8"
+    },
+    "BTMRI.K1.seed1.M3": {
+      "max_abs_logit_difference": 4.00543212890625e-05,
+      "prediction_mismatches": 0,
+      "alternate": "reversed order, batch 8"
+    }
+  },
+  "per_run_checks": {
+    "BTMRI.K1.seed1.M1": {
+      "checks": {
+        "complete_seal_valid": true,
+        "identity_dataset_K_seed_variant": true,
+        "optimizer_steps_200K": true,
+        "metrics_log_steps_complete": true,
+        "epochs_50": true,
+        "finite_training_losses": true,
+        "checkpoint_sha256_matches": true,
+        "checkpoint_tensor_digest_matches": true,
+        "checkpoint_tensors_finite": true,
+        "adaptable_parameter_count": true,
+        "checkpoint_meta_identity": true,
+        "prediction_file_bound_to_checkpoint": true,
+        "frozen_backbone_identity": true,
+        "support_manifest_matches": true,
+        "split_matches": true,
+        "no_val_test_access_during_training": true
+      }
+    },
+    "BTMRI.K1.seed1.M2": {
+      "checks": {
+        "complete_seal_valid": true,
+        "identity_dataset_K_seed_variant": true,
+        "optimizer_steps_200K": true,
+        "metrics_log_steps_complete": true,
+        "epochs_50": true,
+        "finite_training_losses": true,
+        "checkpoint_sha256_matches": true,
+        "checkpoint_tensor_digest_matches": true,
+        "checkpoint_tensors_finite": true,
+        "adaptable_parameter_count": true,
+        "checkpoint_meta_identity": true,
+        "prediction_file_bound_to_checkpoint": true,
+        "frozen_backbone_identity": true,
+        "support_manifest_matches": true,
+        "split_matches": true,
+        "no_val_test_access_during_training": true
+      }
+    },
+    "BTMRI.K1.seed1.M3": {
+      "checks": {
+        "complete_seal_valid": true,
+        "identity_dataset_K_seed_variant": true,
+        "optimizer_steps_200K": true,
+        "metrics_log_steps_complete": true,
+        "epochs_50": true,
+        "finite_training_losses": true,
+        "checkpoint_sha256_matches": true,
+        "checkpoint_tensor_digest_matches": true,
+        "checkpoint_tensors_finite": true,
+        "adaptable_parameter_count": true,
+        "checkpoint_meta_identity": true,
+        "prediction_file_bound_to_checkpoint": true,
+        "frozen_backbone_identity": true,
+        "support_manifest_matches": true,
+        "split_matches": true,
+        "no_val_test_access_during_training": true
+      }
+    },
+    "BTMRI.K1.seed2.M1": {
+      "checks": {
+        "complete_seal_valid": true,
+        "identity_dataset_K_seed_variant": true,
+        "optimizer_steps_200K": true,
+        "metrics_log_steps_complete": true,
+        "epochs_50": true,
+        "finite_training_losses": true,
+        "checkpoint_sha256_matches": true,
+        "checkpoint_tensor_digest_matches": true,
+        "checkpoint_tensors_finite": true,
+        "adaptable_parameter_count": true,
+        "checkpoint_meta_identity": true,
+        "prediction_file_bound_to_checkpoint": true,
+        "frozen_backbone_identity": true,
+        "support_manifest_matches": true,
+        "split_matches": true,
+        "no_val_test_access_during_training": true
+      }
+    },
+    "BTMRI.K1.seed2.M2": {
+      "checks": {
+        "complete_seal_valid": true,
+        "identity_dataset_K_seed_variant": true,
+        "optimizer_steps_200K": true,
+        "metrics_log_steps_complete": true,
+        "epochs_50": true,
+        "finite_training_losses": true,
+        "checkpoint_sha256_matches": true,
+        "checkpoint_tensor_digest_matches": true,
+        "checkpoint_tensors_finite": true,
+        "adaptable_parameter_count": true,
+        "checkpoint_meta_identity": true,
+        "prediction_file_bound_to_checkpoint": true,
+        "frozen_backbone_identity": true,
+        "support_manifest_matches": true,
+        "split_matches": true,
+        "no_val_test_access_during_training": true
+      }
+    },
+    "BTMRI.K1.seed2.M3": {
+      "checks": {
+        "complete_seal_valid": true,
+        "identity_dataset_K_seed_variant": true,
+        "optimizer_steps_200K": true,
+        "metrics_log_steps_complete": true,
+        "epochs_50": true,
+        "finite_training_losses": true,
+        "checkpoint_sha256_matches": true,
+        "checkpoint_tensor_digest_matches": true,
+        "checkpoint_tensors_finite": true,
+        "adaptable_parameter_count": true,
+        "checkpoint_meta_identity": true,
+        "prediction_file_bound_to_checkpoint": true,
+        "frozen_backbone_identity": true,
+        "support_manifest_matches": true,
+        "split_matches": true,
+        "no_val_test_access_during_training": true
+      }
+    },
+    "BTMRI.K1.seed3.M1": {
+      "checks": {
+        "complete_seal_valid": true,
+        "identity_dataset_K_seed_variant": true,
+        "optimizer_steps_200K": true,
+        "metrics_log_steps_complete": true,
+        "epochs_50": true,
+        "finite_training_losses": true,
+        "checkpoint_sha256_matches": true,
+        "checkpoint_tensor_digest_matches": true,
+        "checkpoint_tensors_finite": true,
+        "adaptable_parameter_count": true,
+        "checkpoint_meta_identity": true,
+        "prediction_file_bound_to_checkpoint": true,
+        "frozen_backbone_identity": true,
+        "support_manifest_matches": true,
+        "split_matches": true,
+        "no_val_test_access_during_training": true
+      }
+    },
+    "BTMRI.K1.seed3.M2": {
+      "checks": {
+        "complete_seal_valid": true,
+        "identity_dataset_K_seed_variant": true,
+        "optimizer_steps_200K": true,
+        "metrics_log_steps_complete": true,
+        "epochs_50": true,
+        "finite_training_losses": true,
+        "checkpoint_sha256_matches": true,
+        "checkpoint_tensor_digest_matches": true,
+        "checkpoint_tensors_finite": true,
+        "adaptable_parameter_count": true,
+        "checkpoint_meta_identity": true,
+        "prediction_file_bound_to_checkpoint": true,
+        "frozen_backbone_identity": true,
+        "support_manifest_matches": true,
+        "split_matches": true,
+        "no_val_test_access_during_training": true
+      }
+    },
+    "BTMRI.K1.seed3.M3": {
+      "checks": {
+        "complete_seal_valid": true,
+        "identity_dataset_K_seed_variant": true,
+        "optimizer_steps_200K": true,
+        "metrics_log_steps_complete": true,
+        "epochs_50": true,
+        "finite_training_losses": true,
+        "checkpoint_sha256_matches": true,
+        "checkpoint_tensor_digest_matches": true,
+        "checkpoint_tensors_finite": true,
+        "adaptable_parameter_count": true,
+        "checkpoint_meta_identity": true,
+        "prediction_file_bound_to_checkpoint": true,
+        "frozen_backbone_identity": true,
+        "support_manifest_matches": true,
+        "split_matches": true,
+        "no_val_test_access_during_training": true
+      }
+    },
+    "BTMRI.K2.seed1.M1": {
+      "checks": {
+        "complete_seal_valid": true,
+        "identity_dataset_K_seed_variant": true,
+        "optimizer_steps_200K": true,
+        "metrics_log_steps_complete": true,
+        "epochs_50": true,
+        "finite_training_losses": true,
+        "checkpoint_sha256_matches": true,
+        "checkpoint_tensor_digest_matches": true,
+        "checkpoint_tensors_finite": true,
+        "adaptable_parameter_count": true,
+        "checkpoint_meta_identity": true,
+        "prediction_file_bound_to_checkpoint": true,
+        "frozen_backbone_identity": true,
+        "support_manifest_matches": true,
+        "split_matches": true,
+        "no_val_test_access_during_training": true
+      }
+    },
+    "BTMRI.K2.seed1.M2": {
+      "checks": {
+        "complete_seal_valid": true,
+        "identity_dataset_K_seed_variant": true,
+        "optimizer_steps_200K": true,
+        "metrics_log_steps_complete": true,
+        "epochs_50": true,
+        "finite_training_losses": true,
+        "checkpoint_sha256_matches": true,
+        "checkpoint_tensor_digest_matches": true,
+        "checkpoint_tensors_finite": true,
+        "adaptable_parameter_count": true,
+        "checkpoint_meta_identity": true,
+        "prediction_file_bound_to_checkpoint": true,
+        "frozen_backbone_identity": true,
+        "support_manifest_matches": true,
+        "split_matches": true,
+        "no_val_test_access_during_training": true
+      }
+    },
+    "BTMRI.K2.seed1.M3": {
+      "checks": {
+        "complete_seal_valid": true,
+        "identity_dataset_K_seed_variant": true,
+        "optimizer_steps_200K": true,
+        "metrics_log_steps_complete": true,
+        "epochs_50": true,
+        "finite_training_losses": true,
+        "checkpoint_sha256_matches": true,
+        "checkpoint_tensor_digest_matches": true,
+        "checkpoint_tensors_finite": true,
+        "adaptable_parameter_count": true,
+        "checkpoint_meta_identity": true,
+        "prediction_file_bound_to_checkpoint": true,
+        "frozen_backbone_identity": true,
+        "support_manifest_matches": true,
+        "split_matches": true,
+        "no_val_test_access_during_training": true
+      }
+    },
+    "BTMRI.K2.seed2.M1": {
+      "checks": {
+        "complete_seal_valid": true,
+        "identity_dataset_K_seed_variant": true,
+        "optimizer_steps_200K": true,
+        "metrics_log_steps_complete": true,
+        "epochs_50": true,
+        "finite_training_losses": true,
+        "checkpoint_sha256_matches": true,
+        "checkpoint_tensor_digest_matches": true,
+        "checkpoint_tensors_finite": true,
+        "adaptable_parameter_count": true,
+        "checkpoint_meta_identity": true,
+        "prediction_file_bound_to_checkpoint": true,
+        "frozen_backbone_identity": true,
+        "support_manifest_matches": true,
+        "split_matches": true,
+        "no_val_test_access_during_training": true
+      }
+    },
+    "BTMRI.K2.seed2.M2": {
+      "checks": {
+        "complete_seal_valid": true,
+        "identity_dataset_K_seed_variant": true,
+        "optimizer_steps_200K": true,
+        "metrics_log_steps_complete": true,
+        "epochs_50": true,
+        "finite_training_losses": true,
+        "checkpoint_sha256_matches": true,
+        "checkpoint_tensor_digest_matches": true,
+        "checkpoint_tensors_finite": true,
+        "adaptable_parameter_count": true,
+        "checkpoint_meta_identity": true,
+        "prediction_file_bound_to_checkpoint": true,
+        "frozen_backbone_identity": true,
+        "support_manifest_matches": true,
+        "split_matches": true,
+        "no_val_test_access_during_training": true
+      }
+    },
+    "BTMRI.K2.seed2.M3": {
+      "checks": {
+        "complete_seal_valid": true,
+        "identity_dataset_K_seed_variant": true,
+        "optimizer_steps_200K": true,
+        "metrics_log_steps_complete": true,
+        "epochs_50": true,
+        "finite_training_losses": true,
+        "checkpoint_sha256_matches": true,
+        "checkpoint_tensor_digest_matches": true,
+        "checkpoint_tensors_finite": true,
+        "adaptable_parameter_count": true,
+        "checkpoint_meta_identity": true,
+        "prediction_file_bound_to_checkpoint": true,
+        "frozen_backbone_identity": true,
+        "support_manifest_matches": true,
+        "split_matches": true,
+        "no_val_test_access_during_training": true
+      }
+    },
+    "BTMRI.K2.seed3.M1": {
+      "checks": {
+        "complete_seal_valid": true,
+        "identity_dataset_K_seed_variant": true,
+        "optimizer_steps_200K": true,
+        "metrics_log_steps_complete": true,
+        "epochs_50": true,
+        "finite_training_losses": true,
+        "checkpoint_sha256_matches": true,
+        "checkpoint_tensor_digest_matches": true,
+        "checkpoint_tensors_finite": true,
+        "adaptable_parameter_count": true,
+        "checkpoint_meta_identity": true,
+        "prediction_file_bound_to_checkpoint": true,
+        "frozen_backbone_identity": true,
+        "support_manifest_matches": true,
+        "split_matches": true,
+        "no_val_test_access_during_training": true
+      }
+    },
+    "BTMRI.K2.seed3.M2": {
+      "checks": {
+        "complete_seal_valid": true,
+        "identity_dataset_K_seed_variant": true,
+        "optimizer_steps_200K": true,
+        "metrics_log_steps_complete": true,
+        "epochs_50": true,
+        "finite_training_losses": true,
+        "checkpoint_sha256_matches": true,
+        "checkpoint_tensor_digest_matches": true,
+        "checkpoint_tensors_finite": true,
+        "adaptable_parameter_count": true,
+        "checkpoint_meta_identity": true,
+        "prediction_file_bound_to_checkpoint": true,
+        "frozen_backbone_identity": true,
+        "support_manifest_matches": true,
+        "split_matches": true,
+        "no_val_test_access_during_training": true
+      }
+    },
+    "BTMRI.K2.seed3.M3": {
+      "checks": {
+        "complete_seal_valid": true,
+        "identity_dataset_K_seed_variant": true,
+        "optimizer_steps_200K": true,
+        "metrics_log_steps_complete": true,
+        "epochs_50": true,
+        "finite_training_losses": true,
+        "checkpoint_sha256_matches": true,
+        "checkpoint_tensor_digest_matches": true,
+        "checkpoint_tensors_finite": true,
+        "adaptable_parameter_count": true,
+        "checkpoint_meta_identity": true,
+        "prediction_file_bound_to_checkpoint": true,
+        "frozen_backbone_identity": true,
+        "support_manifest_matches": true,
+        "split_matches": true,
+        "no_val_test_access_during_training": true
+      }
+    },
+    "BTMRI.K4.seed1.M1": {
+      "checks": {
+        "complete_seal_valid": true,
+        "identity_dataset_K_seed_variant": true,
+        "optimizer_steps_200K": true,
+        "metrics_log_steps_complete": true,
+        "epochs_50": true,
+        "finite_training_losses": true,
+        "checkpoint_sha256_matches": true,
+        "checkpoint_tensor_digest_matches": true,
+        "checkpoint_tensors_finite": true,
+        "adaptable_parameter_count": true,
+        "checkpoint_meta_identity": true,
+        "prediction_file_bound_to_checkpoint": true,
+        "frozen_backbone_identity": true,
+        "support_manifest_matches": true,
+        "split_matches": true,
+        "no_val_test_access_during_training": true
+      }
+    },
+    "BTMRI.K4.seed1.M2": {
+      "checks": {
+        "complete_seal_valid": true,
+        "identity_dataset_K_seed_variant": true,
+        "optimizer_steps_200K": true,
+        "metrics_log_steps_complete": true,
+        "epochs_50": true,
+        "finite_training_losses": true,
+        "checkpoint_sha256_matches": true,
+        "checkpoint_tensor_digest_matches": true,
+        "checkpoint_tensors_finite": true,
+        "adaptable_parameter_count": true,
+        "checkpoint_meta_identity": true,
+        "prediction_file_bound_to_checkpoint": true,
+        "frozen_backbone_identity": true,
+        "support_manifest_matches": true,
+        "split_matches": true,
+        "no_val_test_access_during_training": true
+      }
+    },
+    "BTMRI.K4.seed1.M3": {
+      "checks": {
+        "complete_seal_valid": true,
+        "identity_dataset_K_seed_variant": true,
+        "optimizer_steps_200K": true,
+        "metrics_log_steps_complete": true,
+        "epochs_50": true,
+        "finite_training_losses": true,
+        "checkpoint_sha256_matches": true,
+        "checkpoint_tensor_digest_matches": true,
+        "checkpoint_tensors_finite": true,
+        "adaptable_parameter_count": true,
+        "checkpoint_meta_identity": true,
+        "prediction_file_bound_to_checkpoint": true,
+        "frozen_backbone_identity": true,
+        "support_manifest_matches": true,
+        "split_matches": true,
+        "no_val_test_access_during_training": true
+      }
+    },
+    "BTMRI.K4.seed2.M1": {
+      "checks": {
+        "complete_seal_valid": true,
+        "identity_dataset_K_seed_variant": true,
+        "optimizer_steps_200K": true,
+        "metrics_log_steps_complete": true,
+        "epochs_50": true,
+        "finite_training_losses": true,
+        "checkpoint_sha256_matches": true,
+        "checkpoint_tensor_digest_matches": true,
+        "checkpoint_tensors_finite": true,
+        "adaptable_parameter_count": true,
+        "checkpoint_meta_identity": true,
+        "prediction_file_bound_to_checkpoint": true,
+        "frozen_backbone_identity": true,
+        "support_manifest_matches": true,
+        "split_matches": true,
+        "no_val_test_access_during_training": true
+      }
+    },
+    "BTMRI.K4.seed2.M2": {
+      "checks": {
+        "complete_seal_valid": true,
+        "identity_dataset_K_seed_variant": true,
+        "optimizer_steps_200K": true,
+        "metrics_log_steps_complete": true,
+        "epochs_50": true,
+        "finite_training_losses": true,
+        "checkpoint_sha256_matches": true,
+        "checkpoint_tensor_digest_matches": true,
+        "checkpoint_tensors_finite": true,
+        "adaptable_parameter_count": true,
+        "checkpoint_meta_identity": true,
+        "prediction_file_bound_to_checkpoint": true,
+        "frozen_backbone_identity": true,
+        "support_manifest_matches": true,
+        "split_matches": true,
+        "no_val_test_access_during_training": true
+      }
+    },
+    "BTMRI.K4.seed2.M3": {
+      "checks": {
+        "complete_seal_valid": true,
+        "identity_dataset_K_seed_variant": true,
+        "optimizer_steps_200K": true,
+        "metrics_log_steps_complete": true,
+        "epochs_50": true,
+        "finite_training_losses": true,
+        "checkpoint_sha256_matches": true,
+        "checkpoint_tensor_digest_matches": true,
+        "checkpoint_tensors_finite": true,
+        "adaptable_parameter_count": true,
+        "checkpoint_meta_identity": true,
+        "prediction_file_bound_to_checkpoint": true,
+        "frozen_backbone_identity": true,
+        "support_manifest_matches": true,
+        "split_matches": true,
+        "no_val_test_access_during_training": true
+      }
+    },
+    "BTMRI.K4.seed3.M1": {
+      "checks": {
+        "complete_seal_valid": true,
+        "identity_dataset_K_seed_variant": true,
+        "optimizer_steps_200K": true,
+        "metrics_log_steps_complete": true,
+        "epochs_50": true,
+        "finite_training_losses": true,
+        "checkpoint_sha256_matches": true,
+        "checkpoint_tensor_digest_matches": true,
+        "checkpoint_tensors_finite": true,
+        "adaptable_parameter_count": true,
+        "checkpoint_meta_identity": true,
+        "prediction_file_bound_to_checkpoint": true,
+        "frozen_backbone_identity": true,
+        "support_manifest_matches": true,
+        "split_matches": true,
+        "no_val_test_access_during_training": true
+      }
+    },
+    "BTMRI.K4.seed3.M2": {
+      "checks": {
+        "complete_seal_valid": true,
+        "identity_dataset_K_seed_variant": true,
+        "optimizer_steps_200K": true,
+        "metrics_log_steps_complete": true,
+        "epochs_50": true,
+        "finite_training_losses": true,
+        "checkpoint_sha256_matches": true,
+        "checkpoint_tensor_digest_matches": true,
+        "checkpoint_tensors_finite": true,
+        "adaptable_parameter_count": true,
+        "checkpoint_meta_identity": true,
+        "prediction_file_bound_to_checkpoint": true,
+        "frozen_backbone_identity": true,
+        "support_manifest_matches": true,
+        "split_matches": true,
+        "no_val_test_access_during_training": true
+      }
+    },
+    "BTMRI.K4.seed3.M3": {
+      "checks": {
+        "complete_seal_valid": true,
+        "identity_dataset_K_seed_variant": true,
+        "optimizer_steps_200K": true,
+        "metrics_log_steps_complete": true,
+        "epochs_50": true,
+        "finite_training_losses": true,
+        "checkpoint_sha256_matches": true,
+        "checkpoint_tensor_digest_matches": true,
+        "checkpoint_tensors_finite": true,
+        "adaptable_parameter_count": true,
+        "checkpoint_meta_identity": true,
+        "prediction_file_bound_to_checkpoint": true,
+        "frozen_backbone_identity": true,
+        "support_manifest_matches": true,
+        "split_matches": true,
+        "no_val_test_access_during_training": true
+      }
+    },
+    "BTMRI.K8.seed1.M1": {
+      "checks": {
+        "complete_seal_valid": true,
+        "identity_dataset_K_seed_variant": true,
+        "optimizer_steps_200K": true,
+        "metrics_log_steps_complete": true,
+        "epochs_50": true,
+        "finite_training_losses": true,
+        "checkpoint_sha256_matches": true,
+        "checkpoint_tensor_digest_matches": true,
+        "checkpoint_tensors_finite": true,
+        "adaptable_parameter_count": true,
+        "checkpoint_meta_identity": true,
+        "prediction_file_bound_to_checkpoint": true,
+        "frozen_backbone_identity": true,
+        "support_manifest_matches": true,
+        "split_matches": true,
+        "no_val_test_access_during_training": true
+      }
+    },
+    "BTMRI.K8.seed1.M2": {
+      "checks": {
+        "complete_seal_valid": true,
+        "identity_dataset_K_seed_variant": true,
+        "optimizer_steps_200K": true,
+        "metrics_log_steps_complete": true,
+        "epochs_50": true,
+        "finite_training_losses": true,
+        "checkpoint_sha256_matches": true,
+        "checkpoint_tensor_digest_matches": true,
+        "checkpoint_tensors_finite": true,
+        "adaptable_parameter_count": true,
+        "checkpoint_meta_identity": true,
+        "prediction_file_bound_to_checkpoint": true,
+        "frozen_backbone_identity": true,
+        "support_manifest_matches": true,
+        "split_matches": true,
+        "no_val_test_access_during_training": true
+      }
+    },
+    "BTMRI.K8.seed1.M3": {
+      "checks": {
+        "complete_seal_valid": true,
+        "identity_dataset_K_seed_variant": true,
+        "optimizer_steps_200K": true,
+        "metrics_log_steps_complete": true,
+        "epochs_50": true,
+        "finite_training_losses": true,
+        "checkpoint_sha256_matches": true,
+        "checkpoint_tensor_digest_matches": true,
+        "checkpoint_tensors_finite": true,
+        "adaptable_parameter_count": true,
+        "checkpoint_meta_identity": true,
+        "prediction_file_bound_to_checkpoint": true,
+        "frozen_backbone_identity": true,
+        "support_manifest_matches": true,
+        "split_matches": true,
+        "no_val_test_access_during_training": true
+      }
+    },
+    "BTMRI.K8.seed2.M1": {
+      "checks": {
+        "complete_seal_valid": true,
+        "identity_dataset_K_seed_variant": true,
+        "optimizer_steps_200K": true,
+        "metrics_log_steps_complete": true,
+        "epochs_50": true,
+        "finite_training_losses": true,
+        "checkpoint_sha256_matches": true,
+        "checkpoint_tensor_digest_matches": true,
+        "checkpoint_tensors_finite": true,
+        "adaptable_parameter_count": true,
+        "checkpoint_meta_identity": true,
+        "prediction_file_bound_to_checkpoint": true,
+        "frozen_backbone_identity": true,
+        "support_manifest_matches": true,
+        "split_matches": true,
+        "no_val_test_access_during_training": true
+      }
+    },
+    "BTMRI.K8.seed2.M2": {
+      "checks": {
+        "complete_seal_valid": true,
+        "identity_dataset_K_seed_variant": true,
+        "optimizer_steps_200K": true,
+        "metrics_log_steps_complete": true,
+        "epochs_50": true,
+        "finite_training_losses": true,
+        "checkpoint_sha256_matches": true,
+        "checkpoint_tensor_digest_matches": true,
+        "checkpoint_tensors_finite": true,
+        "adaptable_parameter_count": true,
+        "checkpoint_meta_identity": true,
+        "prediction_file_bound_to_checkpoint": true,
+        "frozen_backbone_identity": true,
+        "support_manifest_matches": true,
+        "split_matches": true,
+        "no_val_test_access_during_training": true
+      }
+    },
+    "BTMRI.K8.seed2.M3": {
+      "checks": {
+        "complete_seal_valid": true,
+        "identity_dataset_K_seed_variant": true,
+        "optimizer_steps_200K": true,
+        "metrics_log_steps_complete": true,
+        "epochs_50": true,
+        "finite_training_losses": true,
+        "checkpoint_sha256_matches": true,
+        "checkpoint_tensor_digest_matches": true,
+        "checkpoint_tensors_finite": true,
+        "adaptable_parameter_count": true,
+        "checkpoint_meta_identity": true,
+        "prediction_file_bound_to_checkpoint": true,
+        "frozen_backbone_identity": true,
+        "support_manifest_matches": true,
+        "split_matches": true,
+        "no_val_test_access_during_training": true
+      }
+    },
+    "BTMRI.K8.seed3.M1": {
+      "checks": {
+        "complete_seal_valid": true,
+        "identity_dataset_K_seed_variant": true,
+        "optimizer_steps_200K": true,
+        "metrics_log_steps_complete": true,
+        "epochs_50": true,
+        "finite_training_losses": true,
+        "checkpoint_sha256_matches": true,
+        "checkpoint_tensor_digest_matches": true,
+        "checkpoint_tensors_finite": true,
+        "adaptable_parameter_count": true,
+        "checkpoint_meta_identity": true,
+        "prediction_file_bound_to_checkpoint": true,
+        "frozen_backbone_identity": true,
+        "support_manifest_matches": true,
+        "split_matches": true,
+        "no_val_test_access_during_training": true
+      }
+    },
+    "BTMRI.K8.seed3.M2": {
+      "checks": {
+        "complete_seal_valid": true,
+        "identity_dataset_K_seed_variant": true,
+        "optimizer_steps_200K": true,
+        "metrics_log_steps_complete": true,
+        "epochs_50": true,
+        "finite_training_losses": true,
+        "checkpoint_sha256_matches": true,
+        "checkpoint_tensor_digest_matches": true,
+        "checkpoint_tensors_finite": true,
+        "adaptable_parameter_count": true,
+        "checkpoint_meta_identity": true,
+        "prediction_file_bound_to_checkpoint": true,
+        "frozen_backbone_identity": true,
+        "support_manifest_matches": true,
+        "split_matches": true,
+        "no_val_test_access_during_training": true
+      }
+    },
+    "BTMRI.K8.seed3.M3": {
+      "checks": {
+        "complete_seal_valid": true,
+        "identity_dataset_K_seed_variant": true,
+        "optimizer_steps_200K": true,
+        "metrics_log_steps_complete": true,
+        "epochs_50": true,
+        "finite_training_losses": true,
+        "checkpoint_sha256_matches": true,
+        "checkpoint_tensor_digest_matches": true,
+        "checkpoint_tensors_finite": true,
+        "adaptable_parameter_count": true,
+        "checkpoint_meta_identity": true,
+        "prediction_file_bound_to_checkpoint": true,
+        "frozen_backbone_identity": true,
+        "support_manifest_matches": true,
+        "split_matches": true,
+        "no_val_test_access_during_training": true
+      }
+    },
+    "BTMRI.K16.seed1.M1": {
+      "checks": {
+        "complete_seal_valid": true,
+        "identity_dataset_K_seed_variant": true,
+        "optimizer_steps_200K": true,
+        "metrics_log_steps_complete": true,
+        "epochs_50": true,
+        "finite_training_losses": true,
+        "checkpoint_sha256_matches": true,
+        "checkpoint_tensor_digest_matches": true,
+        "checkpoint_tensors_finite": true,
+        "adaptable_parameter_count": true,
+        "checkpoint_meta_identity": true,
+        "prediction_file_bound_to_checkpoint": true,
+        "frozen_backbone_identity": true,
+        "support_manifest_matches": true,
+        "split_matches": true,
+        "no_val_test_access_during_training": true
+      }
+    },
+    "BTMRI.K16.seed1.M2": {
+      "checks": {
+        "complete_seal_valid": true,
+        "identity_dataset_K_seed_variant": true,
+        "optimizer_steps_200K": true,
+        "metrics_log_steps_complete": true,
+        "epochs_50": true,
+        "finite_training_losses": true,
+        "checkpoint_sha256_matches": true,
+        "checkpoint_tensor_digest_matches": true,
+        "checkpoint_tensors_finite": true,
+        "adaptable_parameter_count": true,
+        "checkpoint_meta_identity": true,
+        "prediction_file_bound_to_checkpoint": true,
+        "frozen_backbone_identity": true,
+        "support_manifest_matches": true,
+        "split_matches": true,
+        "no_val_test_access_during_training": true
+      }
+    },
+    "BTMRI.K16.seed1.M3": {
+      "checks": {
+        "complete_seal_valid": true,
+        "identity_dataset_K_seed_variant": true,
+        "optimizer_steps_200K": true,
+        "metrics_log_steps_complete": true,
+        "epochs_50": true,
+        "finite_training_losses": true,
+        "checkpoint_sha256_matches": true,
+        "checkpoint_tensor_digest_matches": true,
+        "checkpoint_tensors_finite": true,
+        "adaptable_parameter_count": true,
+        "checkpoint_meta_identity": true,
+        "prediction_file_bound_to_checkpoint": true,
+        "frozen_backbone_identity": true,
+        "support_manifest_matches": true,
+        "split_matches": true,
+        "no_val_test_access_during_training": true
+      }
+    },
+    "BTMRI.K16.seed2.M1": {
+      "checks": {
+        "complete_seal_valid": true,
+        "identity_dataset_K_seed_variant": true,
+        "optimizer_steps_200K": true,
+        "metrics_log_steps_complete": true,
+        "epochs_50": true,
+        "finite_training_losses": true,
+        "checkpoint_sha256_matches": true,
+        "checkpoint_tensor_digest_matches": true,
+        "checkpoint_tensors_finite": true,
+        "adaptable_parameter_count": true,
+        "checkpoint_meta_identity": true,
+        "prediction_file_bound_to_checkpoint": true,
+        "frozen_backbone_identity": true,
+        "support_manifest_matches": true,
+        "split_matches": true,
+        "no_val_test_access_during_training": true
+      }
+    },
+    "BTMRI.K16.seed2.M2": {
+      "checks": {
+        "complete_seal_valid": true,
+        "identity_dataset_K_seed_variant": true,
+        "optimizer_steps_200K": true,
+        "metrics_log_steps_complete": true,
+        "epochs_50": true,
+        "finite_training_losses": true,
+        "checkpoint_sha256_matches": true,
+        "checkpoint_tensor_digest_matches": true,
+        "checkpoint_tensors_finite": true,
+        "adaptable_parameter_count": true,
+        "checkpoint_meta_identity": true,
+        "prediction_file_bound_to_checkpoint": true,
+        "frozen_backbone_identity": true,
+        "support_manifest_matches": true,
+        "split_matches": true,
+        "no_val_test_access_during_training": true
+      }
+    },
+    "BTMRI.K16.seed2.M3": {
+      "checks": {
+        "complete_seal_valid": true,
+        "identity_dataset_K_seed_variant": true,
+        "optimizer_steps_200K": true,
+        "metrics_log_steps_complete": true,
+        "epochs_50": true,
+        "finite_training_losses": true,
+        "checkpoint_sha256_matches": true,
+        "checkpoint_tensor_digest_matches": true,
+        "checkpoint_tensors_finite": true,
+        "adaptable_parameter_count": true,
+        "checkpoint_meta_identity": true,
+        "prediction_file_bound_to_checkpoint": true,
+        "frozen_backbone_identity": true,
+        "support_manifest_matches": true,
+        "split_matches": true,
+        "no_val_test_access_during_training": true
+      }
+    },
+    "BTMRI.K16.seed3.M1": {
+      "checks": {
+        "complete_seal_valid": true,
+        "identity_dataset_K_seed_variant": true,
+        "optimizer_steps_200K": true,
+        "metrics_log_steps_complete": true,
+        "epochs_50": true,
+        "finite_training_losses": true,
+        "checkpoint_sha256_matches": true,
+        "checkpoint_tensor_digest_matches": true,
+        "checkpoint_tensors_finite": true,
+        "adaptable_parameter_count": true,
+        "checkpoint_meta_identity": true,
+        "prediction_file_bound_to_checkpoint": true,
+        "frozen_backbone_identity": true,
+        "support_manifest_matches": true,
+        "split_matches": true,
+        "no_val_test_access_during_training": true
+      }
+    },
+    "BTMRI.K16.seed3.M2": {
+      "checks": {
+        "complete_seal_valid": true,
+        "identity_dataset_K_seed_variant": true,
+        "optimizer_steps_200K": true,
+        "metrics_log_steps_complete": true,
+        "epochs_50": true,
+        "finite_training_losses": true,
+        "checkpoint_sha256_matches": true,
+        "checkpoint_tensor_digest_matches": true,
+        "checkpoint_tensors_finite": true,
+        "adaptable_parameter_count": true,
+        "checkpoint_meta_identity": true,
+        "prediction_file_bound_to_checkpoint": true,
+        "frozen_backbone_identity": true,
+        "support_manifest_matches": true,
+        "split_matches": true,
+        "no_val_test_access_during_training": true
+      }
+    },
+    "BTMRI.K16.seed3.M3": {
+      "checks": {
+        "complete_seal_valid": true,
+        "identity_dataset_K_seed_variant": true,
+        "optimizer_steps_200K": true,
+        "metrics_log_steps_complete": true,
+        "epochs_50": true,
+        "finite_training_losses": true,
+        "checkpoint_sha256_matches": true,
+        "checkpoint_tensor_digest_matches": true,
+        "checkpoint_tensors_finite": true,
+        "adaptable_parameter_count": true,
+        "checkpoint_meta_identity": true,
+        "prediction_file_bound_to_checkpoint": true,
+        "frozen_backbone_identity": true,
+        "support_manifest_matches": true,
+        "split_matches": true,
+        "no_val_test_access_during_training": true
+      }
+    }
+  },
+  "cross_variant_checks": {
+    "K1.seed1": {
+      "data_stream_identical_M1_M2_M3": true,
+      "support_identical_M1_M2_M3": true,
+      "M2_M3_identical_initialisation": true,
+      "M1_init_equals_historical_M0_init_shared_tensors": true,
+      "M2_lr_schedule_equals_M1": true
+    },
+    "K1.seed2": {
+      "data_stream_identical_M1_M2_M3": true,
+      "support_identical_M1_M2_M3": true,
+      "M2_M3_identical_initialisation": true,
+      "M1_init_equals_historical_M0_init_shared_tensors": true,
+      "M2_lr_schedule_equals_M1": true
+    },
+    "K1.seed3": {
+      "data_stream_identical_M1_M2_M3": true,
+      "support_identical_M1_M2_M3": true,
+      "M2_M3_identical_initialisation": true,
+      "M1_init_equals_historical_M0_init_shared_tensors": true,
+      "M2_lr_schedule_equals_M1": true
+    },
+    "K2.seed1": {
+      "data_stream_identical_M1_M2_M3": true,
+      "support_identical_M1_M2_M3": true,
+      "M2_M3_identical_initialisation": true,
+      "M1_init_equals_historical_M0_init_shared_tensors": true,
+      "M2_lr_schedule_equals_M1": true
+    },
+    "K2.seed2": {
+      "data_stream_identical_M1_M2_M3": true,
+      "support_identical_M1_M2_M3": true,
+      "M2_M3_identical_initialisation": true,
+      "M1_init_equals_historical_M0_init_shared_tensors": true,
+      "M2_lr_schedule_equals_M1": true
+    },
+    "K2.seed3": {
+      "data_stream_identical_M1_M2_M3": true,
+      "support_identical_M1_M2_M3": true,
+      "M2_M3_identical_initialisation": true,
+      "M1_init_equals_historical_M0_init_shared_tensors": true,
+      "M2_lr_schedule_equals_M1": true
+    },
+    "K4.seed1": {
+      "data_stream_identical_M1_M2_M3": true,
+      "support_identical_M1_M2_M3": true,
+      "M2_M3_identical_initialisation": true,
+      "M1_init_equals_historical_M0_init_shared_tensors": true,
+      "M2_lr_schedule_equals_M1": true
+    },
+    "K4.seed2": {
+      "data_stream_identical_M1_M2_M3": true,
+      "support_identical_M1_M2_M3": true,
+      "M2_M3_identical_initialisation": true,
+      "M1_init_equals_historical_M0_init_shared_tensors": true,
+      "M2_lr_schedule_equals_M1": true
+    },
+    "K4.seed3": {
+      "data_stream_identical_M1_M2_M3": true,
+      "support_identical_M1_M2_M3": true,
+      "M2_M3_identical_initialisation": true,
+      "M1_init_equals_historical_M0_init_shared_tensors": true,
+      "M2_lr_schedule_equals_M1": true
+    },
+    "K8.seed1": {
+      "data_stream_identical_M1_M2_M3": true,
+      "support_identical_M1_M2_M3": true,
+      "M2_M3_identical_initialisation": true,
+      "M1_init_equals_historical_M0_init_shared_tensors": true,
+      "M2_lr_schedule_equals_M1": true
+    },
+    "K8.seed2": {
+      "data_stream_identical_M1_M2_M3": true,
+      "support_identical_M1_M2_M3": true,
+      "M2_M3_identical_initialisation": true,
+      "M1_init_equals_historical_M0_init_shared_tensors": true,
+      "M2_lr_schedule_equals_M1": true
+    },
+    "K8.seed3": {
+      "data_stream_identical_M1_M2_M3": true,
+      "support_identical_M1_M2_M3": true,
+      "M2_M3_identical_initialisation": true,
+      "M1_init_equals_historical_M0_init_shared_tensors": true,
+      "M2_lr_schedule_equals_M1": true
+    },
+    "K16.seed1": {
+      "data_stream_identical_M1_M2_M3": true,
+      "support_identical_M1_M2_M3": true,
+      "M2_M3_identical_initialisation": true,
+      "M1_init_equals_historical_M0_init_shared_tensors": true,
+      "M2_lr_schedule_equals_M1": true
+    },
+    "K16.seed2": {
+      "data_stream_identical_M1_M2_M3": true,
+      "support_identical_M1_M2_M3": true,
+      "M2_M3_identical_initialisation": true,
+      "M1_init_equals_historical_M0_init_shared_tensors": true,
+      "M2_lr_schedule_equals_M1": true
+    },
+    "K16.seed3": {
+      "data_stream_identical_M1_M2_M3": true,
+      "support_identical_M1_M2_M3": true,
+      "M2_M3_identical_initialisation": true,
+      "M1_init_equals_historical_M0_init_shared_tensors": true,
+      "M2_lr_schedule_equals_M1": true
+    }
+  },
+  "m3_stage_checks": {
+    "BTMRI.K1.seed1.M3": {
+      "two_transitions_recorded": true,
+      "stage1_starts_step0_with_3072_trainable": true,
+      "stage1_consumed_exactly_20pct": true,
+      "stage2_1785216_trainable_grounding_on": true,
+      "per_step_stage_labels": true,
+      "context_updated_in_stage1": true,
+      "context_frozen_throughout_stage2": true,
+      "stage2_updated_every_prototype_learner_tensor": true,
+      "stage2_updated_bottleneck_attention_(zero-init_biases_now_nonzero)": true,
+      "lr_schedule_not_restarted_equals_M2": true,
+      "first_stage2_lr_is_cosine_epoch11_not_warmup": true,
+      "stage1_only_context_trainable_(recorded_count+preflight_check5)": true
+    },
+    "BTMRI.K1.seed2.M3": {
+      "two_transitions_recorded": true,
+      "stage1_starts_step0_with_3072_trainable": true,
+      "stage1_consumed_exactly_20pct": true,
+      "stage2_1785216_trainable_grounding_on": true,
+      "per_step_stage_labels": true,
+      "context_updated_in_stage1": true,
+      "context_frozen_throughout_stage2": true,
+      "stage2_updated_every_prototype_learner_tensor": true,
+      "stage2_updated_bottleneck_attention_(zero-init_biases_now_nonzero)": true,
+      "lr_schedule_not_restarted_equals_M2": true,
+      "first_stage2_lr_is_cosine_epoch11_not_warmup": true,
+      "stage1_only_context_trainable_(recorded_count+preflight_check5)": true
+    },
+    "BTMRI.K1.seed3.M3": {
+      "two_transitions_recorded": true,
+      "stage1_starts_step0_with_3072_trainable": true,
+      "stage1_consumed_exactly_20pct": true,
+      "stage2_1785216_trainable_grounding_on": true,
+      "per_step_stage_labels": true,
+      "context_updated_in_stage1": true,
+      "context_frozen_throughout_stage2": true,
+      "stage2_updated_every_prototype_learner_tensor": true,
+      "stage2_updated_bottleneck_attention_(zero-init_biases_now_nonzero)": true,
+      "lr_schedule_not_restarted_equals_M2": true,
+      "first_stage2_lr_is_cosine_epoch11_not_warmup": true,
+      "stage1_only_context_trainable_(recorded_count+preflight_check5)": true
+    },
+    "BTMRI.K2.seed1.M3": {
+      "two_transitions_recorded": true,
+      "stage1_starts_step0_with_3072_trainable": true,
+      "stage1_consumed_exactly_20pct": true,
+      "stage2_1785216_trainable_grounding_on": true,
+      "per_step_stage_labels": true,
+      "context_updated_in_stage1": true,
+      "context_frozen_throughout_stage2": true,
+      "stage2_updated_every_prototype_learner_tensor": true,
+      "stage2_updated_bottleneck_attention_(zero-init_biases_now_nonzero)": true,
+      "lr_schedule_not_restarted_equals_M2": true,
+      "first_stage2_lr_is_cosine_epoch11_not_warmup": true,
+      "stage1_only_context_trainable_(recorded_count+preflight_check5)": true
+    },
+    "BTMRI.K2.seed2.M3": {
+      "two_transitions_recorded": true,
+      "stage1_starts_step0_with_3072_trainable": true,
+      "stage1_consumed_exactly_20pct": true,
+      "stage2_1785216_trainable_grounding_on": true,
+      "per_step_stage_labels": true,
+      "context_updated_in_stage1": true,
+      "context_frozen_throughout_stage2": true,
+      "stage2_updated_every_prototype_learner_tensor": true,
+      "stage2_updated_bottleneck_attention_(zero-init_biases_now_nonzero)": true,
+      "lr_schedule_not_restarted_equals_M2": true,
+      "first_stage2_lr_is_cosine_epoch11_not_warmup": true,
+      "stage1_only_context_trainable_(recorded_count+preflight_check5)": true
+    },
+    "BTMRI.K2.seed3.M3": {
+      "two_transitions_recorded": true,
+      "stage1_starts_step0_with_3072_trainable": true,
+      "stage1_consumed_exactly_20pct": true,
+      "stage2_1785216_trainable_grounding_on": true,
+      "per_step_stage_labels": true,
+      "context_updated_in_stage1": true,
+      "context_frozen_throughout_stage2": true,
+      "stage2_updated_every_prototype_learner_tensor": true,
+      "stage2_updated_bottleneck_attention_(zero-init_biases_now_nonzero)": true,
+      "lr_schedule_not_restarted_equals_M2": true,
+      "first_stage2_lr_is_cosine_epoch11_not_warmup": true,
+      "stage1_only_context_trainable_(recorded_count+preflight_check5)": true
+    },
+    "BTMRI.K4.seed1.M3": {
+      "two_transitions_recorded": true,
+      "stage1_starts_step0_with_3072_trainable": true,
+      "stage1_consumed_exactly_20pct": true,
+      "stage2_1785216_trainable_grounding_on": true,
+      "per_step_stage_labels": true,
+      "context_updated_in_stage1": true,
+      "context_frozen_throughout_stage2": true,
+      "stage2_updated_every_prototype_learner_tensor": true,
+      "stage2_updated_bottleneck_attention_(zero-init_biases_now_nonzero)": true,
+      "lr_schedule_not_restarted_equals_M2": true,
+      "first_stage2_lr_is_cosine_epoch11_not_warmup": true,
+      "stage1_only_context_trainable_(recorded_count+preflight_check5)": true
+    },
+    "BTMRI.K4.seed2.M3": {
+      "two_transitions_recorded": true,
+      "stage1_starts_step0_with_3072_trainable": true,
+      "stage1_consumed_exactly_20pct": true,
+      "stage2_1785216_trainable_grounding_on": true,
+      "per_step_stage_labels": true,
+      "context_updated_in_stage1": true,
+      "context_frozen_throughout_stage2": true,
+      "stage2_updated_every_prototype_learner_tensor": true,
+      "stage2_updated_bottleneck_attention_(zero-init_biases_now_nonzero)": true,
+      "lr_schedule_not_restarted_equals_M2": true,
+      "first_stage2_lr_is_cosine_epoch11_not_warmup": true,
+      "stage1_only_context_trainable_(recorded_count+preflight_check5)": true
+    },
+    "BTMRI.K4.seed3.M3": {
+      "two_transitions_recorded": true,
+      "stage1_starts_step0_with_3072_trainable": true,
+      "stage1_consumed_exactly_20pct": true,
+      "stage2_1785216_trainable_grounding_on": true,
+      "per_step_stage_labels": true,
+      "context_updated_in_stage1": true,
+      "context_frozen_throughout_stage2": true,
+      "stage2_updated_every_prototype_learner_tensor": true,
+      "stage2_updated_bottleneck_attention_(zero-init_biases_now_nonzero)": true,
+      "lr_schedule_not_restarted_equals_M2": true,
+      "first_stage2_lr_is_cosine_epoch11_not_warmup": true,
+      "stage1_only_context_trainable_(recorded_count+preflight_check5)": true
+    },
+    "BTMRI.K8.seed1.M3": {
+      "two_transitions_recorded": true,
+      "stage1_starts_step0_with_3072_trainable": true,
+      "stage1_consumed_exactly_20pct": true,
+      "stage2_1785216_trainable_grounding_on": true,
+      "per_step_stage_labels": true,
+      "context_updated_in_stage1": true,
+      "context_frozen_throughout_stage2": true,
+      "stage2_updated_every_prototype_learner_tensor": true,
+      "stage2_updated_bottleneck_attention_(zero-init_biases_now_nonzero)": true,
+      "lr_schedule_not_restarted_equals_M2": true,
+      "first_stage2_lr_is_cosine_epoch11_not_warmup": true,
+      "stage1_only_context_trainable_(recorded_count+preflight_check5)": true
+    },
+    "BTMRI.K8.seed2.M3": {
+      "two_transitions_recorded": true,
+      "stage1_starts_step0_with_3072_trainable": true,
+      "stage1_consumed_exactly_20pct": true,
+      "stage2_1785216_trainable_grounding_on": true,
+      "per_step_stage_labels": true,
+      "context_updated_in_stage1": true,
+      "context_frozen_throughout_stage2": true,
+      "stage2_updated_every_prototype_learner_tensor": true,
+      "stage2_updated_bottleneck_attention_(zero-init_biases_now_nonzero)": true,
+      "lr_schedule_not_restarted_equals_M2": true,
+      "first_stage2_lr_is_cosine_epoch11_not_warmup": true,
+      "stage1_only_context_trainable_(recorded_count+preflight_check5)": true
+    },
+    "BTMRI.K8.seed3.M3": {
+      "two_transitions_recorded": true,
+      "stage1_starts_step0_with_3072_trainable": true,
+      "stage1_consumed_exactly_20pct": true,
+      "stage2_1785216_trainable_grounding_on": true,
+      "per_step_stage_labels": true,
+      "context_updated_in_stage1": true,
+      "context_frozen_throughout_stage2": true,
+      "stage2_updated_every_prototype_learner_tensor": true,
+      "stage2_updated_bottleneck_attention_(zero-init_biases_now_nonzero)": true,
+      "lr_schedule_not_restarted_equals_M2": true,
+      "first_stage2_lr_is_cosine_epoch11_not_warmup": true,
+      "stage1_only_context_trainable_(recorded_count+preflight_check5)": true
+    },
+    "BTMRI.K16.seed1.M3": {
+      "two_transitions_recorded": true,
+      "stage1_starts_step0_with_3072_trainable": true,
+      "stage1_consumed_exactly_20pct": true,
+      "stage2_1785216_trainable_grounding_on": true,
+      "per_step_stage_labels": true,
+      "context_updated_in_stage1": true,
+      "context_frozen_throughout_stage2": true,
+      "stage2_updated_every_prototype_learner_tensor": true,
+      "stage2_updated_bottleneck_attention_(zero-init_biases_now_nonzero)": true,
+      "lr_schedule_not_restarted_equals_M2": true,
+      "first_stage2_lr_is_cosine_epoch11_not_warmup": true,
+      "stage1_only_context_trainable_(recorded_count+preflight_check5)": true
+    },
+    "BTMRI.K16.seed2.M3": {
+      "two_transitions_recorded": true,
+      "stage1_starts_step0_with_3072_trainable": true,
+      "stage1_consumed_exactly_20pct": true,
+      "stage2_1785216_trainable_grounding_on": true,
+      "per_step_stage_labels": true,
+      "context_updated_in_stage1": true,
+      "context_frozen_throughout_stage2": true,
+      "stage2_updated_every_prototype_learner_tensor": true,
+      "stage2_updated_bottleneck_attention_(zero-init_biases_now_nonzero)": true,
+      "lr_schedule_not_restarted_equals_M2": true,
+      "first_stage2_lr_is_cosine_epoch11_not_warmup": true,
+      "stage1_only_context_trainable_(recorded_count+preflight_check5)": true
+    },
+    "BTMRI.K16.seed3.M3": {
+      "two_transitions_recorded": true,
+      "stage1_starts_step0_with_3072_trainable": true,
+      "stage1_consumed_exactly_20pct": true,
+      "stage2_1785216_trainable_grounding_on": true,
+      "per_step_stage_labels": true,
+      "context_updated_in_stage1": true,
+      "context_frozen_throughout_stage2": true,
+      "stage2_updated_every_prototype_learner_tensor": true,
+      "stage2_updated_bottleneck_attention_(zero-init_biases_now_nonzero)": true,
+      "lr_schedule_not_restarted_equals_M2": true,
+      "first_stage2_lr_is_cosine_epoch11_not_warmup": true,
+      "stage1_only_context_trainable_(recorded_count+preflight_check5)": true
+    }
+  },
+  "m3_stage1_freeze_evidence_note": "Grounding tensors are not snapshotted at the stage transition. Stage-1 'context only' is supported by the recorded trainable count (3,072) at stage-1 entry, per-step stage labels, requires_grad masking + SGD skipping grad=None parameters, and preflight check 5 (observed update mask). Context freeze in stage 2 IS verified bit-exactly (final context digest == digest at transition).",
+  "discrepancies": [],
+  "content_sha256": "715c096fe5487a022ebe2cc985f868415aedf162e14ed1c4fe443ea6d27c58ff"
+}

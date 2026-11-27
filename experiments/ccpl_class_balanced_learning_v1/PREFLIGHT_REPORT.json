@@ -1,0 +1,133 @@
+{
+  "status": "PASS",
+  "utc": "2026-11-27T04:53:32.470191+00:00",
+  "checks": {
+    "S1_accumulated_grad_equals_mean_batch_grad": true,
+    "S2_single_division_by_C": true,
+    "S3_one_sgd_step_identical": true,
+    "01_btmri_class_mapping": true,
+    "02_support_manifests_exact_15": true,
+    "03_sampler_audit_pass_K_groups_one_per_class_each_once_deterministic": true,
+    "04_parameter_counts": true,
+    "05_optimizer_scheduler_as_M8": true,
+    "06_real_model_accumulation_equals_batched_mean": true,
+    "07_no_update_within_group": true,
+    "08_single_visual_pass_per_presentation": true,
+    "09_finite_grads_PL_attention": true,
+    "10_no_grads_context_or_encoders": true,
+    "11_stage1_sampling_unchanged": true,
+    "12_one_optimizer_step_per_group": true,
+    "13_stage2_smoke_finite_frozen": true,
+    "14_exactly_15_M9_conditions_and_budget": true,
+    "15_manifest_code_hashes_current": true
+  },
+  "details": {
+    "environment": {
+      "gpu": "NVIDIA GeForce RTX 5060 Ti",
+      "torch": "2.7.1+cu128",
+      "vram_free_mib": 14610,
+      "disk_free_gib": 315.3
+    },
+    "S1_max_abs_grad_error": 1.043081283569336e-07,
+    "initialisation_matches_M8_record_K1_seed1": true,
+    "parameter_counts": {
+      "context": {
+        "expected": 3072,
+        "actual": 3072
+      },
+      "prototype_learners": {
+        "expected": 602112,
+        "actual": 602112
+      },
+      "cross_attention": {
+        "expected": 1183104,
+        "actual": 1183104
+      },
+      "bottleneck_module": {
+        "expected": 394368,
+        "actual": 394368
+      },
+      "total_unique_adapted": {
+        "expected": 1788288,
+        "actual": 1788288
+      },
+      "stage1_trainable": {
+        "expected": 3072,
+        "actual": 3072
+      },
+      "stage2_trainable": {
+        "expected": 1785216,
+        "actual": 1785216
+      }
+    },
+    "optimizer": {
+      "type": "SGD",
+      "momentum": 0.9,
+      "weight_decay": 0.0005,
+      "dampening": 0,
+      "nesterov": false,
+      "lr_epoch1": 1e-05,
+      "lr_epoch2": 0.0025,
+      "lr_epoch11": 0.002305409906877519,
+      "M8_recorded_lr_epoch11": 0.002305409906877519,
+      "lr_epoch50": 9.856623356902797e-06
+    },
+    "real_model_global_relative_grad_diff": 8.685673492436763e-06,
+    "real_model_per_tensor_allclose": true,
+    "k_proj_bias_grad_norms": {
+      "crossattention_layer.0.k_proj.bias": 9.123461430782243e-10,
+      "crossattention_layer.1.k_proj.bias": 5.617743603636427e-09,
+      "crossattention_layer.2.k_proj.bias": 3.389672897924356e-08
+    },
+    "smoke": {
+      "stage1": {
+        "done": {
+          "presentations": 4,
+          "updates": 4
+        },
+        "optimizer_steps_counted": 4,
+        "epoch1_stream_sha256": "43eee887fb126b6173d48ee89e859799e6d982922834a5002ca10b208f17524d",
+        "matches_M8_saved_epoch1_stream": true,
+        "trainable": 3072,
+        "init_matches": true
+      },
+      "stage2": {
+        "done": {
+          "presentations": 8,
+          "updates": 2
+        },
+        "optimizer_steps_counted": 2,
+        "trace": [
+          {
+            "group": [
+              0,
+              1,
+              3,
+              2
+            ],
+            "grad_norm": 0.6479691475611674
+          },
+          {
+            "group": [
+              0,
+              1,
+              2,
+              3
+            ],
+            "grad_norm": 2.617431450558664
+          }
+        ],
+        "trainable": 1785216,
+        "params_finite": true,
+        "encoder_unchanged": true,
+        "first_presentation_has_paths": true
+      }
+    }
+  },
+  "manifest_content_sha256": "b216a344808cb6066bc6c2b257ca0bda4c723ee5dea42836acf0d1accddc107d",
+  "historical_model_executions": 0,
+  "smoke_tests_saved_any_state": false,
+  "smoke_counted_as_research_runs": false,
+  "stochasticity_note": "Accumulation equivalence on the real model is tested in eval mode (text dropout off); in train mode each microbatch draws its own dropout mask, so per-image gradients are stochastic by design and exact batch equivalence is not expected.",
+  "note": "S1-S3 use a small synthetic network; they are unit tests, not experimental variants."
+}

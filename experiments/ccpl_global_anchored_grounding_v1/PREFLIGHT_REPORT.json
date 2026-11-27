@@ -1,0 +1,137 @@
+{
+  "status": "PASS",
+  "utc": "2026-11-27T02:37:01.041388+00:00",
+  "checks": {
+    "S1_gamma0_equals_global": true,
+    "S2_gamma1_equals_grounded": true,
+    "S3_gamma0.5_exact_arithmetic": true,
+    "S4_constant_grounded_preserves_global_order": true,
+    "S5_combined_CE_gradient_wrt_grounded": true,
+    "01_btmri_class_mapping": true,
+    "02_support_manifests_compatible_15": true,
+    "03_parameter_counts": true,
+    "03b_no_additional_parameters": true,
+    "04_grounded_core_identical_to_M3_formula": true,
+    "05_single_visual_encoding_pass": true,
+    "06_shared_global_image_embedding": true,
+    "07_identical_frozen_logit_scale": true,
+    "08_logit_shapes_BxC": true,
+    "09_raw_logit_fusion": true,
+    "09b_loss_is_combined_CE_plus_SAR": true,
+    "10_finite_gradients_PL_attention": true,
+    "11_no_gradients_context_or_encoders": true,
+    "12_context_bit_exact_after_stage2_step": true,
+    "13_frozen_encoder_unchanged": true,
+    "14_smoke_two_stage_finite": true,
+    "15_exactly_15_M8_jobs_queued": true,
+    "16_manifest_code_hashes_current": true
+  },
+  "details": {
+    "environment": {
+      "gpu": "NVIDIA GeForce RTX 5060 Ti",
+      "torch": "2.7.1+cu128",
+      "vram_free_mib": 15172,
+      "vram_total_mib": 16310,
+      "disk_free_gib": 315.4
+    },
+    "S5_max_abs_gradient_error": 3.725290298461914e-09,
+    "initial_adaptable_sha256_K1_seed1": "97afa8a115ef326fe3fba92537dd4fca7dc1cc414b2969458bc7bb6ef8b29796",
+    "initialisation_matches_M3_record_K1_seed1": true,
+    "parameter_counts": {
+      "context": {
+        "expected": 3072,
+        "actual": 3072
+      },
+      "prototype_learners": {
+        "expected": 602112,
+        "actual": 602112
+      },
+      "cross_attention": {
+        "expected": 1183104,
+        "actual": 1183104
+      },
+      "bottleneck_module": {
+        "expected": 394368,
+        "actual": 394368
+      },
+      "total_unique_adapted": {
+        "expected": 1788288,
+        "actual": 1788288
+      },
+      "stage1_trainable": {
+        "expected": 3072,
+        "actual": 3072
+      },
+      "stage2_trainable": {
+        "expected": 1785216,
+        "actual": 1785216
+      }
+    },
+    "smoke": {
+      "stage1": {
+        "steps": {
+          "1": 2,
+          "2": 0
+        },
+        "first_step": {
+          "step": 1,
+          "epoch": 1,
+          "batch": 1,
+          "stage": 1,
+          "label": 2,
+          "loss_total": 7.1081013679504395,
+          "loss_ce": 7.1080427169799805,
+          "loss_sar": 5.862297985004261e-05,
+          "lr": 1e-05,
+          "acc_G": 0.0,
+          "ce_G": 7.1080427169799805,
+          "margin_G": 1.2282829284667969,
+          "std_G": 2.6031341552734375
+        },
+        "params_finite": true,
+        "trainable": 3072,
+        "encoder_unchanged": true,
+        "init_matches": true
+      },
+      "stage2": {
+        "steps": {
+          "1": 0,
+          "2": 2
+        },
+        "first_step": {
+          "step": 1,
+          "epoch": 11,
+          "batch": 1,
+          "stage": 2,
+          "label": 2,
+          "loss_total": 3.6268491744995117,
+          "loss_ce": 3.62375807762146,
+          "loss_sar": 0.0030911783687770367,
+          "lr": 1e-05,
+          "acc_F": 0.0,
+          "ce_F": 3.62375807762146,
+          "margin_F": 1.027796745300293,
+          "std_F": 1.2389898300170898,
+          "acc_G": 0.0,
+          "ce_G": 5.471469879150391,
+          "margin_G": 2.3929519653320312,
+          "std_G": 2.0980167388916016,
+          "acc_V": 0.0,
+          "ce_V": 2.3611369132995605,
+          "margin_V": 0.3373579978942871,
+          "std_V": 0.5252796411514282
+        },
+        "params_finite": true,
+        "trainable": 1785216,
+        "encoder_unchanged": true,
+        "init_matches": true
+      }
+    }
+  },
+  "manifest_content_sha256": "6564290e04eee144899c7d6358f7815c1018162c1b3127493bd1500f1fe42718",
+  "historical_model_executions": 0,
+  "smoke_tests_saved_any_state": false,
+  "smoke_counted_as_research_runs": false,
+  "note": "S1-S5 are synthetic unit tests of the fusion operator, not experimental variants.",
+  "amendment_A1_note": "Preflight checks unaffected (bookkeeping-only code change); manifest hash updated."
+}

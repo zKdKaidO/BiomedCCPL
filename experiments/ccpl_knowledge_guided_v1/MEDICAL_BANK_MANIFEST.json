@@ -1,0 +1,197 @@
+{
+  "dataset": "BTMRI",
+  "modality": "brain MRI",
+  "class_map": {
+    "0": "glioma tumor",
+    "1": "meningioma tumor",
+    "2": "pituitary tumor",
+    "3": "normal brain"
+  },
+  "source": {
+    "selected_knowledge_json": "F:\\BiomedCCPL\\research\\dual_teacher_ccpl_v1\\SELECTED_KNOWLEDGE.json",
+    "sha256": "c254234cfa57024165c8c852e8da4fad8f99318043a1409751da4cd0388d6974",
+    "existing_cache": "F:\\BiomedCCPL\\research\\dual_teacher_ccpl_v1\\teacher_bank.pt",
+    "existing_cache_sha256": "93808ab63f3c2f65b13bb640efd79f741c005e38faa21c9a157160593b314efe",
+    "existing_cache_bank_sha256": "5bdc21ad67f46097922784aa0c8dce84124c705447a4835d96de576fbcd6b4c6",
+    "origin_experiment": "dual_teacher_ccpl_v1 (accepted v2 bank)"
+  },
+  "selection_rule": "diagnostic pool; accepted=True and primary_eligible=True; knowledge_level S_specific with exactly one applicable class; exact-duplicate removal; no validation/TEST input; text used verbatim",
+  "shared_knowledge_excluded": {
+    "modality": 10,
+    "anatomy": 16,
+    "shared_diagnostic_context": 12,
+    "tumor_group": 7
+  },
+  "excluded_from_diagnostic": [],
+  "description_counts_per_class": {
+    "glioma tumor": 6,
+    "meningioma tumor": 6,
+    "pituitary tumor": 6,
+    "normal brain": 6
+  },
+  "descriptions": {
+    "glioma tumor": [
+      {
+        "concept_id": "S_specific.0_intra_axial",
+        "text": "Brain MRI may depict an intra-axial tumor pattern within brain tissue.",
+        "verification_status": "plausible_qualified_wording_self_reviewed_not_expert_validated"
+      },
+      {
+        "concept_id": "S_specific.0_infiltrative",
+        "text": "Brain MRI may depict an infiltrative lesion pattern extending into nearby brain tissue.",
+        "verification_status": "plausible_qualified_wording_self_reviewed_not_expert_validated"
+      },
+      {
+        "concept_id": "S_specific.0_indistinct_boundary",
+        "text": "Brain MRI may depict a poorly defined tumor margin when an infiltrative pattern is present.",
+        "verification_status": "plausible_qualified_wording_self_reviewed_not_expert_validated"
+      },
+      {
+        "concept_id": "S_specific.0_heterogeneous",
+        "text": "Brain MRI may depict heterogeneous tumor signal when present.",
+        "verification_status": "plausible_qualified_wording_self_reviewed_not_expert_validated"
+      },
+      {
+        "concept_id": "S_specific.0_peritumoral_signal",
+        "text": "Brain MRI may depict signal alteration around an intra-axial lesion on a suitable sequence.",
+        "verification_status": "plausible_qualified_wording_self_reviewed_not_expert_validated"
+      },
+      {
+        "concept_id": "S_specific.0_variable_enhancement",
+        "text": "Brain MRI may depict variable enhancement of an intra-axial tumor when contrast imaging is available.",
+        "verification_status": "plausible_qualified_wording_self_reviewed_not_expert_validated"
+      }
+    ],
+    "meningioma tumor": [
+      {
+        "concept_id": "S_specific.1_extra_axial",
+        "text": "Brain MRI may depict an extra-axial mass related to the meningeal surface.",
+        "verification_status": "plausible_qualified_wording_self_reviewed_not_expert_validated"
+      },
+      {
+        "concept_id": "S_specific.1_dural_base",
+        "text": "Brain MRI may depict a mass with a broad dural attachment.",
+        "verification_status": "plausible_qualified_wording_self_reviewed_not_expert_validated"
+      },
+      {
+        "concept_id": "S_specific.1_dural_tail",
+        "text": "Brain MRI may depict a dural-tail-like enhancement pattern when present after contrast.",
+        "verification_status": "plausible_qualified_wording_self_reviewed_not_expert_validated"
+      },
+      {
+        "concept_id": "S_specific.1_circumscribed",
+        "text": "Brain MRI may depict a well-circumscribed meningeal mass when this morphology is present.",
+        "verification_status": "plausible_qualified_wording_self_reviewed_not_expert_validated"
+      },
+      {
+        "concept_id": "S_specific.1_brain_displacement",
+        "text": "Brain MRI may depict inward displacement of adjacent brain tissue by an extra-axial mass.",
+        "verification_status": "plausible_qualified_wording_self_reviewed_not_expert_validated"
+      },
+      {
+        "concept_id": "S_specific.1_csf_cleft",
+        "text": "Brain MRI may depict a cerebrospinal-fluid cleft between an extra-axial mass and brain when visible.",
+        "verification_status": "plausible_qualified_wording_self_reviewed_not_expert_validated"
+      }
+    ],
+    "pituitary tumor": [
+      {
+        "concept_id": "S_specific.2_sellar_center",
+        "text": "Brain MRI may depict a tumor centered in the pituitary or sellar region.",
+        "verification_status": "plausible_qualified_wording_self_reviewed_not_expert_validated"
+      },
+      {
+        "concept_id": "S_specific.2_gland_expansion",
+        "text": "Brain MRI may depict focal enlargement of pituitary-region tissue when present.",
+        "verification_status": "plausible_qualified_wording_self_reviewed_not_expert_validated"
+      },
+      {
+        "concept_id": "S_specific.2_suprasellar_extension",
+        "text": "Brain MRI may depict suprasellar extension of a pituitary-region mass when present.",
+        "verification_status": "plausible_qualified_wording_self_reviewed_not_expert_validated"
+      },
+      {
+        "concept_id": "S_specific.2_chiasm_relation",
+        "text": "Brain MRI may depict a pituitary-region mass approaching the optic chiasm when large enough.",
+        "verification_status": "plausible_qualified_wording_self_reviewed_not_expert_validated"
+      },
+      {
+        "concept_id": "S_specific.2_stalk_relation",
+        "text": "Brain MRI may depict displacement of the pituitary stalk by a pituitary-region lesion when present.",
+        "verification_status": "plausible_qualified_wording_self_reviewed_not_expert_validated"
+      },
+      {
+        "concept_id": "S_specific.2_parasellar_extension",
+        "text": "Brain MRI may depict parasellar extension of a pituitary-region lesion when present.",
+        "verification_status": "plausible_qualified_wording_self_reviewed_not_expert_validated"
+      }
+    ],
+    "normal brain": [
+      {
+        "concept_id": "S_specific.3_no_focal_mass",
+        "text": "Brain MRI may depict no visible focal intracranial mass on the available view.",
+        "verification_status": "plausible_qualified_wording_self_reviewed_not_expert_validated"
+      },
+      {
+        "concept_id": "S_specific.3_preserved_midline",
+        "text": "Brain MRI may depict preserved midline organization without visible mass-related displacement.",
+        "verification_status": "plausible_qualified_wording_self_reviewed_not_expert_validated"
+      },
+      {
+        "concept_id": "S_specific.3_ventricular_context",
+        "text": "Brain MRI may depict ventricular contours without visible mass-related compression.",
+        "verification_status": "plausible_qualified_wording_self_reviewed_not_expert_validated"
+      },
+      {
+        "concept_id": "S_specific.3_cortical_context",
+        "text": "Brain MRI may depict cortical contours without visible focal mass-related distortion.",
+        "verification_status": "plausible_qualified_wording_self_reviewed_not_expert_validated"
+      },
+      {
+        "concept_id": "S_specific.3_gray_white_context",
+        "text": "Brain MRI may depict recognizable gray-white tissue organization without a visible focal mass.",
+        "verification_status": "plausible_qualified_wording_self_reviewed_not_expert_validated"
+      },
+      {
+        "concept_id": "S_specific.3_no_visible_mass_effect",
+        "text": "Brain MRI may depict no visible mass effect in the available intracranial view.",
+        "verification_status": "plausible_qualified_wording_self_reviewed_not_expert_validated"
+      }
+    ]
+  },
+  "clinically_verified": false,
+  "encoding": {
+    "encoder": "frozen BiomedCLIP text encoder (load_frozen_encoder), encode_text, fp32, L2-normalized; same convention as M3 SAR anchor hand_feas",
+    "tokenizer": "hf-hub:microsoft/BiomedCLIP-PubMedBERT_256-vit_base_patch16_224",
+    "encoder_identity": {
+      "model_id": "microsoft/BiomedCLIP-PubMedBERT_256-vit_base_patch16_224",
+      "model_revision": "9f341de24bfb00180f1b847274256e9b65a3a32e",
+      "weights_sha256": "52cc993c5c5ff962bd0c60931874bc001e7e9b41666a385530f4a036294576be",
+      "model_fingerprint": "d3d19e00a7a8e8eb9c2209cac31de247296ace4a73feff9cd360f03d86458f88",
+      "tokenizer_id": "microsoft/BiomedNLP-BiomedBERT-base-uncased-abstract",
+      "tokenizer_revision": "d673b8835373c6fa116d6d8006b33d48734e305d",
+      "tokenizer_sha256": "8ffd11a5b41606c98c0f7b5cb10722e00cd1ec6bbde230afdededa4d226e601d",
+      "libraries": {
+        "torch": "2.7.1+cu128",
+        "open_clip_torch": "2.23.0",
+        "transformers": "4.35.2",
+        "timm": "0.9.12"
+      }
+    },
+    "shape": [
+      4,
+      6,
+      512
+    ]
+  },
+  "existing_cache_agreement": {
+    "min_cosine": 0.9999998807907104,
+    "mean_cosine": 1.0
+  },
+  "bank_pt": "F:\\BiomedCCPL\\experiments\\ccpl_knowledge_guided_v1\\bank\\medical_bank.pt",
+  "bank_pt_sha256": "cc49b7afadc7975440b37a023f1cd20669cf9ab4192536922d9f8c7855d8dc30",
+  "embeddings_tensor_sha256": "f7c6401e01780f817c82bdbda721c58228bc2f0a070a5c817ac60099ba0e6c4c",
+  "llm_calls": 0,
+  "used_at_inference": false,
+  "content_sha256": "b498973c4ef394b3cad504018233ce9d29dd62a17f22d40f28bd5b30c37547eb"
+}

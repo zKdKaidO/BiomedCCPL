@@ -1,0 +1,194 @@
+{
+  "artifact_type": "ccpl_global_anchored_grounding_v1_manifest",
+  "variant": "M8 — Global-Anchored Visual Grounding",
+  "created_utc": "2026-11-27T02:36:11.438668+00:00",
+  "dataset": "BTMRI",
+  "K": [
+    1,
+    2,
+    4,
+    8,
+    16
+  ],
+  "seeds": [
+    1,
+    2,
+    3
+  ],
+  "training_jobs": 15,
+  "evaluation_jobs": 15,
+  "historical_model_executions": 0,
+  "gamma": 0.5,
+  "alpha": {
+    "1": 0.2,
+    "2": 0.4,
+    "4": 0.1,
+    "8": 0.2,
+    "16": 0.3
+  },
+  "budget": {
+    "epochs": 50,
+    "stage1_epochs": 10,
+    "batch_size": 1,
+    "steps_per_condition": {
+      "1": {
+        "stage1": 40,
+        "stage2": 160,
+        "total": 200
+      },
+      "2": {
+        "stage1": 80,
+        "stage2": 320,
+        "total": 400
+      },
+      "4": {
+        "stage1": 160,
+        "stage2": 640,
+        "total": 800
+      },
+      "8": {
+        "stage1": 320,
+        "stage2": 1280,
+        "total": 1600
+      },
+      "16": {
+        "stage1": 640,
+        "stage2": 2560,
+        "total": 3200
+      }
+    },
+    "stage1_total": 3720,
+    "stage2_total": 14880,
+    "total": 18600
+  },
+  "optimizer": "SGD lr 0.0025 momentum 0.9 wd 5e-4; cosine over 50 epochs, 1 constant warm-up epoch at 1e-5; epoch-level scheduler; single optimizer/scheduler spanning both stages (no restart)",
+  "split": {
+    "path": "knowledge\\datasets\\BTMRI\\gate5_v1\\SPLIT.json",
+    "content_sha256": "e08dbc2a43d32c0e3760711b8533d9002c61b318c7de09dc1be2f108d2260e78"
+  },
+  "validation": {
+    "manifest_sha256": "f0ebfa81ab182dc619aa280c519a7f988eb72ca06d56047bd72b9d2c07655be6",
+    "sample_count": 1106
+  },
+  "supports": [
+    {
+      "K": 1,
+      "seed": 1,
+      "source": "knowledge\\datasets\\BTMRI\\gate5_v1\\supports\\K1.seed1.json",
+      "content_sha256": "e4549c48d533fec9dde8d1ea32d6ebf4eccb9e0e4c0e47654b2f90aa072efdfd"
+    },
+    {
+      "K": 1,
+      "seed": 2,
+      "source": "knowledge\\datasets\\BTMRI\\gate5_multiseed_v1\\supports\\K1.seed2.json",
+      "content_sha256": "f7626191488af077846b43af26b76a63c750e9dbcfb2f21117f103d17a2283bf"
+    },
+    {
+      "K": 1,
+      "seed": 3,
+      "source": "knowledge\\datasets\\BTMRI\\gate5_multiseed_v1\\supports\\K1.seed3.json",
+      "content_sha256": "1d9a5cf5d5103ff74766a6cb02375b047373d12d673c0b26a1f9292c52c12ab0"
+    },
+    {
+      "K": 2,
+      "seed": 1,
+      "source": "knowledge\\datasets\\BTMRI\\gate5_v1\\supports\\K2.seed1.json",
+      "content_sha256": "1ca0b3a6967a376c1ac75e65118fef15ea5aa7c0d89e8b0a352fca5589330eab"
+    },
+    {
+      "K": 2,
+      "seed": 2,
+      "source": "knowledge\\datasets\\BTMRI\\gate5_multiseed_v1\\supports\\K2.seed2.json",
+      "content_sha256": "30e9018a0daa7a2134c24246cb511dc0015bb3e13fff61f93e17f04f94559e3b"
+    },
+    {
+      "K": 2,
+      "seed": 3,
+      "source": "knowledge\\datasets\\BTMRI\\gate5_multiseed_v1\\supports\\K2.seed3.json",
+      "content_sha256": "0996e626cd9f3f66c49c3cb0ec5ff98e107adf99f5fc0f2d3dcfda559e7038e2"
+    },
+    {
+      "K": 4,
+      "seed": 1,
+      "source": "knowledge\\datasets\\BTMRI\\gate5_v1\\supports\\K4.seed1.json",
+      "content_sha256": "788fcd8f68ac88f86c32808e1bd2794ca8dc53468cc061c74590d470fac6ee87"
+    },
+    {
+      "K": 4,
+      "seed": 2,
+      "source": "knowledge\\datasets\\BTMRI\\gate5_multiseed_v1\\supports\\K4.seed2.json",
+      "content_sha256": "47dd3c0c531237b7cecd6fab1b3a00932a8fc63e75188770206a9118620e289c"
+    },
+    {
+      "K": 4,
+      "seed": 3,
+      "source": "knowledge\\datasets\\BTMRI\\gate5_multiseed_v1\\supports\\K4.seed3.json",
+      "content_sha256": "b03c7a4b014749babab7d051a3a68b761dfcfe6c2f2e6571e005ca0605e561e2"
+    },
+    {
+      "K": 8,
+      "seed": 1,
+      "source": "knowledge\\datasets\\BTMRI\\gate5_v1\\supports\\K8.seed1.json",
+      "content_sha256": "480ed61bff3ffc2f5af83cc5427bb04a81474b4e83cc7a68c43ef058b3c01204"
+    },
+    {
+      "K": 8,
+      "seed": 2,
+      "source": "experiments\\ccpl_parameter_efficient_v1\\supports\\K8.seed2.json",
+      "content_sha256": "52188ce2da92555b069e9a7cb7fa1aa97e708de7e8a48b66d468a31d74715ce2"
+    },
+    {
+      "K": 8,
+      "seed": 3,
+      "source": "experiments\\ccpl_parameter_efficient_v1\\supports\\K8.seed3.json",
+      "content_sha256": "2d0cae6024d45714f5cc8bcd8f6a6947a41047a6f33895cb467873ef106a6bf4"
+    },
+    {
+      "K": 16,
+      "seed": 1,
+      "source": "knowledge\\datasets\\BTMRI\\gate5_v1\\supports\\K16.seed1.json",
+      "content_sha256": "40f88827b97fe98f3ca28d43a376912d1838fc385cc78c7ed0a2c44afdccdb11"
+    },
+    {
+      "K": 16,
+      "seed": 2,
+      "source": "experiments\\ccpl_parameter_efficient_v1\\supports\\K16.seed2.json",
+      "content_sha256": "b849450ebda1ebf745661a1789e65939e8b9875aef189b5ba098393a4340c392"
+    },
+    {
+      "K": 16,
+      "seed": 3,
+      "source": "experiments\\ccpl_parameter_efficient_v1\\supports\\K16.seed3.json",
+      "content_sha256": "784904e48ff9ac62453270c80bb07b195cce0101c86db6b71c4a62b0e419b5d9"
+    }
+  ],
+  "code_sha256": {
+    "m8_common.py": "04fc43cd075568e082a8794dab01134cac33409ecd4b13c6c4f1dfdf099e0644",
+    "m8_model.py": "3bd036e8177ef91a95bf84b69a39d095aa922610fb3a4403419e139a993151d7",
+    "m8_train.py": "58e347c150d156f6ec2f0e2559bb6ba4fecdd844e10038c2e07e83e168ea76ad",
+    "m8_eval.py": "bb59f31691747f98dabd70d835a60b7ceb29efedd1ce2de3eca39efe87e3fe9f",
+    "runner.py": "f0783684e40d3e71dbff7a06d5df93ab2fe2e4710ecdd53061528b3405745c38",
+    "preflight.py": "88280e747a62f5273d9c2edc9679dcd34e198e329f0f0e3fd6cd077fb5a8788f",
+    "M3/pe_common.py": "e3065df016e46dc94290acc0f9770f61c7ef24718080acb9f2135cc7816aedc9",
+    "M3/pe_model.py": "18fb1a06a94840a4b2aa8c458dc70be04e33e35f5cbcd22d03de254c4da9d6be",
+    "M3/pe_train.py": "445bf6f9c96546e9d62c0b9def39808ef568145064aa343ec21d2626c86eabd9"
+  },
+  "stage1_route": "INDEPENDENT_TWO_STAGE_TRAINING (see STAGE1_REUSE_AUDIT.json)",
+  "amendments": [
+    {
+      "id": "A1",
+      "utc": "2026-11-27T03:20:39.009553+00:00",
+      "reason": "BTMRI.K8.seed2.M8 attempt 1 failed with PermissionError(WinError 5) on os.replace of STATUS.json (transient file lock from a concurrent status reader); not a model/training failure.",
+      "changes": [
+        "runner.save_status retries and never raises on PermissionError",
+        "m8_train truncates train_metrics.jsonl to steps <= restart step"
+      ],
+      "science_affected": false,
+      "previous_code_sha256": {
+        "runner.py": "e7e634d16c6eacf81163134a134858fa8bd24cdf7840ac218b10e8644f00683e",
+        "m8_train.py": "a02d3aacc79906aef271336d19633d688e6d86c5a89aebff588bce65653f861a"
+      }
+    }
+  ],
+  "content_sha256": "6564290e04eee144899c7d6358f7815c1018162c1b3127493bd1500f1fe42718"
+}

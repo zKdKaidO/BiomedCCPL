@@ -1,0 +1,63 @@
+{
+  "status": "PASS",
+  "validated_runs": 15,
+  "evaluated_runs": 15,
+  "discrepancies": [],
+  "checks_per_run": [
+    "seal",
+    "checkpoint_sha",
+    "identity",
+    "steps_200K",
+    "stage1_40K_stage2_160K",
+    "finite",
+    "knowledge_stage1_only",
+    "deterministic_cycle",
+    "projected_dot_nonnegative",
+    "norm_cap_25pct",
+    "usage_24_complete",
+    "params",
+    "transitions",
+    "context_frozen_stage2",
+    "init_identical_to_m3_record",
+    "augmentation_stream_identical_to_m3_record",
+    "support_identical_to_m3_record",
+    "lr_not_restarted",
+    "inference_m3_arch_no_knowledge",
+    "no_val_test_in_training",
+    "resumed_from_epoch_0"
+  ],
+  "preflight_status": "PASS",
+  "flags": {
+    "high_late_train_ce": [
+      "BTMRI.K8.seed2.M7"
+    ],
+    "single_class_prediction_collapse": [],
+    "low_class_recall": {
+      "BTMRI.K1.seed1.M7": "meningioma tumor;pituitary tumor",
+      "BTMRI.K1.seed2.M7": "meningioma tumor;pituitary tumor",
+      "BTMRI.K1.seed3.M7": "meningioma tumor",
+      "BTMRI.K2.seed1.M7": "glioma tumor",
+      "BTMRI.K2.seed2.M7": "meningioma tumor",
+      "BTMRI.K2.seed3.M7": "glioma tumor",
+      "BTMRI.K4.seed1.M7": "meningioma tumor",
+      "BTMRI.K4.seed2.M7": "meningioma tumor",
+      "BTMRI.K4.seed3.M7": "glioma tumor",
+      "BTMRI.K8.seed2.M7": "meningioma tumor"
+    }
+  },
+  "flag_rules": {
+    "high_late_train_ce": "mean train CE over epochs 46-50 >= 1.0 (chance ln4 = 1.386)",
+    "single_class_prediction_collapse": ">= 90% of validation predictions in one class",
+    "low_class_recall": "any class validation recall < 50%"
+  },
+  "total_optimizer_steps": 18600,
+  "evaluation_manifest_sha256": "f0ebfa81ab182dc619aa280c519a7f988eb72ca06d56047bd72b9d2c07655be6",
+  "medical_bank_source_sha256": "085a8ab9efaf42b118aeef42a0081141b956a9bbe845b3102e578de0443d6342",
+  "historical_models_executed": 0,
+  "llm_calls": 0,
+  "test_access": false,
+  "medical_teacher": false,
+  "sccm": false,
+  "kdsp": false,
+  "content_sha256": "6436b74940a2e283dbca4dac5c01f70d9f55e4fb13ae2a8546d3f078ee01748a"
+}

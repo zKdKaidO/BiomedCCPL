@@ -1,0 +1,232 @@
+{
+  "artifact_type": "ccpl_parameter_efficient_v1_baseline_reference",
+  "created_utc": "2026-11-26T08:52:33.290539+00:00",
+  "m0_new_training_runs": 0,
+  "pairs": [
+    {
+      "K": 1,
+      "seed": 1,
+      "method": "M0 (Gate5 E0: original BiomedCCPL, semantic MODE=none)",
+      "new_support_content_sha256": "e4549c48d533fec9dde8d1ea32d6ebf4eccb9e0e4c0e47654b2f90aa072efdfd",
+      "status": "HISTORICAL_MATCHED_PROTOCOL",
+      "mismatches": [],
+      "run_dir": "F:\\BiomedCCPL\\outputs\\btmri_gate5_v1\\K1\\E0\\seed1",
+      "checkpoint": "F:\\BiomedCCPL\\outputs\\btmri_gate5_v1\\K1\\E0\\seed1\\causal_model\\model.pth.tar-50",
+      "checkpoint_sha256": "164faeae37bbbb600c9ad9913f454584867635484184e9ec74c9753a1290bc04",
+      "historical_support_content_sha256": "e4549c48d533fec9dde8d1ea32d6ebf4eccb9e0e4c0e47654b2f90aa072efdfd",
+      "historical_split_content_sha256": "e08dbc2a43d32c0e3760711b8533d9002c61b318c7de09dc1be2f108d2260e78",
+      "initial_trainable_sha256": "b665cb4bca062c3a17bb5e17adf733777fe23ec535a886ec75c9107591cef04d",
+      "trainable_parameters": 14782464,
+      "note": "Same audited split, support manifest, resolved config, 50-epoch budget and seed. Existing validation outputs are NOT read or used by this task. Re-evaluation of the existing checkpoint is possible later without retraining."
+    },
+    {
+      "K": 1,
+      "seed": 2,
+      "method": "M0 (Gate5 E0: original BiomedCCPL, semantic MODE=none)",
+      "new_support_content_sha256": "f7626191488af077846b43af26b76a63c750e9dbcfb2f21117f103d17a2283bf",
+      "status": "HISTORICAL_MATCHED_PROTOCOL",
+      "mismatches": [],
+      "run_dir": "F:\\BiomedCCPL\\outputs\\btmri_gate5_multiseed_v1\\K1\\E0\\seed2\\attempt-001",
+      "checkpoint": "F:\\BiomedCCPL\\outputs\\btmri_gate5_multiseed_v1\\K1\\E0\\seed2\\attempt-001\\causal_model\\model.pth.tar-50",
+      "checkpoint_sha256": "054cd3f38cb43781f10d6f29b84aa77c3173aa068d775c819baacaa8e5a66e70",
+      "historical_support_content_sha256": "f7626191488af077846b43af26b76a63c750e9dbcfb2f21117f103d17a2283bf",
+      "historical_split_content_sha256": "e08dbc2a43d32c0e3760711b8533d9002c61b318c7de09dc1be2f108d2260e78",
+      "initial_trainable_sha256": "1a3c160c3638c58a0754a8cebfa5947f0d3b9b1b6acbb0fa59d9b2cc20992ac5",
+      "trainable_parameters": 14782464,
+      "note": "Same audited split, support manifest, resolved config, 50-epoch budget and seed. Existing validation outputs are NOT read or used by this task. Re-evaluation of the existing checkpoint is possible later without retraining."
+    },
+    {
+      "K": 1,
+      "seed": 3,
+      "method": "M0 (Gate5 E0: original BiomedCCPL, semantic MODE=none)",
+      "new_support_content_sha256": "1d9a5cf5d5103ff74766a6cb02375b047373d12d673c0b26a1f9292c52c12ab0",
+      "status": "HISTORICAL_MATCHED_PROTOCOL",
+      "mismatches": [],
+      "run_dir": "F:\\BiomedCCPL\\outputs\\btmri_gate5_multiseed_v1\\K1\\E0\\seed3\\attempt-001",
+      "checkpoint": "F:\\BiomedCCPL\\outputs\\btmri_gate5_multiseed_v1\\K1\\E0\\seed3\\attempt-001\\causal_model\\model.pth.tar-50",
+      "checkpoint_sha256": "11b77311fda90c0ae1271ae3f79b629368aef679ef2573fe0a0631d4ce135433",
+      "historical_support_content_sha256": "1d9a5cf5d5103ff74766a6cb02375b047373d12d673c0b26a1f9292c52c12ab0",
+      "historical_split_content_sha256": "e08dbc2a43d32c0e3760711b8533d9002c61b318c7de09dc1be2f108d2260e78",
+      "initial_trainable_sha256": "73a6050a5b473a1ae2b934459d75e986bd719d3a9107b4d24628b055445ba259",
+      "trainable_parameters": 14782464,
+      "note": "Same audited split, support manifest, resolved config, 50-epoch budget and seed. Existing validation outputs are NOT read or used by this task. Re-evaluation of the existing checkpoint is possible later without retraining."
+    },
+    {
+      "K": 2,
+      "seed": 1,
+      "method": "M0 (Gate5 E0: original BiomedCCPL, semantic MODE=none)",
+      "new_support_content_sha256": "1ca0b3a6967a376c1ac75e65118fef15ea5aa7c0d89e8b0a352fca5589330eab",
+      "status": "HISTORICAL_MATCHED_PROTOCOL",
+      "mismatches": [],
+      "run_dir": "F:\\BiomedCCPL\\outputs\\btmri_gate5_v1\\K2\\E0\\seed1",
+      "checkpoint": "F:\\BiomedCCPL\\outputs\\btmri_gate5_v1\\K2\\E0\\seed1\\causal_model\\model.pth.tar-50",
+      "checkpoint_sha256": "f8376d0a9b71454ee4679ae00bb4d8f38e7f8ea8122f20d89b8a38e18f5f284e",
+      "historical_support_content_sha256": "1ca0b3a6967a376c1ac75e65118fef15ea5aa7c0d89e8b0a352fca5589330eab",
+      "historical_split_content_sha256": "e08dbc2a43d32c0e3760711b8533d9002c61b318c7de09dc1be2f108d2260e78",
+      "initial_trainable_sha256": "b665cb4bca062c3a17bb5e17adf733777fe23ec535a886ec75c9107591cef04d",
+      "trainable_parameters": 14782464,
+      "note": "Same audited split, support manifest, resolved config, 50-epoch budget and seed. Existing validation outputs are NOT read or used by this task. Re-evaluation of the existing checkpoint is possible later without retraining."
+    },
+    {
+      "K": 2,
+      "seed": 2,
+      "method": "M0 (Gate5 E0: original BiomedCCPL, semantic MODE=none)",
+      "new_support_content_sha256": "30e9018a0daa7a2134c24246cb511dc0015bb3e13fff61f93e17f04f94559e3b",
+      "status": "HISTORICAL_MATCHED_PROTOCOL",
+      "mismatches": [],
+      "run_dir": "F:\\BiomedCCPL\\outputs\\btmri_gate5_multiseed_v1\\K2\\E0\\seed2\\attempt-001",
+      "checkpoint": "F:\\BiomedCCPL\\outputs\\btmri_gate5_multiseed_v1\\K2\\E0\\seed2\\attempt-001\\causal_model\\model.pth.tar-50",
+      "checkpoint_sha256": "df3c6581a06e2d5be16b1deb93cce1c1bd45734ffd2fa910867d74d9a0e844bf",
+      "historical_support_content_sha256": "30e9018a0daa7a2134c24246cb511dc0015bb3e13fff61f93e17f04f94559e3b",
+      "historical_split_content_sha256": "e08dbc2a43d32c0e3760711b8533d9002c61b318c7de09dc1be2f108d2260e78",
+      "initial_trainable_sha256": "1a3c160c3638c58a0754a8cebfa5947f0d3b9b1b6acbb0fa59d9b2cc20992ac5",
+      "trainable_parameters": 14782464,
+      "note": "Same audited split, support manifest, resolved config, 50-epoch budget and seed. Existing validation outputs are NOT read or used by this task. Re-evaluation of the existing checkpoint is possible later without retraining."
+    },
+    {
+      "K": 2,
+      "seed": 3,
+      "method": "M0 (Gate5 E0: original BiomedCCPL, semantic MODE=none)",
+      "new_support_content_sha256": "0996e626cd9f3f66c49c3cb0ec5ff98e107adf99f5fc0f2d3dcfda559e7038e2",
+      "status": "HISTORICAL_MATCHED_PROTOCOL",
+      "mismatches": [],
+      "run_dir": "F:\\BiomedCCPL\\outputs\\btmri_gate5_multiseed_v1\\K2\\E0\\seed3\\attempt-001",
+      "checkpoint": "F:\\BiomedCCPL\\outputs\\btmri_gate5_multiseed_v1\\K2\\E0\\seed3\\attempt-001\\causal_model\\model.pth.tar-50",
+      "checkpoint_sha256": "08c713b63b3b1a37375ae89b1eee25fbaf134aa772875a43754b4b15fa41ee02",
+      "historical_support_content_sha256": "0996e626cd9f3f66c49c3cb0ec5ff98e107adf99f5fc0f2d3dcfda559e7038e2",
+      "historical_split_content_sha256": "e08dbc2a43d32c0e3760711b8533d9002c61b318c7de09dc1be2f108d2260e78",
+      "initial_trainable_sha256": "73a6050a5b473a1ae2b934459d75e986bd719d3a9107b4d24628b055445ba259",
+      "trainable_parameters": 14782464,
+      "note": "Same audited split, support manifest, resolved config, 50-epoch budget and seed. Existing validation outputs are NOT read or used by this task. Re-evaluation of the existing checkpoint is possible later without retraining."
+    },
+    {
+      "K": 4,
+      "seed": 1,
+      "method": "M0 (Gate5 E0: original BiomedCCPL, semantic MODE=none)",
+      "new_support_content_sha256": "788fcd8f68ac88f86c32808e1bd2794ca8dc53468cc061c74590d470fac6ee87",
+      "status": "HISTORICAL_MATCHED_PROTOCOL",
+      "mismatches": [],
+      "run_dir": "F:\\BiomedCCPL\\outputs\\btmri_gate5_v1\\K4\\E0\\seed1",
+      "checkpoint": "F:\\BiomedCCPL\\outputs\\btmri_gate5_v1\\K4\\E0\\seed1\\causal_model\\model.pth.tar-50",
+      "checkpoint_sha256": "10a3242e3d149cd57b3a583f982995ae87d0f8b4dbfc6fe94c74fd20814c031e",
+      "historical_support_content_sha256": "788fcd8f68ac88f86c32808e1bd2794ca8dc53468cc061c74590d470fac6ee87",
+      "historical_split_content_sha256": "e08dbc2a43d32c0e3760711b8533d9002c61b318c7de09dc1be2f108d2260e78",
+      "initial_trainable_sha256": "b665cb4bca062c3a17bb5e17adf733777fe23ec535a886ec75c9107591cef04d",
+      "trainable_parameters": 14782464,
+      "note": "Same audited split, support manifest, resolved config, 50-epoch budget and seed. Existing validation outputs are NOT read or used by this task. Re-evaluation of the existing checkpoint is possible later without retraining."
+    },
+    {
+      "K": 4,
+      "seed": 2,
+      "method": "M0 (Gate5 E0: original BiomedCCPL, semantic MODE=none)",
+      "new_support_content_sha256": "47dd3c0c531237b7cecd6fab1b3a00932a8fc63e75188770206a9118620e289c",
+      "status": "HISTORICAL_MATCHED_PROTOCOL",
+      "mismatches": [],
+      "run_dir": "F:\\BiomedCCPL\\outputs\\btmri_gate5_multiseed_v1\\K4\\E0\\seed2\\attempt-001",
+      "checkpoint": "F:\\BiomedCCPL\\outputs\\btmri_gate5_multiseed_v1\\K4\\E0\\seed2\\attempt-001\\causal_model\\model.pth.tar-50",
+      "checkpoint_sha256": "a8364fc452b0d368eb542cf5f6a17ce1b22c54aba3a4dff7fec69f2d491227d9",
+      "historical_support_content_sha256": "47dd3c0c531237b7cecd6fab1b3a00932a8fc63e75188770206a9118620e289c",
+      "historical_split_content_sha256": "e08dbc2a43d32c0e3760711b8533d9002c61b318c7de09dc1be2f108d2260e78",
+      "initial_trainable_sha256": "1a3c160c3638c58a0754a8cebfa5947f0d3b9b1b6acbb0fa59d9b2cc20992ac5",
+      "trainable_parameters": 14782464,
+      "note": "Same audited split, support manifest, resolved config, 50-epoch budget and seed. Existing validation outputs are NOT read or used by this task. Re-evaluation of the existing checkpoint is possible later without retraining."
+    },
+    {
+      "K": 4,
+      "seed": 3,
+      "method": "M0 (Gate5 E0: original BiomedCCPL, semantic MODE=none)",
+      "new_support_content_sha256": "b03c7a4b014749babab7d051a3a68b761dfcfe6c2f2e6571e005ca0605e561e2",
+      "status": "HISTORICAL_MATCHED_PROTOCOL",
+      "mismatches": [],
+      "run_dir": "F:\\BiomedCCPL\\outputs\\btmri_gate5_multiseed_v1\\K4\\E0\\seed3\\attempt-001",
+      "checkpoint": "F:\\BiomedCCPL\\outputs\\btmri_gate5_multiseed_v1\\K4\\E0\\seed3\\attempt-001\\causal_model\\model.pth.tar-50",
+      "checkpoint_sha256": "0878f718e3affc3593dcbb1d32cde5343a2129ebe61df92807587a4f72d9134f",
+      "historical_support_content_sha256": "b03c7a4b014749babab7d051a3a68b761dfcfe6c2f2e6571e005ca0605e561e2",
+      "historical_split_content_sha256": "e08dbc2a43d32c0e3760711b8533d9002c61b318c7de09dc1be2f108d2260e78",
+      "initial_trainable_sha256": "73a6050a5b473a1ae2b934459d75e986bd719d3a9107b4d24628b055445ba259",
+      "trainable_parameters": 14782464,
+      "note": "Same audited split, support manifest, resolved config, 50-epoch budget and seed. Existing validation outputs are NOT read or used by this task. Re-evaluation of the existing checkpoint is possible later without retraining."
+    },
+    {
+      "K": 8,
+      "seed": 1,
+      "method": "M0 (Gate5 E0: original BiomedCCPL, semantic MODE=none)",
+      "new_support_content_sha256": "480ed61bff3ffc2f5af83cc5427bb04a81474b4e83cc7a68c43ef058b3c01204",
+      "status": "HISTORICAL_MATCHED_PROTOCOL",
+      "mismatches": [],
+      "run_dir": "F:\\BiomedCCPL\\outputs\\btmri_gate5_v1\\K8\\E0\\seed1",
+      "checkpoint": "F:\\BiomedCCPL\\outputs\\btmri_gate5_v1\\K8\\E0\\seed1\\causal_model\\model.pth.tar-50",
+      "checkpoint_sha256": "a65ea91d1f51db18408d8ca3eb0f8c332a0828b70acf81610fc616ada2f5bea5",
+      "historical_support_content_sha256": "480ed61bff3ffc2f5af83cc5427bb04a81474b4e83cc7a68c43ef058b3c01204",
+      "historical_split_content_sha256": "e08dbc2a43d32c0e3760711b8533d9002c61b318c7de09dc1be2f108d2260e78",
+      "initial_trainable_sha256": "b665cb4bca062c3a17bb5e17adf733777fe23ec535a886ec75c9107591cef04d",
+      "trainable_parameters": 14782464,
+      "note": "Same audited split, support manifest, resolved config, 50-epoch budget and seed. Existing validation outputs are NOT read or used by this task. Re-evaluation of the existing checkpoint is possible later without retraining."
+    },
+    {
+      "K": 8,
+      "seed": 2,
+      "method": "M0 (Gate5 E0: original BiomedCCPL, semantic MODE=none)",
+      "new_support_content_sha256": "52188ce2da92555b069e9a7cb7fa1aa97e708de7e8a48b66d468a31d74715ce2",
+      "status": "HISTORICAL_NOT_MATCHED",
+      "mismatches": [
+        "no_M0_run_on_audited_support"
+      ],
+      "note": "No historical M0 exists on the leakage-filtered support for this K/seed. Paper-reproduction M0 runs used the unfiltered official few-shot split and are not support-matched. M0 is NOT retrained."
+    },
+    {
+      "K": 8,
+      "seed": 3,
+      "method": "M0 (Gate5 E0: original BiomedCCPL, semantic MODE=none)",
+      "new_support_content_sha256": "2d0cae6024d45714f5cc8bcd8f6a6947a41047a6f33895cb467873ef106a6bf4",
+      "status": "HISTORICAL_NOT_MATCHED",
+      "mismatches": [
+        "no_M0_run_on_audited_support"
+      ],
+      "note": "No historical M0 exists on the leakage-filtered support for this K/seed. Paper-reproduction M0 runs used the unfiltered official few-shot split and are not support-matched. M0 is NOT retrained."
+    },
+    {
+      "K": 16,
+      "seed": 1,
+      "method": "M0 (Gate5 E0: original BiomedCCPL, semantic MODE=none)",
+      "new_support_content_sha256": "40f88827b97fe98f3ca28d43a376912d1838fc385cc78c7ed0a2c44afdccdb11",
+      "status": "HISTORICAL_MATCHED_PROTOCOL",
+      "mismatches": [],
+      "run_dir": "F:\\BiomedCCPL\\outputs\\btmri_gate5_v1\\K16\\E0\\seed1",
+      "checkpoint": "F:\\BiomedCCPL\\outputs\\btmri_gate5_v1\\K16\\E0\\seed1\\causal_model\\model.pth.tar-50",
+      "checkpoint_sha256": "c7c26c7378432b87db521ad9717d49b574388ea4d39c72048026e28789465ec5",
+      "historical_support_content_sha256": "40f88827b97fe98f3ca28d43a376912d1838fc385cc78c7ed0a2c44afdccdb11",
+      "historical_split_content_sha256": "e08dbc2a43d32c0e3760711b8533d9002c61b318c7de09dc1be2f108d2260e78",
+      "initial_trainable_sha256": "b665cb4bca062c3a17bb5e17adf733777fe23ec535a886ec75c9107591cef04d",
+      "trainable_parameters": 14782464,
+      "note": "Same audited split, support manifest, resolved config, 50-epoch budget and seed. Existing validation outputs are NOT read or used by this task. Re-evaluation of the existing checkpoint is possible later without retraining."
+    },
+    {
+      "K": 16,
+      "seed": 2,
+      "method": "M0 (Gate5 E0: original BiomedCCPL, semantic MODE=none)",
+      "new_support_content_sha256": "b849450ebda1ebf745661a1789e65939e8b9875aef189b5ba098393a4340c392",
+      "status": "HISTORICAL_NOT_MATCHED",
+      "mismatches": [
+        "no_M0_run_on_audited_support"
+      ],
+      "note": "No historical M0 exists on the leakage-filtered support for this K/seed. Paper-reproduction M0 runs used the unfiltered official few-shot split and are not support-matched. M0 is NOT retrained."
+    },
+    {
+      "K": 16,
+      "seed": 3,
+      "method": "M0 (Gate5 E0: original BiomedCCPL, semantic MODE=none)",
+      "new_support_content_sha256": "784904e48ff9ac62453270c80bb07b195cce0101c86db6b71c4a62b0e419b5d9",
+      "status": "HISTORICAL_NOT_MATCHED",
+      "mismatches": [
+        "no_M0_run_on_audited_support"
+      ],
+      "note": "No historical M0 exists on the leakage-filtered support for this K/seed. Paper-reproduction M0 runs used the unfiltered official few-shot split and are not support-matched. M0 is NOT retrained."
+    }
+  ],
+  "summary": {
+    "HISTORICAL_MATCHED_PROTOCOL": 11,
+    "HISTORICAL_NOT_MATCHED": 4
+  },
+  "content_sha256": "4836e351446e5b723a8b40b4a2d94a5a20148612cd63df6957fffec53ccfba43"
+}

@@ -1,0 +1,50 @@
+{
+  "experiment": "ccpl_progressive_grounding_v1",
+  "dataset": "BTMRI",
+  "variant": "M4",
+  "runs": 15,
+  "conditions": [
+    "BTMRI.K1.seed1.M4",
+    "BTMRI.K1.seed2.M4",
+    "BTMRI.K1.seed3.M4",
+    "BTMRI.K2.seed1.M4",
+    "BTMRI.K2.seed2.M4",
+    "BTMRI.K2.seed3.M4",
+    "BTMRI.K4.seed1.M4",
+    "BTMRI.K4.seed2.M4",
+    "BTMRI.K4.seed3.M4",
+    "BTMRI.K8.seed1.M4",
+    "BTMRI.K8.seed2.M4",
+    "BTMRI.K8.seed3.M4",
+    "BTMRI.K16.seed1.M4",
+    "BTMRI.K16.seed2.M4",
+    "BTMRI.K16.seed3.M4"
+  ],
+  "alpha_target": {
+    "1": 0.2,
+    "2": 0.4,
+    "4": 0.1,
+    "8": 0.2,
+    "16": 0.3
+  },
+  "reused_from": "F:\\BiomedCCPL\\experiments\\ccpl_parameter_efficient_v1",
+  "reused_modules": [
+    "pe_common.py",
+    "pe_model.py",
+    "pe_train.py (helpers)",
+    "evaluation/code/eval_runs.py (eval helpers)"
+  ],
+  "code_sha256": {
+    "pg_common.py": "8728ff85838af9f3943223c64ce1539c1f712999cbc7753f702cd35339283b02",
+    "pg_model.py": "5ced192b14103e1837fdde6b76cff9a2665c4e26d3daf09312413238166398ff",
+    "pg_train.py": "b16fafe9f2da0d3018e032ff90da27a132a91f16025820daf0a1e9d11c450bac",
+    "runner.py": "351bf6c810f470cbb4ef6ef429c82dca201d3b19be2ea617cb316108fb994e00"
+  },
+  "reused_code_sha256": {
+    "pe_common.py": "e3065df016e46dc94290acc0f9770f61c7ef24718080acb9f2135cc7816aedc9",
+    "pe_model.py": "18fb1a06a94840a4b2aa8c458dc70be04e33e35f5cbcd22d03de254c4da9d6be",
+    "pe_train.py": "445bf6f9c96546e9d62c0b9def39808ef568145064aa343ec21d2626c86eabd9"
+  },
+  "split_content_sha256": "e08dbc2a43d32c0e3760711b8533d9002c61b318c7de09dc1be2f108d2260e78",
+  "content_sha256": "4a710fab71dcc1489600e1b6b8c04b0e90294c70cba35fcd47e28715306b3798"
+}

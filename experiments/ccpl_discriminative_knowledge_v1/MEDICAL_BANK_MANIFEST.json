@@ -1,0 +1,241 @@
+{
+  "dataset": "BTMRI",
+  "modality": "brain MRI",
+  "class_map": {
+    "0": "glioma tumor",
+    "1": "meningioma tumor",
+    "2": "pituitary tumor",
+    "3": "normal brain"
+  },
+  "source": {
+    "selected_knowledge_json": "F:\\BiomedCCPL\\research\\discriminative_medical_bank_v1\\SELECTED_KNOWLEDGE.json",
+    "sha256": "085a8ab9efaf42b118aeef42a0081141b956a9bbe845b3102e578de0443d6342",
+    "bank_manifest": "F:\\BiomedCCPL\\research\\discriminative_medical_bank_v1\\BANK_MANIFEST.json",
+    "bank_manifest_sha256": "7c6685e0f780d3e6a76123d7bb573930cece9905863b162d5fea99e6ccc6a929",
+    "origin": "research/discriminative_medical_bank_v1 (new, frozen before M6 training)"
+  },
+  "selection_rule": "diagnostic pool; accepted=True and primary_eligible=True; knowledge_level S_specific with exactly one applicable class; exact-duplicate removal; no validation/TEST input; text used verbatim",
+  "shared_knowledge_excluded": {
+    "schema_note": 186,
+    "class_map": 4
+  },
+  "excluded_from_diagnostic": [],
+  "description_counts_per_class": {
+    "glioma tumor": 6,
+    "meningioma tumor": 6,
+    "pituitary tumor": 6,
+    "normal brain": 6
+  },
+  "descriptions": {
+    "glioma tumor": [
+      {
+        "concept_id": "D.0.intra_axial_hemispheric_center",
+        "text": "An intra-axial mass centered within cerebral hemispheric white matter, often in the frontal or temporal lobe, and surrounded by brain tissue.",
+        "verification_status": "literature_supported_self_reviewed_not_expert_validated",
+        "discriminative_axis": "lesion center / intra-axial location"
+      },
+      {
+        "concept_id": "D.0.ill_defined_infiltrative_margin",
+        "text": "A lesion whose margins are often poorly defined, blending gradually into adjacent white matter without a clear interface with surrounding brain.",
+        "verification_status": "literature_supported_self_reviewed_not_expert_validated",
+        "discriminative_axis": "lesion boundary"
+      },
+      {
+        "concept_id": "D.0.grey_matter_around_lesion",
+        "text": "Abnormal tissue expanding the involved gyri and white matter from within, with cortical grey matter persisting around the lesion rather than displaced away.",
+        "verification_status": "literature_supported_self_reviewed_not_expert_validated",
+        "discriminative_axis": "relationship with surrounding brain tissue (intra- vs extra-axial sign)"
+      },
+      {
+        "concept_id": "D.0.corpus_callosum_midline_crossing",
+        "text": "Abnormal tissue that may extend through the corpus callosum across the midline into the opposite cerebral hemisphere.",
+        "verification_status": "literature_supported_self_reviewed_not_expert_validated",
+        "discriminative_axis": "anatomical landmark / spread pattern"
+      },
+      {
+        "concept_id": "D.0.irregular_rim_central_necrosis",
+        "text": "A heterogeneous hemispheric mass that may show an irregular thick rim surrounding a darker central necrotic or cystic core.",
+        "verification_status": "literature_supported_self_reviewed_not_expert_validated",
+        "discriminative_axis": "lesion morphology / internal structure"
+      },
+      {
+        "concept_id": "D.0.mild_mass_effect_for_size",
+        "text": "A large region of abnormal brain tissue that causes relatively mild displacement of surrounding structures for its size, reflecting infiltrative growth.",
+        "verification_status": "literature_supported_self_reviewed_not_expert_validated",
+        "discriminative_axis": "relationship with surrounding brain tissue / mass effect"
+      }
+    ],
+    "meningioma tumor": [
+      {
+        "concept_id": "D.1.broad_dural_base",
+        "text": "A rounded extra-axial mass with a broad base attached to the dura along the inner skull surface or the falx.",
+        "verification_status": "literature_supported_self_reviewed_not_expert_validated",
+        "discriminative_axis": "lesion center / extra-axial dural attachment"
+      },
+      {
+        "concept_id": "D.1.csf_cleft",
+        "text": "A thin rim of cerebrospinal fluid or trapped cortical vessels separating the mass from the underlying brain cortex.",
+        "verification_status": "literature_supported_self_reviewed_not_expert_validated",
+        "discriminative_axis": "lesion boundary / tumor-brain interface"
+      },
+      {
+        "concept_id": "D.1.inward_cortical_displacement",
+        "text": "A mass compressing the brain from outside, pushing the cortical grey matter inward and widening the adjacent subarachnoid space.",
+        "verification_status": "literature_supported_self_reviewed_not_expert_validated",
+        "discriminative_axis": "relationship with surrounding brain tissue"
+      },
+      {
+        "concept_id": "D.1.circumscribed_homogeneous",
+        "text": "A smoothly marginated, well-circumscribed mass with fairly uniform internal signal and, when contrast is given, typically avid homogeneous enhancement.",
+        "verification_status": "literature_supported_self_reviewed_not_expert_validated",
+        "discriminative_axis": "lesion boundary and morphology"
+      },
+      {
+        "concept_id": "D.1.dural_tail",
+        "text": "A tapering strip of thickened dura extending away from the edge of the mass along the adjacent meningeal surface.",
+        "verification_status": "literature_supported_self_reviewed_not_expert_validated",
+        "discriminative_axis": "anatomical landmark / dural relationship"
+      },
+      {
+        "concept_id": "D.1.convexity_falx_sphenoid_location",
+        "text": "A mass along the cerebral convexity, parasagittal falx or sphenoid wing, sometimes with thickening of the adjacent skull bone.",
+        "verification_status": "literature_supported_self_reviewed_not_expert_validated",
+        "discriminative_axis": "anatomical localization / bony relationship"
+      }
+    ],
+    "pituitary tumor": [
+      {
+        "concept_id": "D.2.sellar_center",
+        "text": "A mass centered within the sella turcica at the skull base, below the brain and between the cavernous sinuses.",
+        "verification_status": "literature_supported_self_reviewed_not_expert_validated",
+        "discriminative_axis": "lesion center / anatomical localization"
+      },
+      {
+        "concept_id": "D.2.expanded_sella_floor_remodeling",
+        "text": "An enlarged sella turcica with expansion, remodeling or depression of the bony sellar floor by an intrasellar mass.",
+        "verification_status": "literature_supported_self_reviewed_not_expert_validated",
+        "discriminative_axis": "structural abnormality / bony landmark"
+      },
+      {
+        "concept_id": "D.2.suprasellar_waist",
+        "text": "A mass rising from the sella into the suprasellar cistern with a waisted, figure-of-eight outline at the diaphragma sellae.",
+        "verification_status": "literature_supported_self_reviewed_not_expert_validated",
+        "discriminative_axis": "lesion morphology / anatomical landmark"
+      },
+      {
+        "concept_id": "D.2.optic_chiasm_elevation",
+        "text": "A sellar mass extending upward that elevates, stretches or compresses the optic chiasm above the pituitary fossa.",
+        "verification_status": "literature_supported_self_reviewed_not_expert_validated",
+        "discriminative_axis": "relationship with anatomical landmark"
+      },
+      {
+        "concept_id": "D.2.cavernous_sinus_extension",
+        "text": "A sellar mass extending laterally to deform or surround the cavernous sinus and the internal carotid artery beside the pituitary fossa.",
+        "verification_status": "literature_supported_self_reviewed_not_expert_validated",
+        "discriminative_axis": "relationship with anatomical landmark"
+      },
+      {
+        "concept_id": "D.2.focal_intraglandular_lesion",
+        "text": "A small focal region of differing signal within the pituitary gland, with asymmetric gland contour or focal remodeling of the sellar floor.",
+        "verification_status": "literature_supported_self_reviewed_not_expert_validated",
+        "discriminative_axis": "lesion morphology (small intrasellar lesion)"
+      }
+    ],
+    "normal brain": [
+      {
+        "concept_id": "D.3.midline_symmetry",
+        "text": "Symmetric cerebral hemispheres with the falx and septum pellucidum lying in the midline without lateral displacement.",
+        "verification_status": "literature_supported_self_reviewed_not_expert_validated",
+        "discriminative_axis": "structural symmetry / midline landmark"
+      },
+      {
+        "concept_id": "D.3.preserved_sulcal_pattern",
+        "text": "Cortical gyri and sulci with a regular pattern over both hemispheres, the sulci containing visible cerebrospinal fluid without focal effacement.",
+        "verification_status": "literature_supported_self_reviewed_not_expert_validated",
+        "discriminative_axis": "relationship with surrounding brain tissue / mass effect absence"
+      },
+      {
+        "concept_id": "D.3.symmetric_uncompressed_ventricles",
+        "text": "Lateral ventricles of symmetric size and shape with smooth contours that are not compressed, effaced or displaced.",
+        "verification_status": "literature_supported_self_reviewed_not_expert_validated",
+        "discriminative_axis": "anatomical landmark (ventricular system)"
+      },
+      {
+        "concept_id": "D.3.continuous_parenchyma_grey_white",
+        "text": "Continuous brain parenchyma with a preserved boundary between cortical grey matter and underlying white matter and no focal region of abnormal signal.",
+        "verification_status": "literature_supported_self_reviewed_not_expert_validated",
+        "discriminative_axis": "lesion absence / parenchymal integrity"
+      },
+      {
+        "concept_id": "D.3.small_gland_in_unexpanded_sella",
+        "text": "A small pituitary gland sitting within a cup-shaped sella, with a thin midline stalk and a clear fluid space below the optic chiasm.",
+        "verification_status": "literature_supported_self_reviewed_not_expert_validated",
+        "discriminative_axis": "anatomical landmark (sellar region)"
+      },
+      {
+        "concept_id": "D.3.smooth_brain_surface_no_dural_mass",
+        "text": "A smooth brain surface closely following the inner skull and dura, with thin meninges and no mass arising from the dural lining.",
+        "verification_status": "literature_supported_self_reviewed_not_expert_validated",
+        "discriminative_axis": "extra-axial space / dural relationship"
+      }
+    ]
+  },
+  "clinically_verified": false,
+  "encoding": {
+    "encoder": "frozen BiomedCLIP text encoder (load_frozen_encoder), encode_text, fp32, L2-normalized; same convention as M3 SAR anchor hand_feas",
+    "tokenizer": "hf-hub:microsoft/BiomedCLIP-PubMedBERT_256-vit_base_patch16_224",
+    "encoder_identity": {
+      "model_id": "microsoft/BiomedCLIP-PubMedBERT_256-vit_base_patch16_224",
+      "model_revision": "9f341de24bfb00180f1b847274256e9b65a3a32e",
+      "weights_sha256": "52cc993c5c5ff962bd0c60931874bc001e7e9b41666a385530f4a036294576be",
+      "model_fingerprint": "d3d19e00a7a8e8eb9c2209cac31de247296ace4a73feff9cd360f03d86458f88",
+      "tokenizer_id": "microsoft/BiomedNLP-BiomedBERT-base-uncased-abstract",
+      "tokenizer_revision": "d673b8835373c6fa116d6d8006b33d48734e305d",
+      "tokenizer_sha256": "8ffd11a5b41606c98c0f7b5cb10722e00cd1ec6bbde230afdededa4d226e601d",
+      "libraries": {
+        "torch": "2.7.1+cu128",
+        "open_clip_torch": "2.23.0",
+        "transformers": "4.35.2",
+        "timm": "0.9.12"
+      }
+    },
+    "shape": [
+      4,
+      6,
+      512
+    ]
+  },
+  "existing_cache_agreement": null,
+  "class_mean_cosine_matrix": [
+    [
+      1.0,
+      0.9162588119506836,
+      0.7626142501831055,
+      0.8752232789993286
+    ],
+    [
+      0.9162588119506836,
+      1.0,
+      0.8419305682182312,
+      0.889089822769165
+    ],
+    [
+      0.7626142501831055,
+      0.8419305682182312,
+      1.000000238418579,
+      0.8214781284332275
+    ],
+    [
+      0.8752232789993286,
+      0.889089822769165,
+      0.8214781284332275,
+      1.0
+    ]
+  ],
+  "bank_pt": "F:\\BiomedCCPL\\experiments\\ccpl_discriminative_knowledge_v1\\bank\\medical_bank.pt",
+  "bank_pt_sha256": "e7687b5dabb696763d7d75463bc53a1c76d1e2ebdbff4586212717312fad0240",
+  "embeddings_tensor_sha256": "a1fa16fe2878e138ca6f2d6131903e3209b5d44ef3ebdf341c5d34645e927291",
+  "llm_calls": 0,
+  "used_at_inference": false,
+  "content_sha256": "0823593761eed9fd28cb73909e5fae8255e1e12ca2b475374d334a1b4451205f"
+}

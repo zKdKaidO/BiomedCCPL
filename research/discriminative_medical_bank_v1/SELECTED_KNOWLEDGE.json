@@ -1,0 +1,1297 @@
+{
+ "schema_note": "Same top-level layout as research/dual_teacher_ccpl_v1/SELECTED_KNOWLEDGE.json; only the 'diagnostic' pool exists. Only the 'description' field is encoded; every other field is metadata.",
+ "class_map": {
+  "0": "glioma tumor",
+  "1": "meningioma tumor",
+  "2": "pituitary tumor",
+  "3": "normal brain"
+ },
+ "diagnostic": [
+  {
+   "concept_id": "D.0.intra_axial_hemispheric_center",
+   "target_class": "glioma tumor",
+   "applicable_classes": [
+    0
+   ],
+   "description": "An intra-axial mass centered within cerebral hemispheric white matter, often in the frontal or temporal lobe, and surrounded by brain tissue.",
+   "discriminative_axis": "lesion center / intra-axial location",
+   "competing_classes": [
+    "meningioma tumor",
+    "pituitary tumor",
+    "normal brain"
+   ],
+   "competing_class_ids": [
+    1,
+    2,
+    3
+   ],
+   "discriminative_rationale": "Places the lesion inside the brain parenchyma of a cerebral lobe, unlike dural-based extra-axial masses or sellar masses at the skull base; any focal mass differs from lesion-free brain.",
+   "medical_evidence": "RA: most intra-axial tumors are located in the white matter; intra- vs extra-axial localisation is the first step. Bulakbasi 2019: IDH-mutant low-grade gliomas are usually located in the frontal lobe, followed by the temporal lobe.",
+   "source_ids": [
+    "RA_SYSTEMATIC",
+    "BULAKBASI2019"
+   ],
+   "source_url": [
+    "https://radiologyassistant.nl/neuroradiology/brain-tumor/systematic-approach",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC6920302/"
+   ],
+   "limitations": "Location is typical, not universal (other lobes, deep or infratentorial sites occur); metastases and other intra-axial lesions share this location.",
+   "sequence_or_view_dependencies": "2D slice: depends on slice position and imaging plane (axial/coronal/sagittal); BTMRI acquisition plane and sequence are not recorded per image",
+   "knowledge_level": "S_specific",
+   "semantic_family": "specific",
+   "bank": "S_specific",
+   "verification_status": "literature_supported_self_reviewed_not_expert_validated",
+   "accepted": true,
+   "primary_eligible": true,
+   "name_free": true,
+   "evidence_sources": [
+    {
+     "source_id": "RA_SYSTEMATIC",
+     "citation": "Smithuis R, Montanera W. Systematic Approach to Brain Tumors. The Radiology Assistant (Radiological Society of the Netherlands)",
+     "url": "https://radiologyassistant.nl/neuroradiology/brain-tumor/systematic-approach",
+     "type": "authoritative radiology teaching reference"
+    },
+    {
+     "source_id": "BULAKBASI2019",
+     "citation": "Bulakbasi N, Paksoy Y. Advanced imaging in adult diffusely infiltrating low-grade gliomas. Insights Imaging. 2019;10:122. doi:10.1186/s13244-019-0793-8",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6920302/",
+     "type": "peer-reviewed neuroradiology review (open access)"
+    }
+   ],
+   "generator_provenance": {
+    "author": "Claude (Anthropic), model claude-opus-5-5, authored in a Claude Code session",
+    "date": "2026-11-27",
+    "method": "differential-diagnosis-first authoring from open-access literature read in this session; no LLM API call, no sampling parameters, no image/label/metric/VAL/TEST input",
+    "clinical_expert_validation": false,
+    "GPT4": false
+   },
+   "encoded_field": "description"
+  },
+  {
+   "concept_id": "D.0.ill_defined_infiltrative_margin",
+   "target_class": "glioma tumor",
+   "applicable_classes": [
+    0
+   ],
+   "description": "A lesion whose margins are often poorly defined, blending gradually into adjacent white matter without a clear interface with surrounding brain.",
+   "discriminative_axis": "lesion boundary",
+   "competing_classes": [
+    "meningioma tumor",
+    "pituitary tumor"
+   ],
+   "competing_class_ids": [
+    1,
+    2
+   ],
+   "discriminative_rationale": "Diffusely infiltrating growth lacks the sharp tumor-brain interface typical of a circumscribed extra-axial or sellar mass.",
+   "medical_evidence": "Bulakbasi 2019: gliomas show diffuse infiltration of adjacent brain structures irrespective of grade, and demonstrating this infiltration is important for diagnosis. RA: astrocytomas spread along white matter tracts and do not respect lobar boundaries.",
+   "source_ids": [
+    "BULAKBASI2019",
+    "RA_SYSTEMATIC"
+   ],
+   "source_url": [
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC6920302/",
+    "https://radiologyassistant.nl/neuroradiology/brain-tumor/systematic-approach"
+   ],
+   "limitations": "Some gliomas (e.g. IDH-mutant 1p/19q non-codeleted astrocytomas) can look relatively well defined (Bulakbasi 2019); hence qualified with 'often'.",
+   "sequence_or_view_dependencies": "2D slice: depends on slice position and imaging plane (axial/coronal/sagittal); BTMRI acquisition plane and sequence are not recorded per image; margin conspicuity is sequence dependent (best on T2/FLAIR)",
+   "knowledge_level": "S_specific",
+   "semantic_family": "specific",
+   "bank": "S_specific",
+   "verification_status": "literature_supported_self_reviewed_not_expert_validated",
+   "accepted": true,
+   "primary_eligible": true,
+   "name_free": true,
+   "evidence_sources": [
+    {
+     "source_id": "BULAKBASI2019",
+     "citation": "Bulakbasi N, Paksoy Y. Advanced imaging in adult diffusely infiltrating low-grade gliomas. Insights Imaging. 2019;10:122. doi:10.1186/s13244-019-0793-8",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6920302/",
+     "type": "peer-reviewed neuroradiology review (open access)"
+    },
+    {
+     "source_id": "RA_SYSTEMATIC",
+     "citation": "Smithuis R, Montanera W. Systematic Approach to Brain Tumors. The Radiology Assistant (Radiological Society of the Netherlands)",
+     "url": "https://radiologyassistant.nl/neuroradiology/brain-tumor/systematic-approach",
+     "type": "authoritative radiology teaching reference"
+    }
+   ],
+   "generator_provenance": {
+    "author": "Claude (Anthropic), model claude-opus-5-5, authored in a Claude Code session",
+    "date": "2026-11-27",
+    "method": "differential-diagnosis-first authoring from open-access literature read in this session; no LLM API call, no sampling parameters, no image/label/metric/VAL/TEST input",
+    "clinical_expert_validation": false,
+    "GPT4": false
+   },
+   "encoded_field": "description"
+  },
+  {
+   "concept_id": "D.0.grey_matter_around_lesion",
+   "target_class": "glioma tumor",
+   "applicable_classes": [
+    0
+   ],
+   "description": "Abnormal tissue expanding the involved gyri and white matter from within, with cortical grey matter persisting around the lesion rather than displaced away.",
+   "discriminative_axis": "relationship with surrounding brain tissue (intra- vs extra-axial sign)",
+   "competing_classes": [
+    "meningioma tumor"
+   ],
+   "competing_class_ids": [
+    1
+   ],
+   "discriminative_rationale": "Grey matter wrapping the lesion indicates an intra-axial origin, whereas an extra-axial mass pushes the grey matter away from the skull.",
+   "medical_evidence": "RA: grey matter on the sides of a lesion indicates an intra-axial location; if the lesion were extra-axial the grey matter would have been pushed away (worked example of an intra-axial tumor mimicking a falcine extra-axial mass).",
+   "source_ids": [
+    "RA_SYSTEMATIC"
+   ],
+   "source_url": [
+    "https://radiologyassistant.nl/neuroradiology/brain-tumor/systematic-approach"
+   ],
+   "limitations": "Requires the lesion-cortex interface to be in the slice; cortical involvement can be subtle and some extra-axial masses thin the cortex.",
+   "sequence_or_view_dependencies": "2D slice: depends on slice position and imaging plane (axial/coronal/sagittal); BTMRI acquisition plane and sequence are not recorded per image",
+   "knowledge_level": "S_specific",
+   "semantic_family": "specific",
+   "bank": "S_specific",
+   "verification_status": "literature_supported_self_reviewed_not_expert_validated",
+   "accepted": true,
+   "primary_eligible": true,
+   "name_free": true,
+   "evidence_sources": [
+    {
+     "source_id": "RA_SYSTEMATIC",
+     "citation": "Smithuis R, Montanera W. Systematic Approach to Brain Tumors. The Radiology Assistant (Radiological Society of the Netherlands)",
+     "url": "https://radiologyassistant.nl/neuroradiology/brain-tumor/systematic-approach",
+     "type": "authoritative radiology teaching reference"
+    }
+   ],
+   "generator_provenance": {
+    "author": "Claude (Anthropic), model claude-opus-5-5, authored in a Claude Code session",
+    "date": "2026-11-27",
+    "method": "differential-diagnosis-first authoring from open-access literature read in this session; no LLM API call, no sampling parameters, no image/label/metric/VAL/TEST input",
+    "clinical_expert_validation": false,
+    "GPT4": false
+   },
+   "encoded_field": "description"
+  },
+  {
+   "concept_id": "D.0.corpus_callosum_midline_crossing",
+   "target_class": "glioma tumor",
+   "applicable_classes": [
+    0
+   ],
+   "description": "Abnormal tissue that may extend through the corpus callosum across the midline into the opposite cerebral hemisphere.",
+   "discriminative_axis": "anatomical landmark / spread pattern",
+   "competing_classes": [
+    "meningioma tumor",
+    "pituitary tumor",
+    "normal brain"
+   ],
+   "competing_class_ids": [
+    1,
+    2,
+    3
+   ],
+   "discriminative_rationale": "Spread through callosal white matter tracts is a parenchymal pattern; extra-axial masses cross the midline along the meninges instead, and sellar masses stay below the brain.",
+   "medical_evidence": "RA: glioblastoma frequently crosses the midline by infiltrating the white matter tracts of the corpus callosum; a meningioma crosses only by spreading along the meninges.",
+   "source_ids": [
+    "RA_SYSTEMATIC"
+   ],
+   "source_url": [
+    "https://radiologyassistant.nl/neuroradiology/brain-tumor/systematic-approach"
+   ],
+   "limitations": "Present only in a minority of gliomas, mainly high grade; lymphoma and demyelinating lesions can also involve the corpus callosum.",
+   "sequence_or_view_dependencies": "2D slice: depends on slice position and imaging plane (axial/coronal/sagittal); BTMRI acquisition plane and sequence are not recorded per image; best seen on axial or coronal slices through the corpus callosum",
+   "knowledge_level": "S_specific",
+   "semantic_family": "specific",
+   "bank": "S_specific",
+   "verification_status": "literature_supported_self_reviewed_not_expert_validated",
+   "accepted": true,
+   "primary_eligible": true,
+   "name_free": true,
+   "evidence_sources": [
+    {
+     "source_id": "RA_SYSTEMATIC",
+     "citation": "Smithuis R, Montanera W. Systematic Approach to Brain Tumors. The Radiology Assistant (Radiological Society of the Netherlands)",
+     "url": "https://radiologyassistant.nl/neuroradiology/brain-tumor/systematic-approach",
+     "type": "authoritative radiology teaching reference"
+    }
+   ],
+   "generator_provenance": {
+    "author": "Claude (Anthropic), model claude-opus-5-5, authored in a Claude Code session",
+    "date": "2026-11-27",
+    "method": "differential-diagnosis-first authoring from open-access literature read in this session; no LLM API call, no sampling parameters, no image/label/metric/VAL/TEST input",
+    "clinical_expert_validation": false,
+    "GPT4": false
+   },
+   "encoded_field": "description"
+  },
+  {
+   "concept_id": "D.0.irregular_rim_central_necrosis",
+   "target_class": "glioma tumor",
+   "applicable_classes": [
+    0
+   ],
+   "description": "A heterogeneous hemispheric mass that may show an irregular thick rim surrounding a darker central necrotic or cystic core.",
+   "discriminative_axis": "lesion morphology / internal structure",
+   "competing_classes": [
+    "meningioma tumor",
+    "pituitary tumor"
+   ],
+   "competing_class_ids": [
+    1,
+    2
+   ],
+   "discriminative_rationale": "An irregular rim with central necrosis contrasts with the typically uniform, homogeneous appearance of dural-based extra-axial masses.",
+   "medical_evidence": "Bulakbasi 2019: IDH-wildtype diffuse astrocytomas more often show contrast enhancement with intratumoral necrosis and peritumoral edema. RA: enhancement in glioblastoma is usually more irregular; example of a GBM with a central cystic component.",
+   "source_ids": [
+    "BULAKBASI2019",
+    "RA_SYSTEMATIC"
+   ],
+   "source_url": [
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC6920302/",
+    "https://radiologyassistant.nl/neuroradiology/brain-tumor/systematic-approach"
+   ],
+   "limitations": "Mostly a high-grade pattern; many lower-grade gliomas are solid and non-enhancing (Bulakbasi 2019). Metastases and abscesses can show ring patterns; meningiomas occasionally have necrosis (Watts 2014). Pituitary macroadenomas can contain cystic or hemorrhagic areas (Endotext).",
+   "sequence_or_view_dependencies": "2D slice: depends on slice position and imaging plane (axial/coronal/sagittal); BTMRI acquisition plane and sequence are not recorded per image; rim conspicuity is strongest after contrast; necrosis also visible on T2",
+   "knowledge_level": "S_specific",
+   "semantic_family": "specific",
+   "bank": "S_specific",
+   "verification_status": "literature_supported_self_reviewed_not_expert_validated",
+   "accepted": true,
+   "primary_eligible": true,
+   "name_free": true,
+   "evidence_sources": [
+    {
+     "source_id": "BULAKBASI2019",
+     "citation": "Bulakbasi N, Paksoy Y. Advanced imaging in adult diffusely infiltrating low-grade gliomas. Insights Imaging. 2019;10:122. doi:10.1186/s13244-019-0793-8",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6920302/",
+     "type": "peer-reviewed neuroradiology review (open access)"
+    },
+    {
+     "source_id": "RA_SYSTEMATIC",
+     "citation": "Smithuis R, Montanera W. Systematic Approach to Brain Tumors. The Radiology Assistant (Radiological Society of the Netherlands)",
+     "url": "https://radiologyassistant.nl/neuroradiology/brain-tumor/systematic-approach",
+     "type": "authoritative radiology teaching reference"
+    }
+   ],
+   "generator_provenance": {
+    "author": "Claude (Anthropic), model claude-opus-5-5, authored in a Claude Code session",
+    "date": "2026-11-27",
+    "method": "differential-diagnosis-first authoring from open-access literature read in this session; no LLM API call, no sampling parameters, no image/label/metric/VAL/TEST input",
+    "clinical_expert_validation": false,
+    "GPT4": false
+   },
+   "encoded_field": "description"
+  },
+  {
+   "concept_id": "D.0.mild_mass_effect_for_size",
+   "target_class": "glioma tumor",
+   "applicable_classes": [
+    0
+   ],
+   "description": "A large region of abnormal brain tissue that causes relatively mild displacement of surrounding structures for its size, reflecting infiltrative growth.",
+   "discriminative_axis": "relationship with surrounding brain tissue / mass effect",
+   "competing_classes": [
+    "meningioma tumor"
+   ],
+   "competing_class_ids": [
+    1
+   ],
+   "discriminative_rationale": "Infiltrative intra-axial growth produces less mass effect for its size than expansile extra-axial masses.",
+   "medical_evidence": "RA: primary brain tumors often have less mass effect for their size than expected because of infiltrative growth, unlike meningiomas or schwannomas, which have more mass effect due to expansile growth.",
+   "source_ids": [
+    "RA_SYSTEMATIC"
+   ],
+   "source_url": [
+    "https://radiologyassistant.nl/neuroradiology/brain-tumor/systematic-approach"
+   ],
+   "limitations": "Relative, size-dependent judgement; high-grade gliomas with edema can produce marked mass effect and midline shift (RMC example).",
+   "sequence_or_view_dependencies": "2D slice: depends on slice position and imaging plane (axial/coronal/sagittal); BTMRI acquisition plane and sequence are not recorded per image",
+   "knowledge_level": "S_specific",
+   "semantic_family": "specific",
+   "bank": "S_specific",
+   "verification_status": "literature_supported_self_reviewed_not_expert_validated",
+   "accepted": true,
+   "primary_eligible": true,
+   "name_free": true,
+   "evidence_sources": [
+    {
+     "source_id": "RA_SYSTEMATIC",
+     "citation": "Smithuis R, Montanera W. Systematic Approach to Brain Tumors. The Radiology Assistant (Radiological Society of the Netherlands)",
+     "url": "https://radiologyassistant.nl/neuroradiology/brain-tumor/systematic-approach",
+     "type": "authoritative radiology teaching reference"
+    }
+   ],
+   "generator_provenance": {
+    "author": "Claude (Anthropic), model claude-opus-5-5, authored in a Claude Code session",
+    "date": "2026-11-27",
+    "method": "differential-diagnosis-first authoring from open-access literature read in this session; no LLM API call, no sampling parameters, no image/label/metric/VAL/TEST input",
+    "clinical_expert_validation": false,
+    "GPT4": false
+   },
+   "encoded_field": "description"
+  },
+  {
+   "concept_id": "D.1.broad_dural_base",
+   "target_class": "meningioma tumor",
+   "applicable_classes": [
+    1
+   ],
+   "description": "A rounded extra-axial mass with a broad base attached to the dura along the inner skull surface or the falx.",
+   "discriminative_axis": "lesion center / extra-axial dural attachment",
+   "competing_classes": [
+    "glioma tumor",
+    "pituitary tumor",
+    "normal brain"
+   ],
+   "competing_class_ids": [
+    0,
+    2,
+    3
+   ],
+   "discriminative_rationale": "Dural attachment places the lesion outside the brain parenchyma and away from the sellar center.",
+   "medical_evidence": "Watts 2014: meningiomas typically have a broad-based dural attachment. RA: a broad dural base is a sign of extra-axial origin, typically seen in meningiomas.",
+   "source_ids": [
+    "WATTS2014",
+    "RA_SYSTEMATIC"
+   ],
+   "source_url": [
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC3948902/",
+    "https://radiologyassistant.nl/neuroradiology/brain-tumor/systematic-approach"
+   ],
+   "limitations": "Other extra-axial lesions (e.g. dural metastases, lymphoma) can be dural based; intraventricular meningiomas lack a convexity dural base (Watts 2014).",
+   "sequence_or_view_dependencies": "2D slice: depends on slice position and imaging plane (axial/coronal/sagittal); BTMRI acquisition plane and sequence are not recorded per image",
+   "knowledge_level": "S_specific",
+   "semantic_family": "specific",
+   "bank": "S_specific",
+   "verification_status": "literature_supported_self_reviewed_not_expert_validated",
+   "accepted": true,
+   "primary_eligible": true,
+   "name_free": true,
+   "evidence_sources": [
+    {
+     "source_id": "WATTS2014",
+     "citation": "Watts J, Box G, Galvin A, Brotchie P, Trost N, Sutherland T. Magnetic resonance imaging of meningiomas: a pictorial review. Insights Imaging. 2014;5(1):113-122. doi:10.1007/s13244-013-0302-4",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3948902/",
+     "type": "peer-reviewed neuroradiology review (open access)"
+    },
+    {
+     "source_id": "RA_SYSTEMATIC",
+     "citation": "Smithuis R, Montanera W. Systematic Approach to Brain Tumors. The Radiology Assistant (Radiological Society of the Netherlands)",
+     "url": "https://radiologyassistant.nl/neuroradiology/brain-tumor/systematic-approach",
+     "type": "authoritative radiology teaching reference"
+    }
+   ],
+   "generator_provenance": {
+    "author": "Claude (Anthropic), model claude-opus-5-5, authored in a Claude Code session",
+    "date": "2026-11-27",
+    "method": "differential-diagnosis-first authoring from open-access literature read in this session; no LLM API call, no sampling parameters, no image/label/metric/VAL/TEST input",
+    "clinical_expert_validation": false,
+    "GPT4": false
+   },
+   "encoded_field": "description"
+  },
+  {
+   "concept_id": "D.1.csf_cleft",
+   "target_class": "meningioma tumor",
+   "applicable_classes": [
+    1
+   ],
+   "description": "A thin rim of cerebrospinal fluid or trapped cortical vessels separating the mass from the underlying brain cortex.",
+   "discriminative_axis": "lesion boundary / tumor-brain interface",
+   "competing_classes": [
+    "glioma tumor"
+   ],
+   "competing_class_ids": [
+    0
+   ],
+   "discriminative_rationale": "A CSF/vessel cleft between mass and cortex indicates an extra-axial lesion, unlike an intra-axial mass surrounded by brain.",
+   "medical_evidence": "Watts 2014: a CSF cleft between tumour and underlying cortex suggests an extra-axial location; the cleft may contain CSF or entrapped cortical vessels. RA: CSF cleft illustrated as a typical extra-axial sign.",
+   "source_ids": [
+    "WATTS2014",
+    "RA_SYSTEMATIC"
+   ],
+   "source_url": [
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC3948902/",
+    "https://radiologyassistant.nl/neuroradiology/brain-tumor/systematic-approach"
+   ],
+   "limitations": "Not always visible: small lesions, slice position and adjacent edema can hide it; loss of the cleft can occur with brain invasion.",
+   "sequence_or_view_dependencies": "2D slice: depends on slice position and imaging plane (axial/coronal/sagittal); BTMRI acquisition plane and sequence are not recorded per image; best on T2-weighted images",
+   "knowledge_level": "S_specific",
+   "semantic_family": "specific",
+   "bank": "S_specific",
+   "verification_status": "literature_supported_self_reviewed_not_expert_validated",
+   "accepted": true,
+   "primary_eligible": true,
+   "name_free": true,
+   "evidence_sources": [
+    {
+     "source_id": "WATTS2014",
+     "citation": "Watts J, Box G, Galvin A, Brotchie P, Trost N, Sutherland T. Magnetic resonance imaging of meningiomas: a pictorial review. Insights Imaging. 2014;5(1):113-122. doi:10.1007/s13244-013-0302-4",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3948902/",
+     "type": "peer-reviewed neuroradiology review (open access)"
+    },
+    {
+     "source_id": "RA_SYSTEMATIC",
+     "citation": "Smithuis R, Montanera W. Systematic Approach to Brain Tumors. The Radiology Assistant (Radiological Society of the Netherlands)",
+     "url": "https://radiologyassistant.nl/neuroradiology/brain-tumor/systematic-approach",
+     "type": "authoritative radiology teaching reference"
+    }
+   ],
+   "generator_provenance": {
+    "author": "Claude (Anthropic), model claude-opus-5-5, authored in a Claude Code session",
+    "date": "2026-11-27",
+    "method": "differential-diagnosis-first authoring from open-access literature read in this session; no LLM API call, no sampling parameters, no image/label/metric/VAL/TEST input",
+    "clinical_expert_validation": false,
+    "GPT4": false
+   },
+   "encoded_field": "description"
+  },
+  {
+   "concept_id": "D.1.inward_cortical_displacement",
+   "target_class": "meningioma tumor",
+   "applicable_classes": [
+    1
+   ],
+   "description": "A mass compressing the brain from outside, pushing the cortical grey matter inward and widening the adjacent subarachnoid space.",
+   "discriminative_axis": "relationship with surrounding brain tissue",
+   "competing_classes": [
+    "glioma tumor"
+   ],
+   "competing_class_ids": [
+    0
+   ],
+   "discriminative_rationale": "Expansile extrinsic compression displaces cortex inward, the opposite of intra-axial expansion of gyri.",
+   "medical_evidence": "Watts 2014: if sufficiently large, meningiomas cause inward displacement of the cortical grey matter. RA: the subarachnoid space is widened because an extra-axial lesion pushes the brain away; grey matter lies between lesion and white matter.",
+   "source_ids": [
+    "WATTS2014",
+    "RA_SYSTEMATIC"
+   ],
+   "source_url": [
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC3948902/",
+    "https://radiologyassistant.nl/neuroradiology/brain-tumor/systematic-approach"
+   ],
+   "limitations": "Small lesions may not deform the cortex; other extra-axial masses share this sign.",
+   "sequence_or_view_dependencies": "2D slice: depends on slice position and imaging plane (axial/coronal/sagittal); BTMRI acquisition plane and sequence are not recorded per image",
+   "knowledge_level": "S_specific",
+   "semantic_family": "specific",
+   "bank": "S_specific",
+   "verification_status": "literature_supported_self_reviewed_not_expert_validated",
+   "accepted": true,
+   "primary_eligible": true,
+   "name_free": true,
+   "evidence_sources": [
+    {
+     "source_id": "WATTS2014",
+     "citation": "Watts J, Box G, Galvin A, Brotchie P, Trost N, Sutherland T. Magnetic resonance imaging of meningiomas: a pictorial review. Insights Imaging. 2014;5(1):113-122. doi:10.1007/s13244-013-0302-4",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3948902/",
+     "type": "peer-reviewed neuroradiology review (open access)"
+    },
+    {
+     "source_id": "RA_SYSTEMATIC",
+     "citation": "Smithuis R, Montanera W. Systematic Approach to Brain Tumors. The Radiology Assistant (Radiological Society of the Netherlands)",
+     "url": "https://radiologyassistant.nl/neuroradiology/brain-tumor/systematic-approach",
+     "type": "authoritative radiology teaching reference"
+    }
+   ],
+   "generator_provenance": {
+    "author": "Claude (Anthropic), model claude-opus-5-5, authored in a Claude Code session",
+    "date": "2026-11-27",
+    "method": "differential-diagnosis-first authoring from open-access literature read in this session; no LLM API call, no sampling parameters, no image/label/metric/VAL/TEST input",
+    "clinical_expert_validation": false,
+    "GPT4": false
+   },
+   "encoded_field": "description"
+  },
+  {
+   "concept_id": "D.1.circumscribed_homogeneous",
+   "target_class": "meningioma tumor",
+   "applicable_classes": [
+    1
+   ],
+   "description": "A smoothly marginated, well-circumscribed mass with fairly uniform internal signal and, when contrast is given, typically avid homogeneous enhancement.",
+   "discriminative_axis": "lesion boundary and morphology",
+   "competing_classes": [
+    "glioma tumor"
+   ],
+   "competing_class_ids": [
+    0
+   ],
+   "discriminative_rationale": "A sharp margin and uniform appearance contrast with ill-defined or necrotic intra-axial masses.",
+   "medical_evidence": "Watts 2014: meningiomas typically show avid homogeneous enhancement; figures describe well-circumscribed homogeneously enhancing masses. RA: extra-axial tumors lack a blood-brain barrier, so most enhance homogeneously.",
+   "source_ids": [
+    "WATTS2014",
+    "RA_SYSTEMATIC"
+   ],
+   "source_url": [
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC3948902/",
+    "https://radiologyassistant.nl/neuroradiology/brain-tumor/systematic-approach"
+   ],
+   "limitations": "Heterogeneity occurs with necrosis, calcification, cysts or atypical subtypes (Watts 2014); pituitary macroadenomas can also be circumscribed and homogeneous (Endotext).",
+   "sequence_or_view_dependencies": "2D slice: depends on slice position and imaging plane (axial/coronal/sagittal); BTMRI acquisition plane and sequence are not recorded per image; enhancement statement applies only to contrast-enhanced images",
+   "knowledge_level": "S_specific",
+   "semantic_family": "specific",
+   "bank": "S_specific",
+   "verification_status": "literature_supported_self_reviewed_not_expert_validated",
+   "accepted": true,
+   "primary_eligible": true,
+   "name_free": true,
+   "evidence_sources": [
+    {
+     "source_id": "WATTS2014",
+     "citation": "Watts J, Box G, Galvin A, Brotchie P, Trost N, Sutherland T. Magnetic resonance imaging of meningiomas: a pictorial review. Insights Imaging. 2014;5(1):113-122. doi:10.1007/s13244-013-0302-4",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3948902/",
+     "type": "peer-reviewed neuroradiology review (open access)"
+    },
+    {
+     "source_id": "RA_SYSTEMATIC",
+     "citation": "Smithuis R, Montanera W. Systematic Approach to Brain Tumors. The Radiology Assistant (Radiological Society of the Netherlands)",
+     "url": "https://radiologyassistant.nl/neuroradiology/brain-tumor/systematic-approach",
+     "type": "authoritative radiology teaching reference"
+    }
+   ],
+   "generator_provenance": {
+    "author": "Claude (Anthropic), model claude-opus-5-5, authored in a Claude Code session",
+    "date": "2026-11-27",
+    "method": "differential-diagnosis-first authoring from open-access literature read in this session; no LLM API call, no sampling parameters, no image/label/metric/VAL/TEST input",
+    "clinical_expert_validation": false,
+    "GPT4": false
+   },
+   "encoded_field": "description"
+  },
+  {
+   "concept_id": "D.1.dural_tail",
+   "target_class": "meningioma tumor",
+   "applicable_classes": [
+    1
+   ],
+   "description": "A tapering strip of thickened dura extending away from the edge of the mass along the adjacent meningeal surface.",
+   "discriminative_axis": "anatomical landmark / dural relationship",
+   "competing_classes": [
+    "glioma tumor",
+    "pituitary tumor"
+   ],
+   "competing_class_ids": [
+    0,
+    2
+   ],
+   "discriminative_rationale": "A dural tail favors a dura-based extra-axial mass rather than a parenchymal or intrasellar lesion.",
+   "medical_evidence": "Watts 2014: MRI may identify the dural tail (dural enhancement extending away from the lesion); common in meningiomas but not specific (also metastases, glial tumours, lymphoma). RA: dural tail of enhancement typical of meningiomas.",
+   "source_ids": [
+    "WATTS2014",
+    "RA_SYSTEMATIC"
+   ],
+   "source_url": [
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC3948902/",
+    "https://radiologyassistant.nl/neuroradiology/brain-tumor/systematic-approach"
+   ],
+   "limitations": "Not specific and not always present; essentially requires contrast-enhanced imaging.",
+   "sequence_or_view_dependencies": "2D slice: depends on slice position and imaging plane (axial/coronal/sagittal); BTMRI acquisition plane and sequence are not recorded per image; contrast-enhanced T1 required for conspicuity",
+   "knowledge_level": "S_specific",
+   "semantic_family": "specific",
+   "bank": "S_specific",
+   "verification_status": "literature_supported_self_reviewed_not_expert_validated",
+   "accepted": true,
+   "primary_eligible": true,
+   "name_free": true,
+   "evidence_sources": [
+    {
+     "source_id": "WATTS2014",
+     "citation": "Watts J, Box G, Galvin A, Brotchie P, Trost N, Sutherland T. Magnetic resonance imaging of meningiomas: a pictorial review. Insights Imaging. 2014;5(1):113-122. doi:10.1007/s13244-013-0302-4",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3948902/",
+     "type": "peer-reviewed neuroradiology review (open access)"
+    },
+    {
+     "source_id": "RA_SYSTEMATIC",
+     "citation": "Smithuis R, Montanera W. Systematic Approach to Brain Tumors. The Radiology Assistant (Radiological Society of the Netherlands)",
+     "url": "https://radiologyassistant.nl/neuroradiology/brain-tumor/systematic-approach",
+     "type": "authoritative radiology teaching reference"
+    }
+   ],
+   "generator_provenance": {
+    "author": "Claude (Anthropic), model claude-opus-5-5, authored in a Claude Code session",
+    "date": "2026-11-27",
+    "method": "differential-diagnosis-first authoring from open-access literature read in this session; no LLM API call, no sampling parameters, no image/label/metric/VAL/TEST input",
+    "clinical_expert_validation": false,
+    "GPT4": false
+   },
+   "encoded_field": "description"
+  },
+  {
+   "concept_id": "D.1.convexity_falx_sphenoid_location",
+   "target_class": "meningioma tumor",
+   "applicable_classes": [
+    1
+   ],
+   "description": "A mass along the cerebral convexity, parasagittal falx or sphenoid wing, sometimes with thickening of the adjacent skull bone.",
+   "discriminative_axis": "anatomical localization / bony relationship",
+   "competing_classes": [
+    "glioma tumor",
+    "pituitary tumor"
+   ],
+   "competing_class_ids": [
+    0,
+    2
+   ],
+   "discriminative_rationale": "Typical sites are on the brain surface and dural reflections, away from lobar white matter and the sellar center; adjacent hyperostosis indicates a dura-bone origin.",
+   "medical_evidence": "Watts 2014: most common locations are the parasagittal convexity, lateral convexity, sphenoid wing, middle cranial fossa and olfactory groove; hyperostosis is most common with skull-base and anterior fossa tumours. RA: hyperostosis of adjacent bone as an extra-axial sign.",
+   "source_ids": [
+    "WATTS2014",
+    "RA_SYSTEMATIC"
+   ],
+   "source_url": [
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC3948902/",
+    "https://radiologyassistant.nl/neuroradiology/brain-tumor/systematic-approach"
+   ],
+   "limitations": "Meningiomas also occur in suprasellar, intraventricular and other sites (Watts 2014), which can overlap the sellar region; bone thickening is often not visible on MRI.",
+   "sequence_or_view_dependencies": "2D slice: depends on slice position and imaging plane (axial/coronal/sagittal); BTMRI acquisition plane and sequence are not recorded per image",
+   "knowledge_level": "S_specific",
+   "semantic_family": "specific",
+   "bank": "S_specific",
+   "verification_status": "literature_supported_self_reviewed_not_expert_validated",
+   "accepted": true,
+   "primary_eligible": true,
+   "name_free": true,
+   "evidence_sources": [
+    {
+     "source_id": "WATTS2014",
+     "citation": "Watts J, Box G, Galvin A, Brotchie P, Trost N, Sutherland T. Magnetic resonance imaging of meningiomas: a pictorial review. Insights Imaging. 2014;5(1):113-122. doi:10.1007/s13244-013-0302-4",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3948902/",
+     "type": "peer-reviewed neuroradiology review (open access)"
+    },
+    {
+     "source_id": "RA_SYSTEMATIC",
+     "citation": "Smithuis R, Montanera W. Systematic Approach to Brain Tumors. The Radiology Assistant (Radiological Society of the Netherlands)",
+     "url": "https://radiologyassistant.nl/neuroradiology/brain-tumor/systematic-approach",
+     "type": "authoritative radiology teaching reference"
+    }
+   ],
+   "generator_provenance": {
+    "author": "Claude (Anthropic), model claude-opus-5-5, authored in a Claude Code session",
+    "date": "2026-11-27",
+    "method": "differential-diagnosis-first authoring from open-access literature read in this session; no LLM API call, no sampling parameters, no image/label/metric/VAL/TEST input",
+    "clinical_expert_validation": false,
+    "GPT4": false
+   },
+   "encoded_field": "description"
+  },
+  {
+   "concept_id": "D.2.sellar_center",
+   "target_class": "pituitary tumor",
+   "applicable_classes": [
+    2
+   ],
+   "description": "A mass centered within the sella turcica at the skull base, below the brain and between the cavernous sinuses.",
+   "discriminative_axis": "lesion center / anatomical localization",
+   "competing_classes": [
+    "glioma tumor",
+    "meningioma tumor",
+    "normal brain"
+   ],
+   "competing_class_ids": [
+    0,
+    1,
+    3
+   ],
+   "discriminative_rationale": "A sellar-centered lesion lies below the cerebral hemispheres, unlike lobar intra-axial or convexity dural-based masses; lesion-free studies show only a small gland.",
+   "medical_evidence": "Endotext: the pituitary gland sits within the sella turcica, bounded laterally by the cavernous sinuses; pituitary adenomas are by far the most common mass lesion of the sella and parasellar region.",
+   "source_ids": [
+    "EVANSON_ENDOTEXT"
+   ],
+   "source_url": [
+    "https://www.ncbi.nlm.nih.gov/books/NBK279161/"
+   ],
+   "limitations": "Other sellar lesions (e.g. craniopharyngioma, Rathke cleft cyst, sellar-region meningioma) share the location; axial slices above the sella will not show it.",
+   "sequence_or_view_dependencies": "2D slice: depends on slice position and imaging plane (axial/coronal/sagittal); BTMRI acquisition plane and sequence are not recorded per image; sagittal and coronal midline slices are most informative",
+   "knowledge_level": "S_specific",
+   "semantic_family": "specific",
+   "bank": "S_specific",
+   "verification_status": "literature_supported_self_reviewed_not_expert_validated",
+   "accepted": true,
+   "primary_eligible": true,
+   "name_free": true,
+   "evidence_sources": [
+    {
+     "source_id": "EVANSON_ENDOTEXT",
+     "citation": "Evanson J. Radiology of the Pituitary. In: Feingold KR, et al., eds. Endotext. MDText.com; updated 2023-09-14. NCBI Bookshelf NBK279161",
+     "url": "https://www.ncbi.nlm.nih.gov/books/NBK279161/",
+     "type": "Endotext chapter"
+    }
+   ],
+   "generator_provenance": {
+    "author": "Claude (Anthropic), model claude-opus-5-5, authored in a Claude Code session",
+    "date": "2026-11-27",
+    "method": "differential-diagnosis-first authoring from open-access literature read in this session; no LLM API call, no sampling parameters, no image/label/metric/VAL/TEST input",
+    "clinical_expert_validation": false,
+    "GPT4": false
+   },
+   "encoded_field": "description"
+  },
+  {
+   "concept_id": "D.2.expanded_sella_floor_remodeling",
+   "target_class": "pituitary tumor",
+   "applicable_classes": [
+    2
+   ],
+   "description": "An enlarged sella turcica with expansion, remodeling or depression of the bony sellar floor by an intrasellar mass.",
+   "discriminative_axis": "structural abnormality / bony landmark",
+   "competing_classes": [
+    "meningioma tumor",
+    "normal brain"
+   ],
+   "competing_class_ids": [
+    1,
+    3
+   ],
+   "discriminative_rationale": "Sellar enlargement indicates a mass arising within the fossa, unlike a suprasellar or convexity extra-axial mass or a normal-sized sella.",
+   "medical_evidence": "Endotext: in macroadenoma figures the sella is enlarged; local remodeling or depression of the sellar floor is also a useful feature to identify microadenomas.",
+   "source_ids": [
+    "EVANSON_ENDOTEXT"
+   ],
+   "source_url": [
+    "https://www.ncbi.nlm.nih.gov/books/NBK279161/"
+   ],
+   "limitations": "Small lesions may not change the sella; empty sella and other intrasellar lesions also expand it.",
+   "sequence_or_view_dependencies": "2D slice: depends on slice position and imaging plane (axial/coronal/sagittal); BTMRI acquisition plane and sequence are not recorded per image; best on sagittal or coronal midline slices",
+   "knowledge_level": "S_specific",
+   "semantic_family": "specific",
+   "bank": "S_specific",
+   "verification_status": "literature_supported_self_reviewed_not_expert_validated",
+   "accepted": true,
+   "primary_eligible": true,
+   "name_free": true,
+   "evidence_sources": [
+    {
+     "source_id": "EVANSON_ENDOTEXT",
+     "citation": "Evanson J. Radiology of the Pituitary. In: Feingold KR, et al., eds. Endotext. MDText.com; updated 2023-09-14. NCBI Bookshelf NBK279161",
+     "url": "https://www.ncbi.nlm.nih.gov/books/NBK279161/",
+     "type": "Endotext chapter"
+    }
+   ],
+   "generator_provenance": {
+    "author": "Claude (Anthropic), model claude-opus-5-5, authored in a Claude Code session",
+    "date": "2026-11-27",
+    "method": "differential-diagnosis-first authoring from open-access literature read in this session; no LLM API call, no sampling parameters, no image/label/metric/VAL/TEST input",
+    "clinical_expert_validation": false,
+    "GPT4": false
+   },
+   "encoded_field": "description"
+  },
+  {
+   "concept_id": "D.2.suprasellar_waist",
+   "target_class": "pituitary tumor",
+   "applicable_classes": [
+    2
+   ],
+   "description": "A mass rising from the sella into the suprasellar cistern with a waisted, figure-of-eight outline at the diaphragma sellae.",
+   "discriminative_axis": "lesion morphology / anatomical landmark",
+   "competing_classes": [
+    "glioma tumor",
+    "meningioma tumor"
+   ],
+   "competing_class_ids": [
+    0,
+    1
+   ],
+   "discriminative_rationale": "A waist at the diaphragma sellae indicates upward growth from within the sella, a configuration not expected for hemispheric or convexity masses.",
+   "medical_evidence": "Endotext: macroadenomas with a large suprasellar component characteristically show 'waisting' as they pass through the diaphragma sellae.",
+   "source_ids": [
+    "EVANSON_ENDOTEXT"
+   ],
+   "source_url": [
+    "https://www.ncbi.nlm.nih.gov/books/NBK279161/"
+   ],
+   "limitations": "Only in lesions with substantial suprasellar extension; depends on coronal or sagittal plane.",
+   "sequence_or_view_dependencies": "2D slice: depends on slice position and imaging plane (axial/coronal/sagittal); BTMRI acquisition plane and sequence are not recorded per image; coronal or sagittal plane needed",
+   "knowledge_level": "S_specific",
+   "semantic_family": "specific",
+   "bank": "S_specific",
+   "verification_status": "literature_supported_self_reviewed_not_expert_validated",
+   "accepted": true,
+   "primary_eligible": true,
+   "name_free": true,
+   "evidence_sources": [
+    {
+     "source_id": "EVANSON_ENDOTEXT",
+     "citation": "Evanson J. Radiology of the Pituitary. In: Feingold KR, et al., eds. Endotext. MDText.com; updated 2023-09-14. NCBI Bookshelf NBK279161",
+     "url": "https://www.ncbi.nlm.nih.gov/books/NBK279161/",
+     "type": "Endotext chapter"
+    }
+   ],
+   "generator_provenance": {
+    "author": "Claude (Anthropic), model claude-opus-5-5, authored in a Claude Code session",
+    "date": "2026-11-27",
+    "method": "differential-diagnosis-first authoring from open-access literature read in this session; no LLM API call, no sampling parameters, no image/label/metric/VAL/TEST input",
+    "clinical_expert_validation": false,
+    "GPT4": false
+   },
+   "encoded_field": "description"
+  },
+  {
+   "concept_id": "D.2.optic_chiasm_elevation",
+   "target_class": "pituitary tumor",
+   "applicable_classes": [
+    2
+   ],
+   "description": "A sellar mass extending upward that elevates, stretches or compresses the optic chiasm above the pituitary fossa.",
+   "discriminative_axis": "relationship with anatomical landmark",
+   "competing_classes": [
+    "glioma tumor",
+    "normal brain"
+   ],
+   "competing_class_ids": [
+    0,
+    3
+   ],
+   "discriminative_rationale": "Upward displacement of the chiasm from below is specific to the sellar region and absent in lesion-free studies.",
+   "medical_evidence": "Endotext: macroadenomas extend superiorly into the suprasellar cistern and impinge on the optic nerves/chiasm; the chiasm is seen stretched and deformed over the adenoma surface.",
+   "source_ids": [
+    "EVANSON_ENDOTEXT"
+   ],
+   "source_url": [
+    "https://www.ncbi.nlm.nih.gov/books/NBK279161/"
+   ],
+   "limitations": "Requires suprasellar extension and a slice through the chiasm; suprasellar meningiomas and craniopharyngiomas can also affect the chiasm.",
+   "sequence_or_view_dependencies": "2D slice: depends on slice position and imaging plane (axial/coronal/sagittal); BTMRI acquisition plane and sequence are not recorded per image; coronal or sagittal plane needed",
+   "knowledge_level": "S_specific",
+   "semantic_family": "specific",
+   "bank": "S_specific",
+   "verification_status": "literature_supported_self_reviewed_not_expert_validated",
+   "accepted": true,
+   "primary_eligible": true,
+   "name_free": true,
+   "evidence_sources": [
+    {
+     "source_id": "EVANSON_ENDOTEXT",
+     "citation": "Evanson J. Radiology of the Pituitary. In: Feingold KR, et al., eds. Endotext. MDText.com; updated 2023-09-14. NCBI Bookshelf NBK279161",
+     "url": "https://www.ncbi.nlm.nih.gov/books/NBK279161/",
+     "type": "Endotext chapter"
+    }
+   ],
+   "generator_provenance": {
+    "author": "Claude (Anthropic), model claude-opus-5-5, authored in a Claude Code session",
+    "date": "2026-11-27",
+    "method": "differential-diagnosis-first authoring from open-access literature read in this session; no LLM API call, no sampling parameters, no image/label/metric/VAL/TEST input",
+    "clinical_expert_validation": false,
+    "GPT4": false
+   },
+   "encoded_field": "description"
+  },
+  {
+   "concept_id": "D.2.cavernous_sinus_extension",
+   "target_class": "pituitary tumor",
+   "applicable_classes": [
+    2
+   ],
+   "description": "A sellar mass extending laterally to deform or surround the cavernous sinus and the internal carotid artery beside the pituitary fossa.",
+   "discriminative_axis": "relationship with anatomical landmark",
+   "competing_classes": [
+    "glioma tumor",
+    "meningioma tumor"
+   ],
+   "competing_class_ids": [
+    0,
+    1
+   ],
+   "discriminative_rationale": "Lateral growth from the sella into the cavernous sinus differs from hemispheric parenchymal spread; parasellar meningiomas are the main overlap.",
+   "medical_evidence": "Endotext: lateral growth of a macroadenoma deforms the cavernous sinus and adenomas can invade it; tumor lateral to the cavernous carotid artery indicates cavernous sinus involvement.",
+   "source_ids": [
+    "EVANSON_ENDOTEXT"
+   ],
+   "source_url": [
+    "https://www.ncbi.nlm.nih.gov/books/NBK279161/"
+   ],
+   "limitations": "Present only in a subset; parasellar meningiomas can also involve the cavernous sinus (RA example of a cavernous-region meningioma).",
+   "sequence_or_view_dependencies": "2D slice: depends on slice position and imaging plane (axial/coronal/sagittal); BTMRI acquisition plane and sequence are not recorded per image; best on coronal images",
+   "knowledge_level": "S_specific",
+   "semantic_family": "specific",
+   "bank": "S_specific",
+   "verification_status": "literature_supported_self_reviewed_not_expert_validated",
+   "accepted": true,
+   "primary_eligible": true,
+   "name_free": true,
+   "evidence_sources": [
+    {
+     "source_id": "EVANSON_ENDOTEXT",
+     "citation": "Evanson J. Radiology of the Pituitary. In: Feingold KR, et al., eds. Endotext. MDText.com; updated 2023-09-14. NCBI Bookshelf NBK279161",
+     "url": "https://www.ncbi.nlm.nih.gov/books/NBK279161/",
+     "type": "Endotext chapter"
+    }
+   ],
+   "generator_provenance": {
+    "author": "Claude (Anthropic), model claude-opus-5-5, authored in a Claude Code session",
+    "date": "2026-11-27",
+    "method": "differential-diagnosis-first authoring from open-access literature read in this session; no LLM API call, no sampling parameters, no image/label/metric/VAL/TEST input",
+    "clinical_expert_validation": false,
+    "GPT4": false
+   },
+   "encoded_field": "description"
+  },
+  {
+   "concept_id": "D.2.focal_intraglandular_lesion",
+   "target_class": "pituitary tumor",
+   "applicable_classes": [
+    2
+   ],
+   "description": "A small focal region of differing signal within the pituitary gland, with asymmetric gland contour or focal remodeling of the sellar floor.",
+   "discriminative_axis": "lesion morphology (small intrasellar lesion)",
+   "competing_classes": [
+    "normal brain"
+   ],
+   "competing_class_ids": [
+    3
+   ],
+   "discriminative_rationale": "Covers small lesions confined to the gland, distinguishing them from a uniformly small gland without focal abnormality.",
+   "medical_evidence": "Endotext: microadenomas are confined to the sella and are sometimes identified as an area of lower T1 signal than normal pituitary tissue; local remodeling of the sellar floor helps identify them.",
+   "source_ids": [
+    "EVANSON_ENDOTEXT"
+   ],
+   "source_url": [
+    "https://www.ncbi.nlm.nih.gov/books/NBK279161/"
+   ],
+   "limitations": "Often subtle and frequently only visible on dedicated dynamic contrast imaging; may be invisible on a single 2D slice; the BTMRI pituitary label is not assumed to be any particular size or subtype.",
+   "sequence_or_view_dependencies": "2D slice: depends on slice position and imaging plane (axial/coronal/sagittal); BTMRI acquisition plane and sequence are not recorded per image; dedicated coronal pituitary imaging improves visibility",
+   "knowledge_level": "S_specific",
+   "semantic_family": "specific",
+   "bank": "S_specific",
+   "verification_status": "literature_supported_self_reviewed_not_expert_validated",
+   "accepted": true,
+   "primary_eligible": true,
+   "name_free": true,
+   "evidence_sources": [
+    {
+     "source_id": "EVANSON_ENDOTEXT",
+     "citation": "Evanson J. Radiology of the Pituitary. In: Feingold KR, et al., eds. Endotext. MDText.com; updated 2023-09-14. NCBI Bookshelf NBK279161",
+     "url": "https://www.ncbi.nlm.nih.gov/books/NBK279161/",
+     "type": "Endotext chapter"
+    }
+   ],
+   "generator_provenance": {
+    "author": "Claude (Anthropic), model claude-opus-5-5, authored in a Claude Code session",
+    "date": "2026-11-27",
+    "method": "differential-diagnosis-first authoring from open-access literature read in this session; no LLM API call, no sampling parameters, no image/label/metric/VAL/TEST input",
+    "clinical_expert_validation": false,
+    "GPT4": false
+   },
+   "encoded_field": "description"
+  },
+  {
+   "concept_id": "D.3.midline_symmetry",
+   "target_class": "normal brain",
+   "applicable_classes": [
+    3
+   ],
+   "description": "Symmetric cerebral hemispheres with the falx and septum pellucidum lying in the midline without lateral displacement.",
+   "discriminative_axis": "structural symmetry / midline landmark",
+   "competing_classes": [
+    "glioma tumor",
+    "meningioma tumor"
+   ],
+   "competing_class_ids": [
+    0,
+    1
+   ],
+   "discriminative_rationale": "Mass lesions can displace midline structures; a centered midline is typical of a lesion-free study.",
+   "medical_evidence": "StatPearls: the falx cerebri spans the length of the hemispheres in the longitudinal fissure; uncompensated mass effect from tumor displaces brain under the falx. RMC: space-occupying lesions progress to displacement of midline structures.",
+   "source_ids": [
+    "STATPEARLS_SUBFALCINE",
+    "RMC_MASS_EFFECT"
+   ],
+   "source_url": [
+    "https://www.ncbi.nlm.nih.gov/books/NBK536946/",
+    "https://www.radiologymasterclass.co.uk/tutorials/ct/ct_acute_brain/ct_brain_mass_effect"
+   ],
+   "limitations": "A centered midline does not exclude a lesion (small, sellar or infiltrative lesions may not shift the midline); head tilt can mimic asymmetry.",
+   "sequence_or_view_dependencies": "2D slice: depends on slice position and imaging plane (axial/coronal/sagittal); BTMRI acquisition plane and sequence are not recorded per image; most applicable to axial and coronal slices",
+   "knowledge_level": "S_specific",
+   "semantic_family": "specific",
+   "bank": "S_specific",
+   "verification_status": "literature_supported_self_reviewed_not_expert_validated",
+   "accepted": true,
+   "primary_eligible": true,
+   "name_free": true,
+   "evidence_sources": [
+    {
+     "source_id": "STATPEARLS_SUBFALCINE",
+     "citation": "Kostecki K, De Jesus O, Pearson-Shaver AL. Subfalcine Herniation. StatPearls. NCBI Bookshelf NBK536946",
+     "url": "https://www.ncbi.nlm.nih.gov/books/NBK536946/",
+     "type": "clinical reference (StatPearls)"
+    },
+    {
+     "source_id": "RMC_MASS_EFFECT",
+     "citation": "Radiology Masterclass. Acute CT Brain tutorial - Mass effect",
+     "url": "https://www.radiologymasterclass.co.uk/tutorials/ct/ct_acute_brain/ct_brain_mass_effect",
+     "type": "radiology teaching reference (CT-based description of anatomical mass-effect signs)"
+    }
+   ],
+   "generator_provenance": {
+    "author": "Claude (Anthropic), model claude-opus-5-5, authored in a Claude Code session",
+    "date": "2026-11-27",
+    "method": "differential-diagnosis-first authoring from open-access literature read in this session; no LLM API call, no sampling parameters, no image/label/metric/VAL/TEST input",
+    "clinical_expert_validation": false,
+    "GPT4": false
+   },
+   "encoded_field": "description"
+  },
+  {
+   "concept_id": "D.3.preserved_sulcal_pattern",
+   "target_class": "normal brain",
+   "applicable_classes": [
+    3
+   ],
+   "description": "Cortical gyri and sulci with a regular pattern over both hemispheres, the sulci containing visible cerebrospinal fluid without focal effacement.",
+   "discriminative_axis": "relationship with surrounding brain tissue / mass effect absence",
+   "competing_classes": [
+    "glioma tumor",
+    "meningioma tumor"
+   ],
+   "competing_class_ids": [
+    0,
+    1
+   ],
+   "discriminative_rationale": "Sulcal effacement adjacent to a lesion is an early mass-effect sign; preserved sulci favor a lesion-free slice.",
+   "medical_evidence": "RMC: effacement of sulci adjacent to a lesion is the first stage of mass effect; illustrated by comparison with the contralateral side showing normal sulci.",
+   "source_ids": [
+    "RMC_MASS_EFFECT"
+   ],
+   "source_url": [
+    "https://www.radiologymasterclass.co.uk/tutorials/ct/ct_acute_brain/ct_brain_mass_effect"
+   ],
+   "limitations": "Absence of sulcal effacement does not prove the absence of a lesion; sulcal prominence varies with age and slice level. Source is CT-based; the anatomical sign is modality-independent.",
+   "sequence_or_view_dependencies": "2D slice: depends on slice position and imaging plane (axial/coronal/sagittal); BTMRI acquisition plane and sequence are not recorded per image",
+   "knowledge_level": "S_specific",
+   "semantic_family": "specific",
+   "bank": "S_specific",
+   "verification_status": "literature_supported_self_reviewed_not_expert_validated",
+   "accepted": true,
+   "primary_eligible": true,
+   "name_free": true,
+   "evidence_sources": [
+    {
+     "source_id": "RMC_MASS_EFFECT",
+     "citation": "Radiology Masterclass. Acute CT Brain tutorial - Mass effect",
+     "url": "https://www.radiologymasterclass.co.uk/tutorials/ct/ct_acute_brain/ct_brain_mass_effect",
+     "type": "radiology teaching reference (CT-based description of anatomical mass-effect signs)"
+    }
+   ],
+   "generator_provenance": {
+    "author": "Claude (Anthropic), model claude-opus-5-5, authored in a Claude Code session",
+    "date": "2026-11-27",
+    "method": "differential-diagnosis-first authoring from open-access literature read in this session; no LLM API call, no sampling parameters, no image/label/metric/VAL/TEST input",
+    "clinical_expert_validation": false,
+    "GPT4": false
+   },
+   "encoded_field": "description"
+  },
+  {
+   "concept_id": "D.3.symmetric_uncompressed_ventricles",
+   "target_class": "normal brain",
+   "applicable_classes": [
+    3
+   ],
+   "description": "Lateral ventricles of symmetric size and shape with smooth contours that are not compressed, effaced or displaced.",
+   "discriminative_axis": "anatomical landmark (ventricular system)",
+   "competing_classes": [
+    "glioma tumor",
+    "meningioma tumor"
+   ],
+   "competing_class_ids": [
+    0,
+    1
+   ],
+   "discriminative_rationale": "Ventricular effacement and displacement follow mass effect; symmetric ventricles are expected in a lesion-free brain.",
+   "medical_evidence": "RMC: sulcal effacement is followed by partial or complete effacement of the adjacent ventricles, then midline displacement.",
+   "source_ids": [
+    "RMC_MASS_EFFECT"
+   ],
+   "source_url": [
+    "https://www.radiologymasterclass.co.uk/tutorials/ct/ct_acute_brain/ct_brain_mass_effect"
+   ],
+   "limitations": "Mild ventricular asymmetry is a common normal variant; small lesions do not affect the ventricles. Source is CT-based.",
+   "sequence_or_view_dependencies": "2D slice: depends on slice position and imaging plane (axial/coronal/sagittal); BTMRI acquisition plane and sequence are not recorded per image; ventricles are not present on all slice levels",
+   "knowledge_level": "S_specific",
+   "semantic_family": "specific",
+   "bank": "S_specific",
+   "verification_status": "literature_supported_self_reviewed_not_expert_validated",
+   "accepted": true,
+   "primary_eligible": true,
+   "name_free": true,
+   "evidence_sources": [
+    {
+     "source_id": "RMC_MASS_EFFECT",
+     "citation": "Radiology Masterclass. Acute CT Brain tutorial - Mass effect",
+     "url": "https://www.radiologymasterclass.co.uk/tutorials/ct/ct_acute_brain/ct_brain_mass_effect",
+     "type": "radiology teaching reference (CT-based description of anatomical mass-effect signs)"
+    }
+   ],
+   "generator_provenance": {
+    "author": "Claude (Anthropic), model claude-opus-5-5, authored in a Claude Code session",
+    "date": "2026-11-27",
+    "method": "differential-diagnosis-first authoring from open-access literature read in this session; no LLM API call, no sampling parameters, no image/label/metric/VAL/TEST input",
+    "clinical_expert_validation": false,
+    "GPT4": false
+   },
+   "encoded_field": "description"
+  },
+  {
+   "concept_id": "D.3.continuous_parenchyma_grey_white",
+   "target_class": "normal brain",
+   "applicable_classes": [
+    3
+   ],
+   "description": "Continuous brain parenchyma with a preserved boundary between cortical grey matter and underlying white matter and no focal region of abnormal signal.",
+   "discriminative_axis": "lesion absence / parenchymal integrity",
+   "competing_classes": [
+    "glioma tumor"
+   ],
+   "competing_class_ids": [
+    0
+   ],
+   "discriminative_rationale": "Intra-axial masses replace or expand white matter and disturb the grey-white relationship; an intact, uniform parenchyma is typical of a lesion-free slice.",
+   "medical_evidence": "RA: localisation relies on the grey matter-white matter relationship around a lesion; most intra-axial tumors are located in the white matter. Bulakbasi 2019: diffuse gliomas produce signal abnormality infiltrating white matter.",
+   "source_ids": [
+    "RA_SYSTEMATIC",
+    "BULAKBASI2019"
+   ],
+   "source_url": [
+    "https://radiologyassistant.nl/neuroradiology/brain-tumor/systematic-approach",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC6920302/"
+   ],
+   "limitations": "Inferred as the absence of documented lesion signs, not from a source describing normal anatomy; subtle infiltrative lesions may be invisible on some sequences.",
+   "sequence_or_view_dependencies": "2D slice: depends on slice position and imaging plane (axial/coronal/sagittal); BTMRI acquisition plane and sequence are not recorded per image; grey-white contrast depends on sequence",
+   "knowledge_level": "S_specific",
+   "semantic_family": "specific",
+   "bank": "S_specific",
+   "verification_status": "literature_supported_self_reviewed_not_expert_validated",
+   "accepted": true,
+   "primary_eligible": true,
+   "name_free": true,
+   "evidence_sources": [
+    {
+     "source_id": "RA_SYSTEMATIC",
+     "citation": "Smithuis R, Montanera W. Systematic Approach to Brain Tumors. The Radiology Assistant (Radiological Society of the Netherlands)",
+     "url": "https://radiologyassistant.nl/neuroradiology/brain-tumor/systematic-approach",
+     "type": "authoritative radiology teaching reference"
+    },
+    {
+     "source_id": "BULAKBASI2019",
+     "citation": "Bulakbasi N, Paksoy Y. Advanced imaging in adult diffusely infiltrating low-grade gliomas. Insights Imaging. 2019;10:122. doi:10.1186/s13244-019-0793-8",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6920302/",
+     "type": "peer-reviewed neuroradiology review (open access)"
+    }
+   ],
+   "generator_provenance": {
+    "author": "Claude (Anthropic), model claude-opus-5-5, authored in a Claude Code session",
+    "date": "2026-11-27",
+    "method": "differential-diagnosis-first authoring from open-access literature read in this session; no LLM API call, no sampling parameters, no image/label/metric/VAL/TEST input",
+    "clinical_expert_validation": false,
+    "GPT4": false
+   },
+   "encoded_field": "description"
+  },
+  {
+   "concept_id": "D.3.small_gland_in_unexpanded_sella",
+   "target_class": "normal brain",
+   "applicable_classes": [
+    3
+   ],
+   "description": "A small pituitary gland sitting within a cup-shaped sella, with a thin midline stalk and a clear fluid space below the optic chiasm.",
+   "discriminative_axis": "anatomical landmark (sellar region)",
+   "competing_classes": [
+    "pituitary tumor"
+   ],
+   "competing_class_ids": [
+    2
+   ],
+   "discriminative_rationale": "A small gland in a normal-sized sella with a clear suprasellar space contrasts with an expanded sella or a mass extending upward to the chiasm.",
+   "medical_evidence": "Endotext: the gland sits in the cup-shaped sella turcica; above it lies a CSF space containing the optic chiasm; the stalk connects the gland to the hypothalamus; gland height normally varies with sex, adolescence and pregnancy.",
+   "source_ids": [
+    "EVANSON_ENDOTEXT"
+   ],
+   "source_url": [
+    "https://www.ncbi.nlm.nih.gov/books/NBK279161/"
+   ],
+   "limitations": "Physiological enlargement occurs in adolescence and pregnancy; the sellar region is absent on most axial slices.",
+   "sequence_or_view_dependencies": "2D slice: depends on slice position and imaging plane (axial/coronal/sagittal); BTMRI acquisition plane and sequence are not recorded per image; midline sagittal or coronal slice needed",
+   "knowledge_level": "S_specific",
+   "semantic_family": "specific",
+   "bank": "S_specific",
+   "verification_status": "literature_supported_self_reviewed_not_expert_validated",
+   "accepted": true,
+   "primary_eligible": true,
+   "name_free": true,
+   "evidence_sources": [
+    {
+     "source_id": "EVANSON_ENDOTEXT",
+     "citation": "Evanson J. Radiology of the Pituitary. In: Feingold KR, et al., eds. Endotext. MDText.com; updated 2023-09-14. NCBI Bookshelf NBK279161",
+     "url": "https://www.ncbi.nlm.nih.gov/books/NBK279161/",
+     "type": "Endotext chapter"
+    }
+   ],
+   "generator_provenance": {
+    "author": "Claude (Anthropic), model claude-opus-5-5, authored in a Claude Code session",
+    "date": "2026-11-27",
+    "method": "differential-diagnosis-first authoring from open-access literature read in this session; no LLM API call, no sampling parameters, no image/label/metric/VAL/TEST input",
+    "clinical_expert_validation": false,
+    "GPT4": false
+   },
+   "encoded_field": "description"
+  },
+  {
+   "concept_id": "D.3.smooth_brain_surface_no_dural_mass",
+   "target_class": "normal brain",
+   "applicable_classes": [
+    3
+   ],
+   "description": "A smooth brain surface closely following the inner skull and dura, with thin meninges and no mass arising from the dural lining.",
+   "discriminative_axis": "extra-axial space / dural relationship",
+   "competing_classes": [
+    "meningioma tumor"
+   ],
+   "competing_class_ids": [
+    1
+   ],
+   "discriminative_rationale": "Contrasts with a dura-based mass, CSF cleft or inward cortical displacement along the brain surface.",
+   "medical_evidence": "Watts 2014 and RA describe extra-axial dural-based masses with a broad dural base, CSF cleft and inward cortical displacement; their absence characterises the expected brain-surface appearance.",
+   "source_ids": [
+    "WATTS2014",
+    "RA_SYSTEMATIC"
+   ],
+   "source_url": [
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC3948902/",
+    "https://radiologyassistant.nl/neuroradiology/brain-tumor/systematic-approach"
+   ],
+   "limitations": "Inferred as the absence of documented extra-axial signs; does not prove absence of disease; small dural lesions can be missed on a single slice.",
+   "sequence_or_view_dependencies": "2D slice: depends on slice position and imaging plane (axial/coronal/sagittal); BTMRI acquisition plane and sequence are not recorded per image",
+   "knowledge_level": "S_specific",
+   "semantic_family": "specific",
+   "bank": "S_specific",
+   "verification_status": "literature_supported_self_reviewed_not_expert_validated",
+   "accepted": true,
+   "primary_eligible": true,
+   "name_free": true,
+   "evidence_sources": [
+    {
+     "source_id": "WATTS2014",
+     "citation": "Watts J, Box G, Galvin A, Brotchie P, Trost N, Sutherland T. Magnetic resonance imaging of meningiomas: a pictorial review. Insights Imaging. 2014;5(1):113-122. doi:10.1007/s13244-013-0302-4",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3948902/",
+     "type": "peer-reviewed neuroradiology review (open access)"
+    },
+    {
+     "source_id": "RA_SYSTEMATIC",
+     "citation": "Smithuis R, Montanera W. Systematic Approach to Brain Tumors. The Radiology Assistant (Radiological Society of the Netherlands)",
+     "url": "https://radiologyassistant.nl/neuroradiology/brain-tumor/systematic-approach",
+     "type": "authoritative radiology teaching reference"
+    }
+   ],
+   "generator_provenance": {
+    "author": "Claude (Anthropic), model claude-opus-5-5, authored in a Claude Code session",
+    "date": "2026-11-27",
+    "method": "differential-diagnosis-first authoring from open-access literature read in this session; no LLM API call, no sampling parameters, no image/label/metric/VAL/TEST input",
+    "clinical_expert_validation": false,
+    "GPT4": false
+   },
+   "encoded_field": "description"
+  }
+ ]
+}
