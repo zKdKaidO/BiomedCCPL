@@ -1,0 +1,96 @@
+{
+ "artifact_type": "biomedccpl_milestone_m3_m9_archive_validation",
+ "created_utc": "2026-11-27T10:14:10.060985+00:00",
+ "base_commit": "32571760a0ef5edcfad6c935ac1e695b26df3222",
+ "overall_status": "PASS",
+ "checks": {
+  "required_reports_present": {
+   "status": "PASS",
+   "detail": "11 reports"
+  },
+  "required_result_files_present": {
+   "status": "PASS",
+   "detail": "10 files"
+  },
+  "result_csvs_wellformed": {
+   "status": "PASS",
+   "detail": "all CSVs rectangular and non-empty"
+  },
+  "reference_values_match_stored_records": {
+   "status": "PASS",
+   "detail": "28 reference values; discrepancies: []"
+  },
+  "prediction_files_reproduce_stored_accuracy": {
+   "status": "PASS",
+   "detail": "45 M3/M5/M7 runs recomputed from logits + 30 M8/M9 runs (combined) - all equal to stored CSV"
+  },
+  "m8_m9_global_logits_identical": {
+   "status": "PASS",
+   "detail": "exact float equality of stored global_logits for 15/15 matched runs"
+  },
+  "workbook_sheets_and_values": {
+   "status": "PASS",
+   "detail": "sheets=['Research_Overview', 'Accuracy', 'Macro_F1', 'Balanced_Accuracy', 'Raw_Results', 'Stability', 'Per_Class_Recall', 'Matched_Comparison', 'Global_Local', 'Complementarity', 'Parameters_Runtime', 'Research_Decisions']; Accuracy sheet equals CSV: True"
+  },
+  "markdown_relative_links_resolve": {
+   "status": "PASS",
+   "detail": "all relative links resolve locally"
+  },
+  "markdown_link_targets_committed": {
+   "status": "PASS",
+   "detail": "every linked file/dir is committed or already tracked"
+  },
+  "generated_tables_rendered": {
+   "status": "PASS",
+   "detail": "all table markers populated"
+  },
+  "mermaid_syntax": {
+   "status": "PASS (heuristic)",
+   "detail": "7 diagrams; header, quote, bracket and subgraph balance checked; not rendered by a Mermaid engine"
+  },
+  "archived_source_matches_manifest_hashes": {
+   "status": "PASS",
+   "detail": "27 files checked; mismatches: []"
+  },
+  "no_restricted_artifacts_committed": {
+   "status": "PASS",
+   "detail": "no checkpoints, weights, archives, images (except milestone figures) or logs"
+  },
+  "no_unrelated_changes_committed": {
+   "status": "PASS",
+   "detail": "383 paths, all in the artifact manifest or the milestone folder"
+  },
+  "no_large_files": {
+   "status": "PASS",
+   "detail": "all committed files <= 5 MiB"
+  },
+  "unrelated_untracked_work_preserved_on_disk": {
+   "status": "PASS",
+   "detail": "425 untracked entries remain in the working tree (not deleted, not staged)"
+  },
+  "milestone_tools_do_not_import_torch": {
+   "status": "PASS",
+   "detail": "consolidation/workbook/table/manifest/validation scripts are CPU-only file readers"
+  },
+  "no_checkpoint_created_during_milestone": {
+   "status": "PASS",
+   "detail": "no checkpoint in ccpl_* experiments modified after 2026-11-27T08:41:20Z"
+  },
+  "no_test_access_in_archived_predictions": {
+   "status": "PASS",
+   "detail": "all archived predictions are on the development VAL manifest; test_access false"
+  }
+ },
+ "discrepancies": [],
+ "known_limitations": [
+  "Mermaid diagrams were checked heuristically, not rendered; GitHub rendering is the final check.",
+  "All results are development-VAL results; no TEST results exist for M1-M9.",
+  "Patient independence of the BTMRI split is unverified (no patient identifiers).",
+  "M3 and M5 Global (ungrounded) logits were never stored; Global/Local diagnostics are NA for them.",
+  "Push success and remote HEAD are verified separately after this report is committed (see final report)."
+ ],
+ "historical_model_executions": 0,
+ "training_runs": 0,
+ "inference_runs": 0,
+ "test_access": false
+}
