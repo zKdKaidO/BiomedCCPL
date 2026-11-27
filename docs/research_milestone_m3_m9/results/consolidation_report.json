@@ -1,0 +1,486 @@
+{
+  "reference_verification": {
+    "M3": {
+      "K1": {
+        "stored": 62.3267,
+        "reference": 62.33,
+        "match_at_2dp": true
+      },
+      "K2": {
+        "stored": 68.8969,
+        "reference": 68.9,
+        "match_at_2dp": true
+      },
+      "K4": {
+        "stored": 67.6612,
+        "reference": 67.66,
+        "match_at_2dp": true
+      },
+      "K8": {
+        "stored": 78.6317,
+        "reference": 78.63,
+        "match_at_2dp": true
+      },
+      "K16": {
+        "stored": 84.2978,
+        "reference": 84.3,
+        "match_at_2dp": true
+      },
+      "mean": {
+        "stored": 72.3629,
+        "reference": 72.36,
+        "match_at_2dp": true
+      },
+      "avg_seed_sd": {
+        "stored": 3.6078,
+        "reference": 3.61,
+        "match_at_2dp": true
+      }
+    },
+    "M5": {
+      "K1": {
+        "stored": 62.8993,
+        "reference": 62.9,
+        "match_at_2dp": true
+      },
+      "K2": {
+        "stored": 68.2339,
+        "reference": 68.23,
+        "match_at_2dp": true
+      },
+      "K4": {
+        "stored": 66.516,
+        "reference": 66.52,
+        "match_at_2dp": true
+      },
+      "K8": {
+        "stored": 79.5057,
+        "reference": 79.51,
+        "match_at_2dp": true
+      },
+      "K16": {
+        "stored": 83.2128,
+        "reference": 83.21,
+        "match_at_2dp": true
+      },
+      "mean": {
+        "stored": 72.0735,
+        "reference": 72.07,
+        "match_at_2dp": true
+      },
+      "avg_seed_sd": {
+        "stored": 4.2005,
+        "reference": 4.2,
+        "match_at_2dp": true
+      }
+    },
+    "M8": {
+      "K1": {
+        "stored": 61.965,
+        "reference": 61.97,
+        "match_at_2dp": true
+      },
+      "K2": {
+        "stored": 66.2749,
+        "reference": 66.27,
+        "match_at_2dp": true
+      },
+      "K4": {
+        "stored": 69.8614,
+        "reference": 69.86,
+        "match_at_2dp": true
+      },
+      "K8": {
+        "stored": 77.396,
+        "reference": 77.4,
+        "match_at_2dp": true
+      },
+      "K16": {
+        "stored": 82.0675,
+        "reference": 82.07,
+        "match_at_2dp": true
+      },
+      "mean": {
+        "stored": 71.513,
+        "reference": 71.51,
+        "match_at_2dp": true
+      },
+      "avg_seed_sd": {
+        "stored": 3.0331,
+        "reference": 3.03,
+        "match_at_2dp": true
+      }
+    },
+    "M9": {
+      "K1": {
+        "stored": 62.2061,
+        "reference": 62.21,
+        "match_at_2dp": true
+      },
+      "K2": {
+        "stored": 67.2996,
+        "reference": 67.3,
+        "match_at_2dp": true
+      },
+      "K4": {
+        "stored": 72.4231,
+        "reference": 72.42,
+        "match_at_2dp": true
+      },
+      "K8": {
+        "stored": 76.5823,
+        "reference": 76.58,
+        "match_at_2dp": true
+      },
+      "K16": {
+        "stored": 79.6263,
+        "reference": 79.63,
+        "match_at_2dp": true
+      },
+      "mean": {
+        "stored": 71.6275,
+        "reference": 71.63,
+        "match_at_2dp": true
+      },
+      "avg_seed_sd": {
+        "stored": 5.2657,
+        "reference": 5.27,
+        "match_at_2dp": true
+      }
+    }
+  },
+  "checks": {
+    "prediction_accuracy_rechecked_runs": 45,
+    "m8_m9_global_logits_identical_all_15": true
+  },
+  "discrepancies": [],
+  "m8_m9_global_identity": [
+    [
+      1,
+      1,
+      true,
+      true,
+      true,
+      0.0,
+      true,
+      281,
+      42
+    ],
+    [
+      1,
+      2,
+      true,
+      true,
+      true,
+      0.0,
+      true,
+      387,
+      95
+    ],
+    [
+      1,
+      3,
+      true,
+      true,
+      true,
+      0.0,
+      true,
+      257,
+      135
+    ],
+    [
+      2,
+      1,
+      true,
+      true,
+      true,
+      0.0,
+      true,
+      310,
+      73
+    ],
+    [
+      2,
+      2,
+      true,
+      true,
+      true,
+      0.0,
+      true,
+      242,
+      108
+    ],
+    [
+      2,
+      3,
+      true,
+      true,
+      true,
+      0.0,
+      true,
+      292,
+      235
+    ],
+    [
+      4,
+      1,
+      true,
+      true,
+      true,
+      0.0,
+      true,
+      458,
+      59
+    ],
+    [
+      4,
+      2,
+      true,
+      true,
+      true,
+      0.0,
+      true,
+      197,
+      101
+    ],
+    [
+      4,
+      3,
+      true,
+      true,
+      true,
+      0.0,
+      true,
+      476,
+      265
+    ],
+    [
+      8,
+      1,
+      true,
+      true,
+      true,
+      0.0,
+      true,
+      303,
+      188
+    ],
+    [
+      8,
+      2,
+      true,
+      true,
+      true,
+      0.0,
+      true,
+      155,
+      164
+    ],
+    [
+      8,
+      3,
+      true,
+      true,
+      true,
+      0.0,
+      true,
+      379,
+      145
+    ],
+    [
+      16,
+      1,
+      true,
+      true,
+      true,
+      0.0,
+      true,
+      338,
+      200
+    ],
+    [
+      16,
+      2,
+      true,
+      true,
+      true,
+      0.0,
+      true,
+      224,
+      204
+    ],
+    [
+      16,
+      3,
+      true,
+      true,
+      true,
+      0.0,
+      true,
+      111,
+      91
+    ]
+  ],
+  "stability": {
+    "M0": {
+      "overall_acc": 69.40654282426433,
+      "avg_sd": 2.407580592538039,
+      "worst": [
+        61.57323688969258,
+        "BTMRI.K1.seed1.M0"
+      ],
+      "monotone": false,
+      "means": {
+        "1": 62.65822784810127,
+        "2": 70.70524412296564,
+        "4": 68.7462326702833,
+        "8": 77.57685352622062,
+        "16": 79.56600361663652
+      }
+    },
+    "M1": {
+      "overall_acc": 66.06992163954189,
+      "avg_sd": 7.000072321325736,
+      "worst": [
+        28.75226039783002,
+        "BTMRI.K4.seed2.M1"
+      ],
+      "monotone": false,
+      "means": {
+        "1": 58.46895720313442,
+        "2": 66.24472573839662,
+        "4": 53.134418324291744,
+        "8": 72.57383966244726,
+        "16": 79.92766726943941
+      }
+    },
+    "M2": {
+      "overall_acc": 68.91500904159132,
+      "avg_sd": 6.698171025582492,
+      "worst": [
+        51.80831826401446,
+        "BTMRI.K4.seed3.M2"
+      ],
+      "monotone": false,
+      "means": {
+        "1": 61.09101868595539,
+        "2": 65.55153707052442,
+        "4": 62.11573236889692,
+        "8": 78.84267631103074,
+        "16": 76.97408077154913
+      }
+    },
+    "M3": {
+      "overall_acc": 72.36286919831224,
+      "avg_sd": 3.6078339374002075,
+      "worst": [
+        57.86618444846293,
+        "BTMRI.K1.seed3.M3"
+      ],
+      "monotone": false,
+      "means": {
+        "1": 62.326702833031945,
+        "2": 68.89692585895118,
+        "4": 67.66124171187462,
+        "8": 78.63170584689571,
+        "16": 84.29776974080771
+      }
+    },
+    "M4": {
+      "overall_acc": 69.71066907775769,
+      "avg_sd": 5.452090138784685,
+      "worst": [
+        38.24593128390597,
+        "BTMRI.K1.seed3.M4"
+      ],
+      "monotone": false,
+      "means": {
+        "1": 51.35623869801085,
+        "2": 68.59553948161543,
+        "4": 68.56540084388186,
+        "8": 75.76853526220616,
+        "16": 84.26763110307414
+      }
+    },
+    "M5": {
+      "overall_acc": 72.07353827606993,
+      "avg_sd": 4.20052982614869,
+      "worst": [
+        54.61121157323689,
+        "BTMRI.K1.seed2.M5"
+      ],
+      "monotone": false,
+      "means": {
+        "1": 62.899336949969864,
+        "2": 68.23387582881253,
+        "4": 66.5159734779988,
+        "8": 79.50572634116938,
+        "16": 83.21277878239903
+      }
+    },
+    "M6": {
+      "overall_acc": 70.07233273056057,
+      "avg_sd": 6.92806529198566,
+      "worst": [
+        50.99457504520796,
+        "BTMRI.K1.seed2.M6"
+      ],
+      "monotone": false,
+      "means": {
+        "1": 60.75949367088608,
+        "2": 68.11332127787824,
+        "4": 63.833634719710666,
+        "8": 73.56841470765522,
+        "16": 84.08679927667269
+      }
+    },
+    "M7": {
+      "overall_acc": 70.11452682338758,
+      "avg_sd": 4.575168490665211,
+      "worst": [
+        57.32368896925859,
+        "BTMRI.K1.seed1.M7"
+      ],
+      "monotone": true,
+      "means": {
+        "1": 58.58951175406872,
+        "2": 66.90777576853526,
+        "4": 68.89692585895118,
+        "8": 72.69439421338156,
+        "16": 83.4840265220012
+      }
+    },
+    "M8": {
+      "overall_acc": 71.51295953333333,
+      "avg_sd": 3.0330687996255774,
+      "worst": [
+        60.216998,
+        "BTMRI.K2.seed3.M8"
+      ],
+      "monotone": true,
+      "means": {
+        "1": 61.96503933333333,
+        "2": 66.27486433333333,
+        "4": 69.861362,
+        "8": 77.39602166666667,
+        "16": 82.06751033333333
+      }
+    },
+    "M9": {
+      "overall_acc": 71.6274864,
+      "avg_sd": 5.265699670215899,
+      "worst": [
+        60.216998,
+        "BTMRI.K1.seed3.M9"
+      ],
+      "monotone": true,
+      "means": {
+        "1": 62.20614833333333,
+        "2": 67.299578,
+        "4": 72.42314666666667,
+        "8": 76.58227833333333,
+        "16": 79.62628066666666
+      }
+    }
+  }
+}

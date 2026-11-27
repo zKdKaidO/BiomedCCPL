@@ -1,0 +1,11 @@
+model,n_runs,trainable_parameters,image_presentations_total,optimizer_updates_total,training_minutes_total,evaluation_seconds_total,peak_train_gpu_mib,milestone_role
+M0,11,14782464,9000,9000,24.89,749.1,2384.0,history only
+M1,15,7692288,18600,18600,29.11,958.5,1614.7,history only
+M2,15,1788288,18600,18600,28.44,959.1,1549.2,history only
+M3,15,1788288,18600,18600,25.63,950.0,1521.7,selected
+M4,15,1788288,18600,18600,26.53,952.5,1521.7,history only
+M5,15,1788288,18600,18600,26.72,936.8,1521.8,selected
+M6,15,1788288,18600,18600,24.85,955.7,1521.8,history only
+M7,15,1788288,18600,18600,30.62,945.4,2894.2,history only
+M8,15,1788288,18600,18600,25.71,998.9,1521.7,selected
+M9,15,1788288,18600,7440,29.65,948.0,1521.7,selected

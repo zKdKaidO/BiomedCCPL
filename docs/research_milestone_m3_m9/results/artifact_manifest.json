@@ -1,0 +1,3782 @@
+{
+ "artifact_type": "biomedccpl_research_milestone_m3_m9_artifact_manifest",
+ "created_utc": "2026-11-27T10:08:26.416551+00:00",
+ "dataset": "BTMRI",
+ "evaluation": "development VAL (manifest f0ebfa81ab182dc619aa280c519a7f988eb72ca06d56047bd72b9d2c07655be6, n=1106); no TEST",
+ "split_content_sha256": "e08dbc2a43d32c0e3760711b8533d9002c61b318c7de09dc1be2f108d2260e78",
+ "selected_variants": {
+  "M3": "ccpl_parameter_efficient_v1",
+  "M5": "ccpl_knowledge_guided_v1",
+  "M8": "ccpl_global_anchored_grounding_v1",
+  "M9": "ccpl_class_balanced_learning_v1"
+ },
+ "history_variants": {
+  "M4": "ccpl_progressive_grounding_v1",
+  "M6": "ccpl_discriminative_knowledge_v1",
+  "M7": "ccpl_teacher_free_knowledge_v1"
+ },
+ "knowledge_banks": {
+  "M5": {
+   "path": "research/dual_teacher_ccpl_v1/SELECTED_KNOWLEDGE.json",
+   "sha256": "c254234cfa57024165c8c852e8da4fad8f99318043a1409751da4cd0388d6974"
+  },
+  "M6": {
+   "path": "research/discriminative_medical_bank_v1/SELECTED_KNOWLEDGE.json",
+   "sha256": "085a8ab9efaf42b118aeef42a0081141b956a9bbe845b3102e578de0443d6342"
+  }
+ },
+ "preserved_files": [
+  {
+   "path": "datasets/biomedical.py",
+   "category": "code dependency (repo-local import closure)",
+   "bytes": 7700,
+   "sha256": "88dca2eda4c023463c07db3eb03fd98f83c2271eb0fcc424f48d2ecc15882443"
+  },
+  {
+   "path": "datasets/full_validation.py",
+   "category": "code dependency (repo-local import closure)",
+   "bytes": 2940,
+   "sha256": "f3183b18f17179d85608a449e9eb0e6bef08dfa68fdacff4845e8ef834b75abf"
+  },
+  {
+   "path": "docs/BTMRI_GATE5_DATA_PROVENANCE.md",
+   "category": "data / protocol provenance",
+   "bytes": 6102,
+   "sha256": "aeeb7ef9890c4f8b56d343b4963081d92dba9d7efabd104fa9f90ca6401c8ade"
+  },
+  {
+   "path": "docs/btmri_gate5_multiseed_v1/configs/K1.E0.seed2.yaml",
+   "category": "data / protocol provenance",
+   "bytes": 3567,
+   "sha256": "4ca99b0506d88e3857614b4968a8be7c2aad7fe42608bb2b06375e653ee3a9a5"
+  },
+  {
+   "path": "docs/btmri_gate5_multiseed_v1/configs/K1.E0.seed3.yaml",
+   "category": "data / protocol provenance",
+   "bytes": 3567,
+   "sha256": "9685bdbfbe4b11b4b17f288b010c7826567b3206fc20563fc557e7b1501474c7"
+  },
+  {
+   "path": "docs/btmri_gate5_multiseed_v1/configs/K1.E3M.seed2.yaml",
+   "category": "data / protocol provenance",
+   "bytes": 3829,
+   "sha256": "85a4eda955804f9c7df9e6983623803bb7074e2d010645fcebf28a6fc64ee8aa"
+  },
+  {
+   "path": "docs/btmri_gate5_multiseed_v1/configs/K1.E3M.seed3.yaml",
+   "category": "data / protocol provenance",
+   "bytes": 3829,
+   "sha256": "13c522a0d7b26cef5f7e5dfcb3e16c7f43d3cf408c89b46520e7e4ff08d9dff7"
+  },
+  {
+   "path": "docs/btmri_gate5_multiseed_v1/configs/K1.E3Q.seed2.yaml",
+   "category": "data / protocol provenance",
+   "bytes": 3821,
+   "sha256": "8c124cf0f940c2fd9ae016bcacf755a33e0a618cf7fd3052ccfb330bb5d18d85"
+  },
+  {
+   "path": "docs/btmri_gate5_multiseed_v1/configs/K1.E3Q.seed3.yaml",
+   "category": "data / protocol provenance",
+   "bytes": 3821,
+   "sha256": "22cee3be08ba6946c18231a2f2169fb14ab20b209538e157bcd1c67c60fc7915"
+  },
+  {
+   "path": "docs/btmri_gate5_multiseed_v1/configs/K2.E0.seed2.yaml",
+   "category": "data / protocol provenance",
+   "bytes": 3566,
+   "sha256": "dd08bb59fb8435bed77e99f00e8827f263e4e6daad13a2a73e75681409bd037b"
+  },
+  {
+   "path": "docs/btmri_gate5_multiseed_v1/configs/K2.E0.seed3.yaml",
+   "category": "data / protocol provenance",
+   "bytes": 3566,
+   "sha256": "b63a6340bb05a303b5aaef52e1bbb5d5b65d6865d9692edd99a920750e308fda"
+  },
+  {
+   "path": "docs/btmri_gate5_multiseed_v1/configs/K2.E3M.seed2.yaml",
+   "category": "data / protocol provenance",
+   "bytes": 3828,
+   "sha256": "f7d9d6ba7a50ac7f04436cd6d6dda6d32d7766cf31a47a9e45e36ae6ee8294d5"
+  },
+  {
+   "path": "docs/btmri_gate5_multiseed_v1/configs/K2.E3M.seed3.yaml",
+   "category": "data / protocol provenance",
+   "bytes": 3828,
+   "sha256": "e6d8dbba5251461cd4ccb9c20561a83d2ca5d09ef925ddf013abd8eee659ad47"
+  },
+  {
+   "path": "docs/btmri_gate5_multiseed_v1/configs/K2.E3Q.seed2.yaml",
+   "category": "data / protocol provenance",
+   "bytes": 3820,
+   "sha256": "c70ef2d5244f9ebf25303430604c838dd95ed826b280b3de15318afc3edef5d3"
+  },
+  {
+   "path": "docs/btmri_gate5_multiseed_v1/configs/K2.E3Q.seed3.yaml",
+   "category": "data / protocol provenance",
+   "bytes": 3820,
+   "sha256": "ef6560a822b1492c613ab8245378e58c985b31266b48ed4b1e74c86ece563eaf"
+  },
+  {
+   "path": "docs/btmri_gate5_multiseed_v1/configs/K4.E0.seed2.yaml",
+   "category": "data / protocol provenance",
+   "bytes": 3567,
+   "sha256": "610c65ca0fe6d82206a7d7a4f30c2494fb6a6d2ab265cd80bdfd12e7725bb639"
+  },
+  {
+   "path": "docs/btmri_gate5_multiseed_v1/configs/K4.E0.seed3.yaml",
+   "category": "data / protocol provenance",
+   "bytes": 3567,
+   "sha256": "c0760d489bb92d215daabd141e9d38c79abdba7dafdeaf0a219d025f189c2c6a"
+  },
+  {
+   "path": "docs/btmri_gate5_multiseed_v1/configs/K4.E3M.seed2.yaml",
+   "category": "data / protocol provenance",
+   "bytes": 3829,
+   "sha256": "1d56440c8d05b3abf401a24e0c62eb89668e94ad39b5e1a3439be5d818221e55"
+  },
+  {
+   "path": "docs/btmri_gate5_multiseed_v1/configs/K4.E3M.seed3.yaml",
+   "category": "data / protocol provenance",
+   "bytes": 3829,
+   "sha256": "242eaf46a5f5bdf07ee1e5ded94aefd2b98157a6372cc9eaa42c809e3f56011e"
+  },
+  {
+   "path": "docs/btmri_gate5_multiseed_v1/configs/K4.E3Q.seed2.yaml",
+   "category": "data / protocol provenance",
+   "bytes": 3821,
+   "sha256": "fd3d60f638c5d3fec8072ed8c3d79e06c0e2485380dfac2384beba124ab79a94"
+  },
+  {
+   "path": "docs/btmri_gate5_multiseed_v1/configs/K4.E3Q.seed3.yaml",
+   "category": "data / protocol provenance",
+   "bytes": 3821,
+   "sha256": "68ffa3e8a6ef20f385102a1d04a5f8df2697dad0d4962a3f790bd96a255e6ad1"
+  },
+  {
+   "path": "docs/btmri_gate5_multiseed_v1/initializations/K1.seed2.json",
+   "category": "data / protocol provenance",
+   "bytes": 4323,
+   "sha256": "09472b4b8cbf389c9dd63eaa525b8ead13eaac66d6f71de479789a2d723cf897"
+  },
+  {
+   "path": "docs/btmri_gate5_multiseed_v1/initializations/K1.seed3.json",
+   "category": "data / protocol provenance",
+   "bytes": 4323,
+   "sha256": "b67002a109af5839869c7bb5ff697d082c818050a5093c1782afde19fa150412"
+  },
+  {
+   "path": "docs/btmri_gate5_multiseed_v1/initializations/K2.seed2.json",
+   "category": "data / protocol provenance",
+   "bytes": 4323,
+   "sha256": "09472b4b8cbf389c9dd63eaa525b8ead13eaac66d6f71de479789a2d723cf897"
+  },
+  {
+   "path": "docs/btmri_gate5_multiseed_v1/initializations/K2.seed3.json",
+   "category": "data / protocol provenance",
+   "bytes": 4323,
+   "sha256": "b67002a109af5839869c7bb5ff697d082c818050a5093c1782afde19fa150412"
+  },
+  {
+   "path": "docs/btmri_gate5_multiseed_v1/initializations/K4.seed2.json",
+   "category": "data / protocol provenance",
+   "bytes": 4323,
+   "sha256": "09472b4b8cbf389c9dd63eaa525b8ead13eaac66d6f71de479789a2d723cf897"
+  },
+  {
+   "path": "docs/btmri_gate5_multiseed_v1/initializations/K4.seed3.json",
+   "category": "data / protocol provenance",
+   "bytes": 4323,
+   "sha256": "b67002a109af5839869c7bb5ff697d082c818050a5093c1782afde19fa150412"
+  },
+  {
+   "path": "docs/btmri_gate5_multiseed_v1/plan.json",
+   "category": "data / protocol provenance",
+   "bytes": 16316,
+   "sha256": "f74b6084fee2378f1bb0554d408846b8e8caf6b93832ba3e7847f4b885b1fb81"
+  },
+  {
+   "path": "docs/btmri_gate5_v1/configs/K1.E0.yaml",
+   "category": "data / protocol provenance",
+   "bytes": 3759,
+   "sha256": "357612f195597003749e6318cd23d7862321c89415973f9cb98b53aa7510b355"
+  },
+  {
+   "path": "docs/btmri_gate5_v1/configs/K1.E3M.yaml",
+   "category": "data / protocol provenance",
+   "bytes": 4021,
+   "sha256": "917abbee720a1886ac6d69e22831bd5c2b01dc81415e18463b2fb2d478052de9"
+  },
+  {
+   "path": "docs/btmri_gate5_v1/configs/K1.E3Q.yaml",
+   "category": "data / protocol provenance",
+   "bytes": 4013,
+   "sha256": "6a8fea8b2506fc9aba84abb87244d87772c06414405476cb0402e9f3e4230e56"
+  },
+  {
+   "path": "docs/btmri_gate5_v1/configs/K12.E0.yaml",
+   "category": "data / protocol provenance",
+   "bytes": 3761,
+   "sha256": "bb85efb52604bc145770afb865e987fc464345dd15ddee463833a2c667590e80"
+  },
+  {
+   "path": "docs/btmri_gate5_v1/configs/K12.E3M.yaml",
+   "category": "data / protocol provenance",
+   "bytes": 4023,
+   "sha256": "4be652967a19edcba88e3b9484e39c0eb7519ab9148dd184959df7c0bf181f51"
+  },
+  {
+   "path": "docs/btmri_gate5_v1/configs/K12.E3Q.yaml",
+   "category": "data / protocol provenance",
+   "bytes": 4015,
+   "sha256": "7c7eae81496d2ff347cbb2bbf88d6a08008310862bf1f183cd7a72a6a671668e"
+  },
+  {
+   "path": "docs/btmri_gate5_v1/configs/K16.E0.yaml",
+   "category": "data / protocol provenance",
+   "bytes": 3761,
+   "sha256": "239d0eb08f0c0fed0134b131bc70a93a62b456d7e8ab7550f7c04e2d2fa0dff0"
+  },
+  {
+   "path": "docs/btmri_gate5_v1/configs/K16.E3M.yaml",
+   "category": "data / protocol provenance",
+   "bytes": 4023,
+   "sha256": "7f3390b5370e3fa387c62e50f2c5fd00fd4bd8bf6dcb8b0e1793fb3a7c3754ab"
+  },
+  {
+   "path": "docs/btmri_gate5_v1/configs/K16.E3Q.yaml",
+   "category": "data / protocol provenance",
+   "bytes": 4015,
+   "sha256": "92a77c926da5e76721559e633eaf174994764ec4a036ca3a8bffbe6f6d210a2a"
+  },
+  {
+   "path": "docs/btmri_gate5_v1/configs/K2.E0.yaml",
+   "category": "data / protocol provenance",
+   "bytes": 3758,
+   "sha256": "d8c003004bbc4e629d2f345e8d569f54485203ad8acb3749dda55d134dd9f7c0"
+  },
+  {
+   "path": "docs/btmri_gate5_v1/configs/K2.E3M.yaml",
+   "category": "data / protocol provenance",
+   "bytes": 4020,
+   "sha256": "d8058639449e18a5a40bc18e52631ccbb3e19c94284800dd37089cdd897bf54c"
+  },
+  {
+   "path": "docs/btmri_gate5_v1/configs/K2.E3Q.yaml",
+   "category": "data / protocol provenance",
+   "bytes": 4012,
+   "sha256": "11869093736c1dc33fab36beb33c5379182a8898e5976e3decb9fcf6e091cf4d"
+  },
+  {
+   "path": "docs/btmri_gate5_v1/configs/K4.E0.yaml",
+   "category": "data / protocol provenance",
+   "bytes": 3759,
+   "sha256": "815a9033653a4447eb06069cb4467e515e6152c25a30a6fd4725819c04edb6ea"
+  },
+  {
+   "path": "docs/btmri_gate5_v1/configs/K4.E3M.yaml",
+   "category": "data / protocol provenance",
+   "bytes": 4021,
+   "sha256": "27e677d72332729c8680ae4d6d2fdd986c238f39f2119e2edb01511bf48c9371"
+  },
+  {
+   "path": "docs/btmri_gate5_v1/configs/K4.E3Q.yaml",
+   "category": "data / protocol provenance",
+   "bytes": 4013,
+   "sha256": "9ad0517a47a09a67bf77e5796f96f61998e5d40de6f95abec416d357560ad667"
+  },
+  {
+   "path": "docs/btmri_gate5_v1/configs/K8.E0.yaml",
+   "category": "data / protocol provenance",
+   "bytes": 3759,
+   "sha256": "9fa1f6abd18d0d8f2876add1503cabaeb55596127eac1bfeffcab18cda61c2f5"
+  },
+  {
+   "path": "docs/btmri_gate5_v1/configs/K8.E3M.yaml",
+   "category": "data / protocol provenance",
+   "bytes": 4021,
+   "sha256": "be868ae14db0858ef90664e87fe22120cd12231ce6f97436bf0d8bd122998a2d"
+  },
+  {
+   "path": "docs/btmri_gate5_v1/configs/K8.E3Q.yaml",
+   "category": "data / protocol provenance",
+   "bytes": 4013,
+   "sha256": "69edc86df558f4bc08517aa5ecc585ad46f0098a0e7188c46892846286db0313"
+  },
+  {
+   "path": "docs/btmri_gate5_v1/experiment-plan.json",
+   "category": "data / protocol provenance",
+   "bytes": 16642,
+   "sha256": "e54550a7b567da24054e326eec365047362f98ad2e81636934d0adbd9f33db71"
+  },
+  {
+   "path": "docs/btmri_gate5_v1/initializations/K1.seed1.json",
+   "category": "data / protocol provenance",
+   "bytes": 4323,
+   "sha256": "184304d9faf4bbf87433a294159dcff0302dbe0c84a4dfaa125dc963082b610a"
+  },
+  {
+   "path": "docs/btmri_gate5_v1/initializations/K12.seed1.json",
+   "category": "data / protocol provenance",
+   "bytes": 4323,
+   "sha256": "184304d9faf4bbf87433a294159dcff0302dbe0c84a4dfaa125dc963082b610a"
+  },
+  {
+   "path": "docs/btmri_gate5_v1/initializations/K16.seed1.json",
+   "category": "data / protocol provenance",
+   "bytes": 4323,
+   "sha256": "184304d9faf4bbf87433a294159dcff0302dbe0c84a4dfaa125dc963082b610a"
+  },
+  {
+   "path": "docs/btmri_gate5_v1/initializations/K2.seed1.json",
+   "category": "data / protocol provenance",
+   "bytes": 4323,
+   "sha256": "184304d9faf4bbf87433a294159dcff0302dbe0c84a4dfaa125dc963082b610a"
+  },
+  {
+   "path": "docs/btmri_gate5_v1/initializations/K4.seed1.json",
+   "category": "data / protocol provenance",
+   "bytes": 4323,
+   "sha256": "184304d9faf4bbf87433a294159dcff0302dbe0c84a4dfaa125dc963082b610a"
+  },
+  {
+   "path": "docs/btmri_gate5_v1/initializations/K8.seed1.json",
+   "category": "data / protocol provenance",
+   "bytes": 4323,
+   "sha256": "184304d9faf4bbf87433a294159dcff0302dbe0c84a4dfaa125dc963082b610a"
+  },
+  {
+   "path": "docs/btmri_gate5_v1/preflight-data-results.json",
+   "category": "data / protocol provenance",
+   "bytes": 1256,
+   "sha256": "12090749980b42719b1412e8a10e7372625cafd8964bde137887540d7a2c7c80"
+  },
+  {
+   "path": "docs/btmri_gate5_v1/release-split-verification.json",
+   "category": "data / protocol provenance",
+   "bytes": 1382,
+   "sha256": "5c7505c21e5c5e923fe38349fe222891b79f74e75624974fea8e1bf20b8da46c"
+  },
+  {
+   "path": "docs/environment-freeze.txt",
+   "category": "data / protocol provenance",
+   "bytes": 1238,
+   "sha256": "2afd8e895c04c2daee4ab5b2b5c31d7a1f37f68a95b403db2362c02f17f63d1e"
+  },
+  {
+   "path": "experiments/biomedccpl_reproduction_integrity_gate_v1/PUBLISHED_VS_REPRODUCED.csv",
+   "category": "data / protocol provenance",
+   "bytes": 1060,
+   "sha256": "572a0291a796d23b9066011f84cfe22fb29ec9f74f3b206ff01baecbf07d7286"
+  },
+  {
+   "path": "experiments/biomedccpl_reproduction_integrity_gate_v1/RESEARCH_SUMMARY.md",
+   "category": "data / protocol provenance",
+   "bytes": 7911,
+   "sha256": "76334b95faa301cf47ed61a15bc908a062a7f965e0f6ec934172969efa183396"
+  },
+  {
+   "path": "experiments/biomedccpl_reproduction_integrity_gate_v1/SCIENTIFIC_DECISION.md",
+   "category": "data / protocol provenance",
+   "bytes": 2895,
+   "sha256": "ee3c25263af5ba18ee2478ec93875ab9659efe33564526e9a2a23d6b0643abb0"
+  },
+  {
+   "path": "experiments/ccpl_class_balanced_learning_v1/AGGREGATED_METRICS.csv",
+   "category": "selected experiment M9",
+   "bytes": 5799,
+   "sha256": "6d2bdf9619db20fd093e3b04de7f9312b1075ae9eb20d7b4e6981612a15b178d"
+  },
+  {
+   "path": "experiments/ccpl_class_balanced_learning_v1/ALL_RUN_METRICS.csv",
+   "category": "selected experiment M9",
+   "bytes": 4017,
+   "sha256": "692826474745fed8f5f45d5e9ebc49d6a3459fce00d96ad4948004288abbe7d3"
+  },
+  {
+   "path": "experiments/ccpl_class_balanced_learning_v1/CCPL_CLASS_BALANCED_LEARNING_RESULTS.xlsx",
+   "category": "selected experiment M9",
+   "bytes": 276980,
+   "sha256": "2e0d0996d7b5c7a2877f9fbdf6c7ac6eb11967bc11670e68a6f307013e427d35"
+  },
+  {
+   "path": "experiments/ccpl_class_balanced_learning_v1/CLASS_LEVEL_COMPLEMENTARITY.csv",
+   "category": "selected experiment M9",
+   "bytes": 8369,
+   "sha256": "33b3dda9bb0063e09675cc7371c482a082361984117dd315f2323b78539978d9"
+  },
+  {
+   "path": "experiments/ccpl_class_balanced_learning_v1/COMPLEMENTARITY_ANALYSIS.csv",
+   "category": "selected experiment M9",
+   "bytes": 3215,
+   "sha256": "b2d51b8762d2505919d8d358abd5825d8b70398b1c66f97714960c7e10a745ae"
+  },
+  {
+   "path": "experiments/ccpl_class_balanced_learning_v1/EXPERIMENT_MANIFEST.json",
+   "category": "selected experiment M9",
+   "bytes": 9130,
+   "sha256": "5794c7f0c2563bf5e7f2555dc8709060e58840fcb0f50bef5f5e56b31a2bcb30"
+  },
+  {
+   "path": "experiments/ccpl_class_balanced_learning_v1/EXPERIMENT_PROTOCOL.md",
+   "category": "selected experiment M9",
+   "bytes": 5900,
+   "sha256": "a129274caa80d43a4253048bade9e0334e1c9e1947a6e9fa221d56ac3e494064"
+  },
+  {
+   "path": "experiments/ccpl_class_balanced_learning_v1/FAILURE_FLAGS.csv",
+   "category": "selected experiment M9",
+   "bytes": 4553,
+   "sha256": "90ce3447aa262bc1dd12ff5d1e7ede6a1d64ca7b305540cfae7f0b6477a86626"
+  },
+  {
+   "path": "experiments/ccpl_class_balanced_learning_v1/GLOBAL_LOCAL_DIAGNOSTICS.csv",
+   "category": "selected experiment M9",
+   "bytes": 7345,
+   "sha256": "2d5c8641bad861002bfa26ed2c9d05d7e740519adda0c8777788f01303c7c564"
+  },
+  {
+   "path": "experiments/ccpl_class_balanced_learning_v1/LOGIT_MARGIN_STATISTICS.csv",
+   "category": "selected experiment M9",
+   "bytes": 8809,
+   "sha256": "d94e34e115a48522fdf7fcaa803fe1bbfbc7205b888e80250a6442c47d80b132"
+  },
+  {
+   "path": "experiments/ccpl_class_balanced_learning_v1/OPTIMIZATION_STATISTICS.csv",
+   "category": "selected experiment M9",
+   "bytes": 127224,
+   "sha256": "7f36d5c02dca62d9f60c9862fa15b348719f88ae1f5965399b009e70ac900acb"
+  },
+  {
+   "path": "experiments/ccpl_class_balanced_learning_v1/PARAMETER_RUNTIME.csv",
+   "category": "selected experiment M9",
+   "bytes": 2638,
+   "sha256": "1fd8bbf97c3322423e6af4d19c42163dbd05fa76c9c74bb82b6fb21a6b248928"
+  },
+  {
+   "path": "experiments/ccpl_class_balanced_learning_v1/PER_CLASS_METRICS.csv",
+   "category": "selected experiment M9",
+   "bytes": 16139,
+   "sha256": "088873469a38aac12401a31aff2d9f7e25338057e4c49cb0286a2a7c0b608b51"
+  },
+  {
+   "path": "experiments/ccpl_class_balanced_learning_v1/PREFLIGHT_REPORT.json",
+   "category": "selected experiment M9",
+   "bytes": 4297,
+   "sha256": "c82e01efb6b9fdf74604803ac4cc8e70e7df8008d95f0e89c2272620542b1e29"
+  },
+  {
+   "path": "experiments/ccpl_class_balanced_learning_v1/RUN_QUEUE.csv",
+   "category": "selected experiment M9",
+   "bytes": 1019,
+   "sha256": "46d17e097163173c9121fc442512847534536cf5ff6c8a649de45b68ab7a49ac"
+  },
+  {
+   "path": "experiments/ccpl_class_balanced_learning_v1/SAMPLER_AUDIT.json",
+   "category": "selected experiment M9",
+   "bytes": 176771,
+   "sha256": "2b5e6af1cacdbc2d48d95973115ebd738b531c5119dd0bf5e430d69d8ef4b88b"
+  },
+  {
+   "path": "experiments/ccpl_class_balanced_learning_v1/STABILITY_SUMMARY.csv",
+   "category": "selected experiment M9",
+   "bytes": 2479,
+   "sha256": "ce3817b7c5bee4ef8753184422adfe1addb9f8679f376cc8fdf34dca04127cdc"
+  },
+  {
+   "path": "experiments/ccpl_class_balanced_learning_v1/STAGE1_REUSE_AUDIT.json",
+   "category": "selected experiment M9",
+   "bytes": 19350,
+   "sha256": "6d7ee384779d640dee84e564d8038f8370a15a011a88bf992072817db040cfad"
+  },
+  {
+   "path": "experiments/ccpl_class_balanced_learning_v1/SUMMARY.md",
+   "category": "selected experiment M9",
+   "bytes": 10423,
+   "sha256": "524da766c9adb74b3b88d720b619ac6c64d60c01d2618fa4a66b2a01432553ee"
+  },
+  {
+   "path": "experiments/ccpl_class_balanced_learning_v1/TRAINING_BEHAVIOR.csv",
+   "category": "selected experiment M9",
+   "bytes": 167362,
+   "sha256": "a606941b59a75c07e07f0bb047f80b1d363d05675c12bd9162e1d8c64bceeb36"
+  },
+  {
+   "path": "experiments/ccpl_class_balanced_learning_v1/VALIDATION_REPORT.json",
+   "category": "selected experiment M9",
+   "bytes": 32310,
+   "sha256": "80c314a7f1ce6d1cadbd775d427c09d6ac4266be0d95439a798c921e93f2fc03"
+  },
+  {
+   "path": "experiments/ccpl_class_balanced_learning_v1/analyze.py",
+   "category": "selected experiment M9",
+   "bytes": 32757,
+   "sha256": "ba7668dc87a1604c333f5839a16266911fa229e58133560cae5d1e9178f7b556"
+  },
+  {
+   "path": "experiments/ccpl_class_balanced_learning_v1/build_xlsx.py",
+   "category": "selected experiment M9",
+   "bytes": 5816,
+   "sha256": "80075490d6c51cbb455672a643f02d844ec03fa4947a8f0523e362a6370e9c90"
+  },
+  {
+   "path": "experiments/ccpl_class_balanced_learning_v1/eval_runs/BTMRI.K1.seed1.M9.EVAL.json",
+   "category": "selected experiment M9",
+   "bytes": 7931,
+   "sha256": "d667b0363b510605733b720f59b35249b52a0268617fe925add771abfca269d9"
+  },
+  {
+   "path": "experiments/ccpl_class_balanced_learning_v1/eval_runs/BTMRI.K1.seed2.M9.EVAL.json",
+   "category": "selected experiment M9",
+   "bytes": 7924,
+   "sha256": "532a5b67c19bcc2e8d768cd229f3de0c6a9794bb198ee46b14dd5c0798fbc56e"
+  },
+  {
+   "path": "experiments/ccpl_class_balanced_learning_v1/eval_runs/BTMRI.K1.seed3.M9.EVAL.json",
+   "category": "selected experiment M9",
+   "bytes": 7923,
+   "sha256": "54938f856c56d790b91863826bad7d87c3273c191e3c26cea2e83f6296f94a7d"
+  },
+  {
+   "path": "experiments/ccpl_class_balanced_learning_v1/eval_runs/BTMRI.K16.seed1.M9.EVAL.json",
+   "category": "selected experiment M9",
+   "bytes": 7872,
+   "sha256": "913c4e325bf745c3c00e51ee2999c37d229378e439ea13a032da8300a847bafd"
+  },
+  {
+   "path": "experiments/ccpl_class_balanced_learning_v1/eval_runs/BTMRI.K16.seed2.M9.EVAL.json",
+   "category": "selected experiment M9",
+   "bytes": 7911,
+   "sha256": "82662d4a971cfda1426905ed2345e58c51b19a8a836ede8caab02e61905af564"
+  },
+  {
+   "path": "experiments/ccpl_class_balanced_learning_v1/eval_runs/BTMRI.K16.seed3.M9.EVAL.json",
+   "category": "selected experiment M9",
+   "bytes": 7908,
+   "sha256": "35865bbcd94856c479b3ef334960015b33d26d1962e6fad5edd44eeb9d19c4cb"
+  },
+  {
+   "path": "experiments/ccpl_class_balanced_learning_v1/eval_runs/BTMRI.K2.seed1.M9.EVAL.json",
+   "category": "selected experiment M9",
+   "bytes": 7926,
+   "sha256": "53a23453d997dafa8d2714d3de9e22a6be55701c993379aa89c1953046856979"
+  },
+  {
+   "path": "experiments/ccpl_class_balanced_learning_v1/eval_runs/BTMRI.K2.seed2.M9.EVAL.json",
+   "category": "selected experiment M9",
+   "bytes": 7920,
+   "sha256": "f3de2e14dbc10d75083793a0733dacbe84af2e402dcf2d44b1112ce6e6770a21"
+  },
+  {
+   "path": "experiments/ccpl_class_balanced_learning_v1/eval_runs/BTMRI.K2.seed3.M9.EVAL.json",
+   "category": "selected experiment M9",
+   "bytes": 7895,
+   "sha256": "cec976a6863f2d1776fb3f9438f66cee77c3fec5aa0b44cf5c70ca664c72260a"
+  },
+  {
+   "path": "experiments/ccpl_class_balanced_learning_v1/eval_runs/BTMRI.K4.seed1.M9.EVAL.json",
+   "category": "selected experiment M9",
+   "bytes": 7910,
+   "sha256": "12abcf00a5e3a1727d483d9c502fb57b14da52a67e6c0abda4c59723f35875f2"
+  },
+  {
+   "path": "experiments/ccpl_class_balanced_learning_v1/eval_runs/BTMRI.K4.seed2.M9.EVAL.json",
+   "category": "selected experiment M9",
+   "bytes": 7860,
+   "sha256": "9ed430bd03f5755f0ee8e3f5de629e563175a922e6fedf24fb6e7f42f6aed47e"
+  },
+  {
+   "path": "experiments/ccpl_class_balanced_learning_v1/eval_runs/BTMRI.K4.seed3.M9.EVAL.json",
+   "category": "selected experiment M9",
+   "bytes": 7907,
+   "sha256": "c21802660c2131b99c4857b64f73b2d6baf3245eff8ee6d9757325eaedbd152f"
+  },
+  {
+   "path": "experiments/ccpl_class_balanced_learning_v1/eval_runs/BTMRI.K8.seed1.M9.EVAL.json",
+   "category": "selected experiment M9",
+   "bytes": 7920,
+   "sha256": "fcfc0ef9daaf01a14d325dbfb7e69ed0ba5f4b1b0c5a04f1aae638de254de13d"
+  },
+  {
+   "path": "experiments/ccpl_class_balanced_learning_v1/eval_runs/BTMRI.K8.seed2.M9.EVAL.json",
+   "category": "selected experiment M9",
+   "bytes": 7900,
+   "sha256": "caf7911e7ae51b941c9c169379fca6f6ba02b5a753ac91fcdc2248203b199930"
+  },
+  {
+   "path": "experiments/ccpl_class_balanced_learning_v1/eval_runs/BTMRI.K8.seed3.M9.EVAL.json",
+   "category": "selected experiment M9",
+   "bytes": 7916,
+   "sha256": "6fc2b866005c1fff8cb4312ecd98d76ee8596c41b8524dbe63a04e9f69eb4f9f"
+  },
+  {
+   "path": "experiments/ccpl_class_balanced_learning_v1/m9_common.py",
+   "category": "selected experiment M9",
+   "bytes": 5000,
+   "sha256": "7609c9297330c90a8c7f1367920726c2a16fad492efbc4323e011795d73c1e6e"
+  },
+  {
+   "path": "experiments/ccpl_class_balanced_learning_v1/m9_eval.py",
+   "category": "selected experiment M9",
+   "bytes": 7484,
+   "sha256": "bb0fe940448b9708b095a9e56fc3dc81a41bdb8c37f3d22ce27ddd91ed63c907"
+  },
+  {
+   "path": "experiments/ccpl_class_balanced_learning_v1/m9_train.py",
+   "category": "selected experiment M9",
+   "bytes": 19051,
+   "sha256": "17e897b27044c13e02b112090fff65e51c04977419403acfc03e5f59b3c25a30"
+  },
+  {
+   "path": "experiments/ccpl_class_balanced_learning_v1/package.py",
+   "category": "selected experiment M9",
+   "bytes": 2163,
+   "sha256": "f5705154916c5365e390499bd12db4a8c3d2856ffec7a49317a143b8baad5787"
+  },
+  {
+   "path": "experiments/ccpl_class_balanced_learning_v1/predictions/BTMRI.K1.seed1.M9.json",
+   "category": "selected experiment M9",
+   "bytes": 770146,
+   "sha256": "d7be66ed2324f6771e4432c4c1d2f6c0490c1dd76d012e3faa077c77e4e2015d"
+  },
+  {
+   "path": "experiments/ccpl_class_balanced_learning_v1/predictions/BTMRI.K1.seed2.M9.json",
+   "category": "selected experiment M9",
+   "bytes": 770481,
+   "sha256": "f11739a7e52665134d01c25657b7a9bfc186bde23740ab7e429bbb6a70bb21e8"
+  },
+  {
+   "path": "experiments/ccpl_class_balanced_learning_v1/predictions/BTMRI.K1.seed3.M9.json",
+   "category": "selected experiment M9",
+   "bytes": 769989,
+   "sha256": "1d5ccd8f737d0ed9d88254f2c579af1f7775b201a181fb6cde5df400152cfa45"
+  },
+  {
+   "path": "experiments/ccpl_class_balanced_learning_v1/predictions/BTMRI.K16.seed1.M9.json",
+   "category": "selected experiment M9",
+   "bytes": 768495,
+   "sha256": "bf348f46960017cfb034389df1af4346964367f89848ad961904b75fb6cf792f"
+  },
+  {
+   "path": "experiments/ccpl_class_balanced_learning_v1/predictions/BTMRI.K16.seed2.M9.json",
+   "category": "selected experiment M9",
+   "bytes": 769628,
+   "sha256": "0faf761c10023e62123dccfbc6cb123e8080bd3eb3d0210148d19a08d3b9aeee"
+  },
+  {
+   "path": "experiments/ccpl_class_balanced_learning_v1/predictions/BTMRI.K16.seed3.M9.json",
+   "category": "selected experiment M9",
+   "bytes": 768287,
+   "sha256": "0ed0e2983590720c984f4253355a717e8fe85818f558cce2e792540f379c66d6"
+  },
+  {
+   "path": "experiments/ccpl_class_balanced_learning_v1/predictions/BTMRI.K2.seed1.M9.json",
+   "category": "selected experiment M9",
+   "bytes": 769444,
+   "sha256": "aa9d24d71b9d553411e39690532655cc662a32bce9d0555afa49b256faca26d7"
+  },
+  {
+   "path": "experiments/ccpl_class_balanced_learning_v1/predictions/BTMRI.K2.seed2.M9.json",
+   "category": "selected experiment M9",
+   "bytes": 770072,
+   "sha256": "168c908fc15fef33dfda8aba476859f048013528b21881d5737d3631d20350d9"
+  },
+  {
+   "path": "experiments/ccpl_class_balanced_learning_v1/predictions/BTMRI.K2.seed3.M9.json",
+   "category": "selected experiment M9",
+   "bytes": 769409,
+   "sha256": "b4f1fd302d56a9cd57b9e3c1ea78f99e48186bf4732d14a0ed97c4c1603c5cab"
+  },
+  {
+   "path": "experiments/ccpl_class_balanced_learning_v1/predictions/BTMRI.K4.seed1.M9.json",
+   "category": "selected experiment M9",
+   "bytes": 772590,
+   "sha256": "50462192dbc8941a2d3ef05fb7a955b5346301cb37eb9794a85cc344fc0b121e"
+  },
+  {
+   "path": "experiments/ccpl_class_balanced_learning_v1/predictions/BTMRI.K4.seed2.M9.json",
+   "category": "selected experiment M9",
+   "bytes": 769237,
+   "sha256": "5bab3c6b82efd6ffc48105fa714dd1ed3ce17abfe6590e65bfac8170c36d5987"
+  },
+  {
+   "path": "experiments/ccpl_class_balanced_learning_v1/predictions/BTMRI.K4.seed3.M9.json",
+   "category": "selected experiment M9",
+   "bytes": 770134,
+   "sha256": "2aaa5500c00df676b5110182767c3ca1dd4877fe0532702d3f13f96f55dc03b0"
+  },
+  {
+   "path": "experiments/ccpl_class_balanced_learning_v1/predictions/BTMRI.K8.seed1.M9.json",
+   "category": "selected experiment M9",
+   "bytes": 769851,
+   "sha256": "1e05cd5e0754789ad09978faad615792de1efcd935beb2dcea040b568b05ec81"
+  },
+  {
+   "path": "experiments/ccpl_class_balanced_learning_v1/predictions/BTMRI.K8.seed2.M9.json",
+   "category": "selected experiment M9",
+   "bytes": 769429,
+   "sha256": "f1640d5af8f110de048ad8999389e4c6b86ef75b52d90385003d5d0818da3068"
+  },
+  {
+   "path": "experiments/ccpl_class_balanced_learning_v1/predictions/BTMRI.K8.seed3.M9.json",
+   "category": "selected experiment M9",
+   "bytes": 770018,
+   "sha256": "1a000609fdc53c409998c41cc52903ed3609cfd2f8883e8ee4ab24c4ed95c3a6"
+  },
+  {
+   "path": "experiments/ccpl_class_balanced_learning_v1/predictions/EVALUATION_MANIFEST.json",
+   "category": "selected experiment M9",
+   "bytes": 235328,
+   "sha256": "ca21abcf588fd10751be128b24b2f223b9b1878a25deb4ccc81c0f7925c188ae"
+  },
+  {
+   "path": "experiments/ccpl_class_balanced_learning_v1/preflight.py",
+   "category": "selected experiment M9",
+   "bytes": 12656,
+   "sha256": "a53252752de324b069773294f7c027e847ac0249f9561847644397abf6594dbe"
+  },
+  {
+   "path": "experiments/ccpl_class_balanced_learning_v1/prepare.py",
+   "category": "selected experiment M9",
+   "bytes": 9956,
+   "sha256": "bbe5aa5e753f2b6ba2cd50779ff23cbd2c5ac09fd22f383b08a480f38d3b4481"
+  },
+  {
+   "path": "experiments/ccpl_class_balanced_learning_v1/resume_runner.ps1",
+   "category": "selected experiment M9",
+   "bytes": 477,
+   "sha256": "cc44bb56226ff5bb07339394dee10b7419fb368850d14a23ba594b46d04a68f4"
+  },
+  {
+   "path": "experiments/ccpl_class_balanced_learning_v1/runner.py",
+   "category": "selected experiment M9",
+   "bytes": 8694,
+   "sha256": "aeae472e057480a00322a2903c8d3fe6f47479e81ad2d9076b29f5e43a9b52f6"
+  },
+  {
+   "path": "experiments/ccpl_class_balanced_learning_v1/start_runner.ps1",
+   "category": "selected experiment M9",
+   "bytes": 842,
+   "sha256": "5c2dffa6f3e3d7ad9731a874f4ad00bdaa56c0091d26ab55ae79c00414e46e40"
+  },
+  {
+   "path": "experiments/ccpl_class_balanced_learning_v1/status.ps1",
+   "category": "selected experiment M9",
+   "bytes": 1195,
+   "sha256": "7854fe5b3c973519b14da9cceb4442ce2581a40323014a56585df997256c998f"
+  },
+  {
+   "path": "experiments/ccpl_discriminative_knowledge_v1/AGGREGATED_METRICS.csv",
+   "category": "history evidence M6",
+   "bytes": 2001,
+   "sha256": "c2cd03a1b2c95d2112d26ce0fe76bbb6e7ad88cd3f58c619b3129cde5ea6cae9"
+  },
+  {
+   "path": "experiments/ccpl_discriminative_knowledge_v1/ALL_RUN_METRICS.csv",
+   "category": "history evidence M6",
+   "bytes": 5358,
+   "sha256": "076e235656488139648dd0bc20550df883483c0b1979db1c589cd93b8002db11"
+  },
+  {
+   "path": "experiments/ccpl_discriminative_knowledge_v1/EXPERIMENT_MANIFEST.json",
+   "category": "history evidence M6",
+   "bytes": 1934,
+   "sha256": "12abf8ae9a592a4b18bd19af24f00f2a9153bcf4885edc291802c754fad5852a"
+  },
+  {
+   "path": "experiments/ccpl_discriminative_knowledge_v1/EXPERIMENT_PROTOCOL.md",
+   "category": "history evidence M6",
+   "bytes": 3005,
+   "sha256": "cd76ddef74cfc928d998eb479e79bd34d4ecab09909a84996f506b6cc46a62c9"
+  },
+  {
+   "path": "experiments/ccpl_discriminative_knowledge_v1/KNOWLEDGE_SUPERVISION.csv",
+   "category": "history evidence M6",
+   "bytes": 43981,
+   "sha256": "44cdba7e77c487d3b647e4880f24310019a483c66eff9cea2eae8135b036771d"
+  },
+  {
+   "path": "experiments/ccpl_discriminative_knowledge_v1/MEDICAL_BANK_MANIFEST.json",
+   "category": "history evidence M6",
+   "bytes": 12800,
+   "sha256": "f9073cd97f1c4a1e39ccc693416dac70981f439268b15ede7cd5d61d3a067066"
+  },
+  {
+   "path": "experiments/ccpl_discriminative_knowledge_v1/PARAMETER_RUNTIME.csv",
+   "category": "history evidence M6",
+   "bytes": 2104,
+   "sha256": "ed5aaf1bb1af99ea71d76138ab83dd970665368de746af2d22d356e68a6d982e"
+  },
+  {
+   "path": "experiments/ccpl_discriminative_knowledge_v1/PER_CLASS_METRICS.csv",
+   "category": "history evidence M6",
+   "bytes": 6049,
+   "sha256": "e251dd6570a9aa3c0f4d0f6ae226e64449b5b223a93c2040cde2ce111071e7ae"
+  },
+  {
+   "path": "experiments/ccpl_discriminative_knowledge_v1/SUMMARY.md",
+   "category": "history evidence M6",
+   "bytes": 5652,
+   "sha256": "8f0a9014b9c8f52d5634af365f3a589f7be06ec98ad5652851166c361665537b"
+  },
+  {
+   "path": "experiments/ccpl_discriminative_knowledge_v1/TRAINING_BEHAVIOR.csv",
+   "category": "history evidence M6",
+   "bytes": 96235,
+   "sha256": "e6604168bfb01f43dd9a4e9fab8420774d13ef3aa3b04874aa88beaadc31ec13"
+  },
+  {
+   "path": "experiments/ccpl_global_anchored_grounding_v1/AGGREGATED_METRICS.csv",
+   "category": "selected experiment M8",
+   "bytes": 5796,
+   "sha256": "f8dbdb875de18503bbc1e1b73da7711bfb7fe7a8cdccc6bab7721770235d4a31"
+  },
+  {
+   "path": "experiments/ccpl_global_anchored_grounding_v1/ALL_RUN_METRICS.csv",
+   "category": "selected experiment M8",
+   "bytes": 3576,
+   "sha256": "d577cab4d53e759d9a19af32cf8b15b8e0732671b4bfbae0c816dc9ec76dc4da"
+  },
+  {
+   "path": "experiments/ccpl_global_anchored_grounding_v1/CCPL_GLOBAL_ANCHORED_GROUNDING_RESULTS.xlsx",
+   "category": "selected experiment M8",
+   "bytes": 157545,
+   "sha256": "913057baf74db5a0a39c9652e59e6c2c723492424c21e1e5cc6b9fd1c842abed"
+  },
+  {
+   "path": "experiments/ccpl_global_anchored_grounding_v1/CLASS_LEVEL_COMPLEMENTARITY.csv",
+   "category": "selected experiment M8",
+   "bytes": 8058,
+   "sha256": "1327f45f6666270f0a703130d6a03270cd1b4d67ee518fa97e0dd605d08cfbf4"
+  },
+  {
+   "path": "experiments/ccpl_global_anchored_grounding_v1/COMPLEMENTARITY_ANALYSIS.csv",
+   "category": "selected experiment M8",
+   "bytes": 3177,
+   "sha256": "afb9246551dd13abbb93f6889fa45a7e4926ace5f2e47c40913ff3a62c997636"
+  },
+  {
+   "path": "experiments/ccpl_global_anchored_grounding_v1/EXPERIMENT_MANIFEST.json",
+   "category": "selected experiment M8",
+   "bytes": 6869,
+   "sha256": "00266a181bdc5f98c0b0e038e0f72541f3fd500136e6f82bb729e2037d45f75c"
+  },
+  {
+   "path": "experiments/ccpl_global_anchored_grounding_v1/EXPERIMENT_PROTOCOL.md",
+   "category": "selected experiment M8",
+   "bytes": 5464,
+   "sha256": "ad7393220091d9b089d16ff2584401a31dbbb00977ac7109ca55ba46c9b9a247"
+  },
+  {
+   "path": "experiments/ccpl_global_anchored_grounding_v1/FAILURE_FLAGS.csv",
+   "category": "selected experiment M8",
+   "bytes": 4571,
+   "sha256": "32f605bb1adeb0cce82862c2c79f45f1a2e5332ca6eeb30338ed1832a08b950d"
+  },
+  {
+   "path": "experiments/ccpl_global_anchored_grounding_v1/GLOBAL_LOCAL_DIAGNOSTICS.csv",
+   "category": "selected experiment M8",
+   "bytes": 5025,
+   "sha256": "c5d4f4950c56578f9fd5a50081513e70784aa89dfbeb7c69adaa0bad112f9db0"
+  },
+  {
+   "path": "experiments/ccpl_global_anchored_grounding_v1/LOGIT_MARGIN_STATISTICS.csv",
+   "category": "selected experiment M8",
+   "bytes": 8461,
+   "sha256": "1b5647686c60318ec4db686880e14a2704c6b50b8d4b682f93fd8f3a98034c68"
+  },
+  {
+   "path": "experiments/ccpl_global_anchored_grounding_v1/PARAMETER_RUNTIME.csv",
+   "category": "selected experiment M8",
+   "bytes": 2282,
+   "sha256": "a1cb5fb42f7fc065fec4bb66d2fd755f10fb3ad45f830a08c5a9edd7507ceb13"
+  },
+  {
+   "path": "experiments/ccpl_global_anchored_grounding_v1/PER_CLASS_METRICS.csv",
+   "category": "selected experiment M8",
+   "bytes": 16162,
+   "sha256": "2642936529940a9c092f17db21444fa85cbe6de3eca89f55e59ee4c82c3f50af"
+  },
+  {
+   "path": "experiments/ccpl_global_anchored_grounding_v1/PREFLIGHT_REPORT.json",
+   "category": "selected experiment M8",
+   "bytes": 4340,
+   "sha256": "88a6a7dc64b9d8d5d9e570a7496f305db29332a88a9b2283dc5277ca6da288c4"
+  },
+  {
+   "path": "experiments/ccpl_global_anchored_grounding_v1/RUN_QUEUE.csv",
+   "category": "selected experiment M8",
+   "bytes": 783,
+   "sha256": "5079442544312c0971eb9ec76b49a658a30cf3179abd1783bdaa86574213782f"
+  },
+  {
+   "path": "experiments/ccpl_global_anchored_grounding_v1/STABILITY_SUMMARY.csv",
+   "category": "selected experiment M8",
+   "bytes": 1626,
+   "sha256": "276fef07f9a7560e1ca7e5a566634751bac3ff6962251ef212277a5f210399c7"
+  },
+  {
+   "path": "experiments/ccpl_global_anchored_grounding_v1/STAGE1_REUSE_AUDIT.json",
+   "category": "selected experiment M8",
+   "bytes": 19485,
+   "sha256": "1d5ec85eb2b0be3137077d1e1972dc8b4e801d7c145576707520656263e428a1"
+  },
+  {
+   "path": "experiments/ccpl_global_anchored_grounding_v1/SUMMARY.md",
+   "category": "selected experiment M8",
+   "bytes": 8705,
+   "sha256": "58a9f4c95f07e3cfd885753de404b9f08c5fe964b16abb8d4f8f5363a69ec075"
+  },
+  {
+   "path": "experiments/ccpl_global_anchored_grounding_v1/TRAINING_BEHAVIOR.csv",
+   "category": "selected experiment M8",
+   "bytes": 132242,
+   "sha256": "9f37cda3ed74db662c1ea17eb204db1fc5004634359a350a334edb290c6e6f05"
+  },
+  {
+   "path": "experiments/ccpl_global_anchored_grounding_v1/VALIDATION_REPORT.json",
+   "category": "selected experiment M8",
+   "bytes": 30807,
+   "sha256": "a0943a1b27751c181de9c28c63d25d43b47bc93e5e1c142163991952cbb38cd3"
+  },
+  {
+   "path": "experiments/ccpl_global_anchored_grounding_v1/analyze.py",
+   "category": "selected experiment M8",
+   "bytes": 25699,
+   "sha256": "47d2a53b438fdd9245daff0cdf9e8ae2c01de620b0e9d8166299dcd029f2e174"
+  },
+  {
+   "path": "experiments/ccpl_global_anchored_grounding_v1/build_xlsx.py",
+   "category": "selected experiment M8",
+   "bytes": 5638,
+   "sha256": "ca169da09719246f02045da9c25d58edfcce8d35d71885a64ea0dfcedee4facc"
+  },
+  {
+   "path": "experiments/ccpl_global_anchored_grounding_v1/eval_runs/BTMRI.K1.seed1.M8.EVAL.json",
+   "category": "selected experiment M8",
+   "bytes": 7911,
+   "sha256": "8ca9a072829123a708db7e360edc078b08977ad96ba705748ce780cfcf3c8a38"
+  },
+  {
+   "path": "experiments/ccpl_global_anchored_grounding_v1/eval_runs/BTMRI.K1.seed2.M8.EVAL.json",
+   "category": "selected experiment M8",
+   "bytes": 7885,
+   "sha256": "a9f4e832c3b8a3a66c29278553fa07d89d1a2fc984c766266dba6a0b1042b45c"
+  },
+  {
+   "path": "experiments/ccpl_global_anchored_grounding_v1/eval_runs/BTMRI.K1.seed3.M8.EVAL.json",
+   "category": "selected experiment M8",
+   "bytes": 7941,
+   "sha256": "ebb92d68e0d3a66f128931b42bf1d79721456e8fbdac7fe9c4dbe9be75ed3f2d"
+  },
+  {
+   "path": "experiments/ccpl_global_anchored_grounding_v1/eval_runs/BTMRI.K16.seed1.M8.EVAL.json",
+   "category": "selected experiment M8",
+   "bytes": 7899,
+   "sha256": "18154ff0b63a0e339b7064eb2afae19694ce5a75421b9323cdc5468e6a8bad65"
+  },
+  {
+   "path": "experiments/ccpl_global_anchored_grounding_v1/eval_runs/BTMRI.K16.seed2.M8.EVAL.json",
+   "category": "selected experiment M8",
+   "bytes": 7903,
+   "sha256": "f59256e2c000117812457f440d2f62d0fcf24a5b9379b5e8b95060bafc6d0003"
+  },
+  {
+   "path": "experiments/ccpl_global_anchored_grounding_v1/eval_runs/BTMRI.K16.seed3.M8.EVAL.json",
+   "category": "selected experiment M8",
+   "bytes": 7890,
+   "sha256": "8e89875b1a184dc373cf82b725903eecdf92fd8bb4a080e1fa97c5f095a46331"
+  },
+  {
+   "path": "experiments/ccpl_global_anchored_grounding_v1/eval_runs/BTMRI.K2.seed1.M8.EVAL.json",
+   "category": "selected experiment M8",
+   "bytes": 7950,
+   "sha256": "4c856909d545312facc740eab303098c9823a646b89ff9f50be71e1eafe18e45"
+  },
+  {
+   "path": "experiments/ccpl_global_anchored_grounding_v1/eval_runs/BTMRI.K2.seed2.M8.EVAL.json",
+   "category": "selected experiment M8",
+   "bytes": 7896,
+   "sha256": "a81242bcd905687e2fb9221c2e5d54bcc81a3859abb4896ebc3525d160080025"
+  },
+  {
+   "path": "experiments/ccpl_global_anchored_grounding_v1/eval_runs/BTMRI.K2.seed3.M8.EVAL.json",
+   "category": "selected experiment M8",
+   "bytes": 7896,
+   "sha256": "d004210d4d89a54488cf7a5008a751bee9912cd3670cb2611e7474c6020b8528"
+  },
+  {
+   "path": "experiments/ccpl_global_anchored_grounding_v1/eval_runs/BTMRI.K4.seed1.M8.EVAL.json",
+   "category": "selected experiment M8",
+   "bytes": 7920,
+   "sha256": "b4bd95b6c68af1a5564841f333a639e66ce0f507b226594cf56448c863cdb035"
+  },
+  {
+   "path": "experiments/ccpl_global_anchored_grounding_v1/eval_runs/BTMRI.K4.seed2.M8.EVAL.json",
+   "category": "selected experiment M8",
+   "bytes": 7891,
+   "sha256": "85b556727a9bb399998778c67912a78962711acace083e511cf043f47fdc8a45"
+  },
+  {
+   "path": "experiments/ccpl_global_anchored_grounding_v1/eval_runs/BTMRI.K4.seed3.M8.EVAL.json",
+   "category": "selected experiment M8",
+   "bytes": 7922,
+   "sha256": "29cf4263f69669eb1c2ca6ca3e8169154e21133c41e04fb5843386fb238cb03c"
+  },
+  {
+   "path": "experiments/ccpl_global_anchored_grounding_v1/eval_runs/BTMRI.K8.seed1.M8.EVAL.json",
+   "category": "selected experiment M8",
+   "bytes": 7900,
+   "sha256": "db64554bd6d365dd9f516e8da8f77b1341e958d009b4178f7dce4624bcfc5cc2"
+  },
+  {
+   "path": "experiments/ccpl_global_anchored_grounding_v1/eval_runs/BTMRI.K8.seed2.M8.EVAL.json",
+   "category": "selected experiment M8",
+   "bytes": 7904,
+   "sha256": "f7247c8807f338351d13fe4748a427e02909588833734aa7b716d35b4a242eb8"
+  },
+  {
+   "path": "experiments/ccpl_global_anchored_grounding_v1/eval_runs/BTMRI.K8.seed3.M8.EVAL.json",
+   "category": "selected experiment M8",
+   "bytes": 7904,
+   "sha256": "5dd80061d452f1cfde6b2dfe2568d979a9a81bb1198fa31708c8f1b25f062dde"
+  },
+  {
+   "path": "experiments/ccpl_global_anchored_grounding_v1/m8_common.py",
+   "category": "selected experiment M8",
+   "bytes": 2856,
+   "sha256": "04fc43cd075568e082a8794dab01134cac33409ecd4b13c6c4f1dfdf099e0644"
+  },
+  {
+   "path": "experiments/ccpl_global_anchored_grounding_v1/m8_eval.py",
+   "category": "selected experiment M8",
+   "bytes": 7456,
+   "sha256": "bb59f31691747f98dabd70d835a60b7ceb29efedd1ce2de3eca39efe87e3fe9f"
+  },
+  {
+   "path": "experiments/ccpl_global_anchored_grounding_v1/m8_model.py",
+   "category": "selected experiment M8",
+   "bytes": 5302,
+   "sha256": "3bd036e8177ef91a95bf84b69a39d095aa922610fb3a4403419e139a993151d7"
+  },
+  {
+   "path": "experiments/ccpl_global_anchored_grounding_v1/m8_train.py",
+   "category": "selected experiment M8",
+   "bytes": 14300,
+   "sha256": "58e347c150d156f6ec2f0e2559bb6ba4fecdd844e10038c2e07e83e168ea76ad"
+  },
+  {
+   "path": "experiments/ccpl_global_anchored_grounding_v1/package.py",
+   "category": "selected experiment M8",
+   "bytes": 2116,
+   "sha256": "65ffe10cb010aef99886f2e90de138b5fabbd77978f1c1bb8d32a2c926cfd6f1"
+  },
+  {
+   "path": "experiments/ccpl_global_anchored_grounding_v1/predictions/BTMRI.K1.seed1.M8.json",
+   "category": "selected experiment M8",
+   "bytes": 772221,
+   "sha256": "5adde890d3e3a990d9fbf1e558ff86b33fff926162abe15358ee1b3f87b24c54"
+  },
+  {
+   "path": "experiments/ccpl_global_anchored_grounding_v1/predictions/BTMRI.K1.seed2.M8.json",
+   "category": "selected experiment M8",
+   "bytes": 769735,
+   "sha256": "85949a7cbfa78be39b0d17f80da5cf32b4c5a50341812c68dd05f5a6b38c0d27"
+  },
+  {
+   "path": "experiments/ccpl_global_anchored_grounding_v1/predictions/BTMRI.K1.seed3.M8.json",
+   "category": "selected experiment M8",
+   "bytes": 770238,
+   "sha256": "3e10868a1a44ba3680d2be9e99e8959aebbc8ecefb1111017988716141a57995"
+  },
+  {
+   "path": "experiments/ccpl_global_anchored_grounding_v1/predictions/BTMRI.K16.seed1.M8.json",
+   "category": "selected experiment M8",
+   "bytes": 769793,
+   "sha256": "ada38c063c60136384a7ac8783bab224d1d1209c414c48cb19d65a9b698be90b"
+  },
+  {
+   "path": "experiments/ccpl_global_anchored_grounding_v1/predictions/BTMRI.K16.seed2.M8.json",
+   "category": "selected experiment M8",
+   "bytes": 770678,
+   "sha256": "e58a07ca45a4d5fcbc32cbda2c6f23c024ccf6665c842bdf224b41551529b13e"
+  },
+  {
+   "path": "experiments/ccpl_global_anchored_grounding_v1/predictions/BTMRI.K16.seed3.M8.json",
+   "category": "selected experiment M8",
+   "bytes": 769090,
+   "sha256": "d7f0b45966025f90b7a4fdbeaaaaaee3f0cc718f1b83234c5bfdaad4da0f1247"
+  },
+  {
+   "path": "experiments/ccpl_global_anchored_grounding_v1/predictions/BTMRI.K2.seed1.M8.json",
+   "category": "selected experiment M8",
+   "bytes": 770749,
+   "sha256": "5de3f970d2d20697e29b8e9288de4d3c4d3069ea78e4fd486fa7d1f52f5e9a90"
+  },
+  {
+   "path": "experiments/ccpl_global_anchored_grounding_v1/predictions/BTMRI.K2.seed2.M8.json",
+   "category": "selected experiment M8",
+   "bytes": 768920,
+   "sha256": "5dc771e2097aebd55b6496a8351f67a3dd3a43180e36034a85cba7445e9710f7"
+  },
+  {
+   "path": "experiments/ccpl_global_anchored_grounding_v1/predictions/BTMRI.K2.seed3.M8.json",
+   "category": "selected experiment M8",
+   "bytes": 768440,
+   "sha256": "d32fd97775afe77062995130073a6c2e9d039e02997382e76e2749b30e8e2dc5"
+  },
+  {
+   "path": "experiments/ccpl_global_anchored_grounding_v1/predictions/BTMRI.K4.seed1.M8.json",
+   "category": "selected experiment M8",
+   "bytes": 770451,
+   "sha256": "7ba239d191c78fac8ae52e6b99d688e3834a019873fd52252077469bb2825b39"
+  },
+  {
+   "path": "experiments/ccpl_global_anchored_grounding_v1/predictions/BTMRI.K4.seed2.M8.json",
+   "category": "selected experiment M8",
+   "bytes": 770925,
+   "sha256": "7cecf23cfa5558ce9c2e00c5477bf8f261f21105eef508fcfbddc68b697be1ff"
+  },
+  {
+   "path": "experiments/ccpl_global_anchored_grounding_v1/predictions/BTMRI.K4.seed3.M8.json",
+   "category": "selected experiment M8",
+   "bytes": 770474,
+   "sha256": "75a7e3c4cc53e5442300a4d0c5dedf3fd02d7a3c446d1553ea05f1b9fff1a6da"
+  },
+  {
+   "path": "experiments/ccpl_global_anchored_grounding_v1/predictions/BTMRI.K8.seed1.M8.json",
+   "category": "selected experiment M8",
+   "bytes": 769383,
+   "sha256": "9146b7f3745c5d27ce516d9788e23a5d4ea2c01e1bbddd90769b144d12488c07"
+  },
+  {
+   "path": "experiments/ccpl_global_anchored_grounding_v1/predictions/BTMRI.K8.seed2.M8.json",
+   "category": "selected experiment M8",
+   "bytes": 769410,
+   "sha256": "b8a736aa818648bdadaf1a0c2c41e2066257accf6eeb56ec59158edd48bcbc28"
+  },
+  {
+   "path": "experiments/ccpl_global_anchored_grounding_v1/predictions/BTMRI.K8.seed3.M8.json",
+   "category": "selected experiment M8",
+   "bytes": 769887,
+   "sha256": "2d0f2be9800fadea064bf669eeac32c808e87140c4fdc962fbab95d3b9ec66a8"
+  },
+  {
+   "path": "experiments/ccpl_global_anchored_grounding_v1/predictions/EVALUATION_MANIFEST.json",
+   "category": "selected experiment M8",
+   "bytes": 235328,
+   "sha256": "ca21abcf588fd10751be128b24b2f223b9b1878a25deb4ccc81c0f7925c188ae"
+  },
+  {
+   "path": "experiments/ccpl_global_anchored_grounding_v1/preflight.py",
+   "category": "selected experiment M8",
+   "bytes": 10080,
+   "sha256": "88280e747a62f5273d9c2edc9679dcd34e198e329f0f0e3fd6cd077fb5a8788f"
+  },
+  {
+   "path": "experiments/ccpl_global_anchored_grounding_v1/prepare.py",
+   "category": "selected experiment M8",
+   "bytes": 5892,
+   "sha256": "a7c98949db75c24bcb54713627c68f61bef47080e7053ab51f3066b47cb0796b"
+  },
+  {
+   "path": "experiments/ccpl_global_anchored_grounding_v1/resume_runner.ps1",
+   "category": "selected experiment M8",
+   "bytes": 479,
+   "sha256": "690f6befaefec9af781f05b2a71d0f1f1675a91cfad77dff156a3be3954e7629"
+  },
+  {
+   "path": "experiments/ccpl_global_anchored_grounding_v1/runner.py",
+   "category": "selected experiment M8",
+   "bytes": 8651,
+   "sha256": "f0783684e40d3e71dbff7a06d5df93ab2fe2e4710ecdd53061528b3405745c38"
+  },
+  {
+   "path": "experiments/ccpl_global_anchored_grounding_v1/start_runner.ps1",
+   "category": "selected experiment M8",
+   "bytes": 844,
+   "sha256": "771dbcdddb10acadefea51b4d082cf2e8bae89f417e8883dcb95b0d4462050ca"
+  },
+  {
+   "path": "experiments/ccpl_global_anchored_grounding_v1/status.ps1",
+   "category": "selected experiment M8",
+   "bytes": 721,
+   "sha256": "419e2a01c39210813b06928ac33877a80f079cba425d7549daad201365ba38d0"
+  },
+  {
+   "path": "experiments/ccpl_knowledge_guided_v1/AGGREGATED_METRICS.csv",
+   "category": "selected experiment M5",
+   "bytes": 1995,
+   "sha256": "98e602cec03d5a2e34a1ea407f502fd59001d8c718018f28224a6bd9f02071ac"
+  },
+  {
+   "path": "experiments/ccpl_knowledge_guided_v1/ALL_RUN_METRICS.csv",
+   "category": "selected experiment M5",
+   "bytes": 5363,
+   "sha256": "f3b1adcf5ccaf672569debe13c5512b0ba3ba039e45f025d1b3bfb53be10f8ca"
+  },
+  {
+   "path": "experiments/ccpl_knowledge_guided_v1/ANALYSIS_SUMMARY.json",
+   "category": "selected experiment M5",
+   "bytes": 2544,
+   "sha256": "3c2489eb54f0929a29e74d4a25e33bcbec167f0ef1832d15dd3935345a830b1a"
+  },
+  {
+   "path": "experiments/ccpl_knowledge_guided_v1/CCPL_KNOWLEDGE_GUIDED_RESULTS.xlsx",
+   "category": "selected experiment M5",
+   "bytes": 116635,
+   "sha256": "76dcfcb6d3dacf3c7224d8cf6c02254c5660d523430752f46005ac3263fb7c1d"
+  },
+  {
+   "path": "experiments/ccpl_knowledge_guided_v1/EXPERIMENT_MANIFEST.json",
+   "category": "selected experiment M5",
+   "bytes": 1611,
+   "sha256": "ce1ca392c6bf7e656f9886af9786ed43438245f5d37ac1a2e457321f88714d38"
+  },
+  {
+   "path": "experiments/ccpl_knowledge_guided_v1/EXPERIMENT_PROTOCOL.md",
+   "category": "selected experiment M5",
+   "bytes": 2748,
+   "sha256": "8decf097c91ef76fcbc0cb84c4373c3a3942625bdcc38752e1a37381f5b68371"
+  },
+  {
+   "path": "experiments/ccpl_knowledge_guided_v1/KNOWLEDGE_SUPERVISION.csv",
+   "category": "selected experiment M5",
+   "bytes": 44047,
+   "sha256": "7d5720ecee6f1697242df099f06c0db5af40ef43db4ae53d889afc2ee5770f35"
+  },
+  {
+   "path": "experiments/ccpl_knowledge_guided_v1/MEDICAL_BANK_MANIFEST.json",
+   "category": "selected experiment M5",
+   "bytes": 9733,
+   "sha256": "dbfa8e09760ee7283895ec945c95a3c9a82b3672b6c0c7f1ea7b5be6e0094dd4"
+  },
+  {
+   "path": "experiments/ccpl_knowledge_guided_v1/PARAMETER_RUNTIME.csv",
+   "category": "selected experiment M5",
+   "bytes": 2104,
+   "sha256": "ef480e66632855f19449f275d83e4cbbb15dc7e585b8437fa7580960e4dc6637"
+  },
+  {
+   "path": "experiments/ccpl_knowledge_guided_v1/PER_CLASS_METRICS.csv",
+   "category": "selected experiment M5",
+   "bytes": 6054,
+   "sha256": "da46dba94a0b16539cef8a69010efbe1e63a7b8314eea8cf0a42be22acc6e861"
+  },
+  {
+   "path": "experiments/ccpl_knowledge_guided_v1/PREFLIGHT_REPORT.json",
+   "category": "selected experiment M5",
+   "bytes": 2979,
+   "sha256": "18973a4aa1bd9f6191ea923baf2089cb0a21b8a6bcb009389bc5082f31cf2e8e"
+  },
+  {
+   "path": "experiments/ccpl_knowledge_guided_v1/RUN_QUEUE.csv",
+   "category": "selected experiment M5",
+   "bytes": 445,
+   "sha256": "932432947bacb726205de6c94a47ca2b64607403f955b741111cd82986876b24"
+  },
+  {
+   "path": "experiments/ccpl_knowledge_guided_v1/SUMMARY.md",
+   "category": "selected experiment M5",
+   "bytes": 4763,
+   "sha256": "246bacecd84400afdf09de64e75500e4eda4f8329229d16b27503d9d2b420491"
+  },
+  {
+   "path": "experiments/ccpl_knowledge_guided_v1/TRAINING_BEHAVIOR.csv",
+   "category": "selected experiment M5",
+   "bytes": 96439,
+   "sha256": "ef0293f323470c245cc580628341681244ad04a19e40968f99d9cb2cd72f22dc"
+  },
+  {
+   "path": "experiments/ccpl_knowledge_guided_v1/analyze.py",
+   "category": "selected experiment M5",
+   "bytes": 10250,
+   "sha256": "e167b70b07f8f96c1585f7321da5bdb28c2c40fcbbadf647f0e9b7b14340a82f"
+  },
+  {
+   "path": "experiments/ccpl_knowledge_guided_v1/build_xlsx.py",
+   "category": "selected experiment M5",
+   "bytes": 3558,
+   "sha256": "6e6f0527c952ab0db07ae7e8cfb05f8b271a93f992f4e499ebbb0d6b263dd07d"
+  },
+  {
+   "path": "experiments/ccpl_knowledge_guided_v1/evaluate.py",
+   "category": "selected experiment M5",
+   "bytes": 4447,
+   "sha256": "4a8891bf575664c2e769bf103dbc43a720011f1a956f7b45fafbc9028737f1e4"
+  },
+  {
+   "path": "experiments/ccpl_knowledge_guided_v1/evaluation/predictions/BTMRI.K1.seed1.M5.json",
+   "category": "selected experiment M5",
+   "bytes": 376862,
+   "sha256": "9407a0b1514203f71b5bd31b9b2e45c9911f39f9c39237835bea3bc2cb489dbc"
+  },
+  {
+   "path": "experiments/ccpl_knowledge_guided_v1/evaluation/predictions/BTMRI.K1.seed2.M5.json",
+   "category": "selected experiment M5",
+   "bytes": 379867,
+   "sha256": "6795228f7f012a8b06ae729dd84b0283a10df6780cca871a228a5ad99fc1ecec"
+  },
+  {
+   "path": "experiments/ccpl_knowledge_guided_v1/evaluation/predictions/BTMRI.K1.seed3.M5.json",
+   "category": "selected experiment M5",
+   "bytes": 379702,
+   "sha256": "48958f4eac080edd474215c49f18edf7df90e7ccf123501f8d5c9cec6493fdca"
+  },
+  {
+   "path": "experiments/ccpl_knowledge_guided_v1/evaluation/predictions/BTMRI.K16.seed1.M5.json",
+   "category": "selected experiment M5",
+   "bytes": 375899,
+   "sha256": "df84d34f9840ccb0c1e61176be4fbeff8b4f69c78fdb1315d5900ab3dfeb740e"
+  },
+  {
+   "path": "experiments/ccpl_knowledge_guided_v1/evaluation/predictions/BTMRI.K16.seed2.M5.json",
+   "category": "selected experiment M5",
+   "bytes": 375587,
+   "sha256": "e89cc985aff5f1d55ab0273e45c01891c04db350ffb82c61872f18685a97ca8b"
+  },
+  {
+   "path": "experiments/ccpl_knowledge_guided_v1/evaluation/predictions/BTMRI.K16.seed3.M5.json",
+   "category": "selected experiment M5",
+   "bytes": 375493,
+   "sha256": "c9fbc752e127f3f09c27fa2229e6e23a23b3d9e0b3c903111ac21b885225526f"
+  },
+  {
+   "path": "experiments/ccpl_knowledge_guided_v1/evaluation/predictions/BTMRI.K2.seed1.M5.json",
+   "category": "selected experiment M5",
+   "bytes": 375927,
+   "sha256": "361b9778dbb2cb11a56124f49577282a51f3a9310aa82d69434f21ed65a1302a"
+  },
+  {
+   "path": "experiments/ccpl_knowledge_guided_v1/evaluation/predictions/BTMRI.K2.seed2.M5.json",
+   "category": "selected experiment M5",
+   "bytes": 375261,
+   "sha256": "1f670cb1cac920f0cc573f79ab6e7b004805e78654fc1faa17209fd817d754d2"
+  },
+  {
+   "path": "experiments/ccpl_knowledge_guided_v1/evaluation/predictions/BTMRI.K2.seed3.M5.json",
+   "category": "selected experiment M5",
+   "bytes": 374536,
+   "sha256": "134817d4a79e2394451a376fd6987cc835c90dfe21f3eb9a32b7e634a94175ab"
+  },
+  {
+   "path": "experiments/ccpl_knowledge_guided_v1/evaluation/predictions/BTMRI.K4.seed1.M5.json",
+   "category": "selected experiment M5",
+   "bytes": 375491,
+   "sha256": "623e5cfb1019f3d303b7868d33ea8b2819a91c10a8c48192f8814234697414b5"
+  },
+  {
+   "path": "experiments/ccpl_knowledge_guided_v1/evaluation/predictions/BTMRI.K4.seed2.M5.json",
+   "category": "selected experiment M5",
+   "bytes": 379336,
+   "sha256": "036973a4ac60aa960e69b763a6700a8c6440e16057852144d2b20550265fcd4e"
+  },
+  {
+   "path": "experiments/ccpl_knowledge_guided_v1/evaluation/predictions/BTMRI.K4.seed3.M5.json",
+   "category": "selected experiment M5",
+   "bytes": 375719,
+   "sha256": "cdb34b0c70ebe326ff62b45ca5aea5364a1405e4afed2f1811c0e0b0f351a568"
+  },
+  {
+   "path": "experiments/ccpl_knowledge_guided_v1/evaluation/predictions/BTMRI.K8.seed1.M5.json",
+   "category": "selected experiment M5",
+   "bytes": 376066,
+   "sha256": "27612fe3f9411595cb60a4921e4bbe073dc4765617982afec7f72569881615b7"
+  },
+  {
+   "path": "experiments/ccpl_knowledge_guided_v1/evaluation/predictions/BTMRI.K8.seed2.M5.json",
+   "category": "selected experiment M5",
+   "bytes": 376152,
+   "sha256": "50c2779fd6658d62a82c484a371799d665c6973964adf949378c62894c20b25b"
+  },
+  {
+   "path": "experiments/ccpl_knowledge_guided_v1/evaluation/predictions/BTMRI.K8.seed3.M5.json",
+   "category": "selected experiment M5",
+   "bytes": 375364,
+   "sha256": "2d9cdca56dd5de5e91e231ddfc37f295c698a2c070b4658aa90cf9c740cd5549"
+  },
+  {
+   "path": "experiments/ccpl_knowledge_guided_v1/evaluation/predictions/EVALUATION_MANIFEST.json",
+   "category": "selected experiment M5",
+   "bytes": 616,
+   "sha256": "647c0d9e3e4847239c5a111682215000896dc0e1ac9bd5f7238a60cd493a5440"
+  },
+  {
+   "path": "experiments/ccpl_knowledge_guided_v1/evaluation/raw/analysis_summary.json",
+   "category": "selected experiment M5",
+   "bytes": 2544,
+   "sha256": "3c2489eb54f0929a29e74d4a25e33bcbec167f0ef1832d15dd3935345a830b1a"
+  },
+  {
+   "path": "experiments/ccpl_knowledge_guided_v1/evaluation/raw/eval_results.json",
+   "category": "selected experiment M5",
+   "bytes": 26854,
+   "sha256": "b67f06243487b273d16d2ce907a2d4a2707c5186e553f8412b3ba047ebeec4d8"
+  },
+  {
+   "path": "experiments/ccpl_knowledge_guided_v1/kg_common.py",
+   "category": "selected experiment M5",
+   "bytes": 2090,
+   "sha256": "8073afbf48269c00dca6c2e252ab1646b56f9ea6742f6846cd1a45ad4a34a8d9"
+  },
+  {
+   "path": "experiments/ccpl_knowledge_guided_v1/kg_model.py",
+   "category": "selected experiment M5",
+   "bytes": 4270,
+   "sha256": "1b16f0818bb397c168a126bf310774903edd7298680d291dd4b8dd679a53fe29"
+  },
+  {
+   "path": "experiments/ccpl_knowledge_guided_v1/kg_train.py",
+   "category": "selected experiment M5",
+   "bytes": 11169,
+   "sha256": "a202b46963a95292c65cc86f0fe6589cc5a88bae1022ae811c03eaf634563718"
+  },
+  {
+   "path": "experiments/ccpl_knowledge_guided_v1/preflight.py",
+   "category": "selected experiment M5",
+   "bytes": 6480,
+   "sha256": "1ccdb527b72860aa8b63cbb1d7642a2d72268e89eff2c1f4b6ab34bd298e3d3a"
+  },
+  {
+   "path": "experiments/ccpl_knowledge_guided_v1/prepare_bank.py",
+   "category": "selected experiment M5",
+   "bytes": 4853,
+   "sha256": "595413512ff71af673abfb778bfc50f7ffa1624926d94648d86aece973aec942"
+  },
+  {
+   "path": "experiments/ccpl_knowledge_guided_v1/runner.py",
+   "category": "selected experiment M5",
+   "bytes": 6203,
+   "sha256": "cab5be1a687b2df071e2522e3c072ceb154ee11f4e38df58170271df357135dc"
+  },
+  {
+   "path": "experiments/ccpl_knowledge_guided_v1/start_runner.ps1",
+   "category": "selected experiment M5",
+   "bytes": 833,
+   "sha256": "ff9fb3112ebaa2f8dfc1a744aad88f954fff6e70523c765a22d4104f19f7200e"
+  },
+  {
+   "path": "experiments/ccpl_knowledge_guided_v1/status.ps1",
+   "category": "selected experiment M5",
+   "bytes": 726,
+   "sha256": "89ef1036328d49812f7f8199c7bd7dcba4f871cb72681f9c4769515d3466f79f"
+  },
+  {
+   "path": "experiments/ccpl_parameter_efficient_v1/BASELINE_REFERENCE.json",
+   "category": "selected experiment M3",
+   "bytes": 15953,
+   "sha256": "952560c2cd1b0d0f69d05c754426d43c769310f739c02fa6aa8f3754ca1bc822"
+  },
+  {
+   "path": "experiments/ccpl_parameter_efficient_v1/EXPERIMENT_MANIFEST.json",
+   "category": "selected experiment M3",
+   "bytes": 7772,
+   "sha256": "0b47fceb341a96c70f5fcf91c046ba9c9c755649e2bafbf971b2d094e94d283f"
+  },
+  {
+   "path": "experiments/ccpl_parameter_efficient_v1/EXPERIMENT_PROTOCOL.md",
+   "category": "selected experiment M3",
+   "bytes": 4687,
+   "sha256": "87b3b985765fcdf1ff9d490965bea3484a610957a32a7c194fdc1cdfe2ab2121"
+  },
+  {
+   "path": "experiments/ccpl_parameter_efficient_v1/PARAMETER_COUNTS.csv",
+   "category": "selected experiment M3",
+   "bytes": 392,
+   "sha256": "2d766c2314d87011e6f68a46e5f5d4ed030e937ef85818b8ffa0bacfe8da0068"
+  },
+  {
+   "path": "experiments/ccpl_parameter_efficient_v1/PREFLIGHT_REPORT.json",
+   "category": "selected experiment M3",
+   "bytes": 5320,
+   "sha256": "6f7e41641679ffbbb887380ad6b9a2a326f49c185ea93d7220dfafe26efb1e00"
+  },
+  {
+   "path": "experiments/ccpl_parameter_efficient_v1/RUN_QUEUE.csv",
+   "category": "selected experiment M3",
+   "bytes": 5214,
+   "sha256": "1b4bbd3f227facaa8447b20ea674e55b1750c9a80bd22086272aeb53be18ab57"
+  },
+  {
+   "path": "experiments/ccpl_parameter_efficient_v1/evaluation/AGGREGATED_METRICS.csv",
+   "category": "selected experiment M3",
+   "bytes": 4014,
+   "sha256": "62911cffaf20b0ed55f0afaa3d5015d21dcd3cc06cd4ee0b82a6e0974df214d5"
+  },
+  {
+   "path": "experiments/ccpl_parameter_efficient_v1/evaluation/ALL_RUN_METRICS.csv",
+   "category": "selected experiment M3",
+   "bytes": 21821,
+   "sha256": "71b70f50a92c2e1d7aa9044b2a01d84f9774158b022c6145df34eac1808ed58c"
+  },
+  {
+   "path": "experiments/ccpl_parameter_efficient_v1/evaluation/BASELINE_COMPATIBILITY.csv",
+   "category": "selected experiment M3",
+   "bytes": 7144,
+   "sha256": "91f6a033b5cd48125dc3602f9cc846c70535b62a06eb6b3f163bf773392a54dc"
+  },
+  {
+   "path": "experiments/ccpl_parameter_efficient_v1/evaluation/CCPL_PARAMETER_EFFICIENT_RESULTS.xlsx",
+   "category": "selected experiment M3",
+   "bytes": 63332,
+   "sha256": "83c2d24c7ecc4100918ec7dab010062b32bd772194f084ceda7fb740a45de30a"
+  },
+  {
+   "path": "experiments/ccpl_parameter_efficient_v1/evaluation/FINAL_EVALUATION_REPORT.md",
+   "category": "selected experiment M3",
+   "bytes": 18429,
+   "sha256": "b343847096f7fef9131517d81991b3882f6466ea6fc9b1445f7b49838d15da42"
+  },
+  {
+   "path": "experiments/ccpl_parameter_efficient_v1/evaluation/MATCHED_COMPARISONS.csv",
+   "category": "selected experiment M3",
+   "bytes": 3788,
+   "sha256": "2bb4be8570f39c360ce2d209116c954333da2e7c4bbb71122e424105728e5765"
+  },
+  {
+   "path": "experiments/ccpl_parameter_efficient_v1/evaluation/MATCHED_COMPARISONS_PER_CONDITION.csv",
+   "category": "selected experiment M3",
+   "bytes": 7155,
+   "sha256": "5adfb436ff347b45df9905ed4ee92614da1184c53fb423e305971c8d49c04665"
+  },
+  {
+   "path": "experiments/ccpl_parameter_efficient_v1/evaluation/PARAMETER_RUNTIME_COMPARISON.csv",
+   "category": "selected experiment M3",
+   "bytes": 2188,
+   "sha256": "ac07f2de1942fb8a56a991e4158e50b18085883935ce8520f6883291ce9cb2b8"
+  },
+  {
+   "path": "experiments/ccpl_parameter_efficient_v1/evaluation/PER_CLASS_METRICS.csv",
+   "category": "selected experiment M3",
+   "bytes": 22922,
+   "sha256": "7559d9f8c582d1025c4f6f07620fa2a9408f0b71f110b3a69ff885a3de66a072"
+  },
+  {
+   "path": "experiments/ccpl_parameter_efficient_v1/evaluation/RUNTIME_PER_RUN.csv",
+   "category": "selected experiment M3",
+   "bytes": 7391,
+   "sha256": "947f7a4aa30850ea15bbd5afe29ab7f81a9d3446d900f21d540eefea1c756b65"
+  },
+  {
+   "path": "experiments/ccpl_parameter_efficient_v1/evaluation/SUMMARY.md",
+   "category": "selected experiment M3",
+   "bytes": 3122,
+   "sha256": "5573c010212f7f41a58ffa9b05d70caa08e1e8a473a3c8153a60dbc33e71fb2a"
+  },
+  {
+   "path": "experiments/ccpl_parameter_efficient_v1/evaluation/TRAINING_BEHAVIOR.csv",
+   "category": "selected experiment M3",
+   "bytes": 13741,
+   "sha256": "86f83a2096c24ab0ddac9f32c09cca09640f9ffeab5c2ff5ede1fe2f7a750865"
+  },
+  {
+   "path": "experiments/ccpl_parameter_efficient_v1/evaluation/VALIDATION_REPORT.json",
+   "category": "selected experiment M3",
+   "bytes": 51770,
+   "sha256": "ce91d241e60467bb4c9ff92652f4b7048d672b7f206938fb04a5c042ee5fa5a8"
+  },
+  {
+   "path": "experiments/ccpl_parameter_efficient_v1/evaluation/code/analyze.py",
+   "category": "selected experiment M3",
+   "bytes": 31670,
+   "sha256": "f4b7acbf9610b1a707edf30d0eb2ec820ab339fbc24d3b355f42eb29cb536a86"
+  },
+  {
+   "path": "experiments/ccpl_parameter_efficient_v1/evaluation/code/build_xlsx.py",
+   "category": "selected experiment M3",
+   "bytes": 10975,
+   "sha256": "902f095c1e849ee336ebe1c76030689ba6fb62afb127c610e4f02d3c151ab257"
+  },
+  {
+   "path": "experiments/ccpl_parameter_efficient_v1/evaluation/code/eval_runs.py",
+   "category": "selected experiment M3",
+   "bytes": 12646,
+   "sha256": "2268a6438322d71d21bbe39dd76d20a18efe7ceba0b0b0d1eefdad9040920a48"
+  },
+  {
+   "path": "experiments/ccpl_parameter_efficient_v1/evaluation/code/rebuild_summary.py",
+   "category": "selected experiment M3",
+   "bytes": 5187,
+   "sha256": "29f88a85eb29c8384a81bc58d7c992f5229cabd7a5efc716e6b7632363265306"
+  },
+  {
+   "path": "experiments/ccpl_parameter_efficient_v1/evaluation/predictions/BTMRI.K1.seed1.M3.json",
+   "category": "selected experiment M3",
+   "bytes": 376816,
+   "sha256": "4bd50b3b215157fdbbd6623c17e5e9c89ce8feebafb6484f8219fb13a2ab4241"
+  },
+  {
+   "path": "experiments/ccpl_parameter_efficient_v1/evaluation/predictions/BTMRI.K1.seed2.M3.json",
+   "category": "selected experiment M3",
+   "bytes": 375746,
+   "sha256": "2616750bd768bcaa75a63703f6cb6d3ab1a9c53709c04ec4db60ed52cd9bbb1c"
+  },
+  {
+   "path": "experiments/ccpl_parameter_efficient_v1/evaluation/predictions/BTMRI.K1.seed3.M3.json",
+   "category": "selected experiment M3",
+   "bytes": 375780,
+   "sha256": "d61e05ac63206fea0e74b232306070c5303850e1cba3d25c71dafa5fe6489c02"
+  },
+  {
+   "path": "experiments/ccpl_parameter_efficient_v1/evaluation/predictions/BTMRI.K16.seed1.M3.json",
+   "category": "selected experiment M3",
+   "bytes": 376350,
+   "sha256": "8aab2ee6887556f09eb3717d91facb962b798cbc6a9258c8373a117ff933e6e6"
+  },
+  {
+   "path": "experiments/ccpl_parameter_efficient_v1/evaluation/predictions/BTMRI.K16.seed2.M3.json",
+   "category": "selected experiment M3",
+   "bytes": 377277,
+   "sha256": "7e549ad899c624fdd1b0950f9ca7ab664fc4f893ac0f9c2b48e04bcb7aa3cbbe"
+  },
+  {
+   "path": "experiments/ccpl_parameter_efficient_v1/evaluation/predictions/BTMRI.K16.seed3.M3.json",
+   "category": "selected experiment M3",
+   "bytes": 375694,
+   "sha256": "e51f4b3cf0062833c453159c680d561b961acd79f504556dfb553996517d1d1b"
+  },
+  {
+   "path": "experiments/ccpl_parameter_efficient_v1/evaluation/predictions/BTMRI.K2.seed1.M3.json",
+   "category": "selected experiment M3",
+   "bytes": 374534,
+   "sha256": "9ca2ce2f9139f7f0c74c5826615a36392508132f7792b3e8152af25cd0ef66ab"
+  },
+  {
+   "path": "experiments/ccpl_parameter_efficient_v1/evaluation/predictions/BTMRI.K2.seed2.M3.json",
+   "category": "selected experiment M3",
+   "bytes": 375940,
+   "sha256": "e5c6318c3afe35bd4359a51afe24f81bac73b6a92f9437db08c875dfbd3090b3"
+  },
+  {
+   "path": "experiments/ccpl_parameter_efficient_v1/evaluation/predictions/BTMRI.K2.seed3.M3.json",
+   "category": "selected experiment M3",
+   "bytes": 375490,
+   "sha256": "bac023e496be095c0049f4c055ce2772a97ea07297b461ed188a9a743430b13d"
+  },
+  {
+   "path": "experiments/ccpl_parameter_efficient_v1/evaluation/predictions/BTMRI.K4.seed1.M3.json",
+   "category": "selected experiment M3",
+   "bytes": 375176,
+   "sha256": "74bf1d949f92adac4a49ee076a92beef9760aeb0088d26ac5d8d8c79ec22931f"
+  },
+  {
+   "path": "experiments/ccpl_parameter_efficient_v1/evaluation/predictions/BTMRI.K4.seed2.M3.json",
+   "category": "selected experiment M3",
+   "bytes": 378846,
+   "sha256": "008f4eb0faf95d49701a8b7a8368e5ac9437bb99fb08de7a3dd6b897476fe3e2"
+  },
+  {
+   "path": "experiments/ccpl_parameter_efficient_v1/evaluation/predictions/BTMRI.K4.seed3.M3.json",
+   "category": "selected experiment M3",
+   "bytes": 379792,
+   "sha256": "f170a0936c0bb35bd27cf64819a7e0bb99b1ba732a639189df68b9a085264931"
+  },
+  {
+   "path": "experiments/ccpl_parameter_efficient_v1/evaluation/predictions/BTMRI.K8.seed1.M3.json",
+   "category": "selected experiment M3",
+   "bytes": 376711,
+   "sha256": "403d9462d6fe6dbd5a4e641549741e38694443063c6cd55d7a93870daa4fa898"
+  },
+  {
+   "path": "experiments/ccpl_parameter_efficient_v1/evaluation/predictions/BTMRI.K8.seed2.M3.json",
+   "category": "selected experiment M3",
+   "bytes": 375756,
+   "sha256": "289ecabaaad4fa62b2f2b826ce4091f571fbfaf711746a0f08cb04ceac892694"
+  },
+  {
+   "path": "experiments/ccpl_parameter_efficient_v1/evaluation/predictions/BTMRI.K8.seed3.M3.json",
+   "category": "selected experiment M3",
+   "bytes": 375428,
+   "sha256": "ae0c17ce7aa0afc3e4400fe7f5b23e2286484f67688f643cd389a5db3f78d442"
+  },
+  {
+   "path": "experiments/ccpl_parameter_efficient_v1/pe_common.py",
+   "category": "selected experiment M3",
+   "bytes": 8607,
+   "sha256": "e3065df016e46dc94290acc0f9770f61c7ef24718080acb9f2135cc7816aedc9"
+  },
+  {
+   "path": "experiments/ccpl_parameter_efficient_v1/pe_model.py",
+   "category": "selected experiment M3",
+   "bytes": 11321,
+   "sha256": "18fb1a06a94840a4b2aa8c458dc70be04e33e35f5cbcd22d03de254c4da9d6be"
+  },
+  {
+   "path": "experiments/ccpl_parameter_efficient_v1/pe_train.py",
+   "category": "selected experiment M3",
+   "bytes": 11975,
+   "sha256": "445bf6f9c96546e9d62c0b9def39808ef568145064aa343ec21d2626c86eabd9"
+  },
+  {
+   "path": "experiments/ccpl_parameter_efficient_v1/preflight.py",
+   "category": "selected experiment M3",
+   "bytes": 10803,
+   "sha256": "c856b9e51cae346e617f0a426bf054a613b899c1bb884832c4ba4215f43e8c9d"
+  },
+  {
+   "path": "experiments/ccpl_parameter_efficient_v1/prepare.py",
+   "category": "selected experiment M3",
+   "bytes": 8672,
+   "sha256": "1c7aa21c81ecd894f9987e92e3f9234b07f964c8443d09f94f1e10ffa15a8fcb"
+  },
+  {
+   "path": "experiments/ccpl_parameter_efficient_v1/runner.py",
+   "category": "selected experiment M3",
+   "bytes": 6226,
+   "sha256": "4fe2232c024d94fa4bffcaafa4591652eb4c36f77aea1f5fb1056c07dc9d856f"
+  },
+  {
+   "path": "experiments/ccpl_parameter_efficient_v1/start_runner.ps1",
+   "category": "selected experiment M3",
+   "bytes": 833,
+   "sha256": "064aac5f9cfb1e4cf4b41b87656c88a6fc9302703d6b7307b5cd68b9df575900"
+  },
+  {
+   "path": "experiments/ccpl_parameter_efficient_v1/status.ps1",
+   "category": "selected experiment M3",
+   "bytes": 661,
+   "sha256": "7e4e53d438ec2c08b35b58c037e368e2caa455726c39becb01cf38d9bd4f3fa1"
+  },
+  {
+   "path": "experiments/ccpl_parameter_efficient_v1/supports/K16.seed2.json",
+   "category": "selected experiment M3",
+   "bytes": 17563,
+   "sha256": "506796de0a304ee05a259c577f564e77eea363ea6ff58cdecf0ac96ee88af0c7"
+  },
+  {
+   "path": "experiments/ccpl_parameter_efficient_v1/supports/K16.seed3.json",
+   "category": "selected experiment M3",
+   "bytes": 17555,
+   "sha256": "6ff9215d476b82a4eb0bb83e3c92bec9a03abb152103f808f58517f6408faf41"
+  },
+  {
+   "path": "experiments/ccpl_parameter_efficient_v1/supports/K8.seed2.json",
+   "category": "selected experiment M3",
+   "bytes": 9093,
+   "sha256": "0c485dda210e48de7d6854d7c527af372e8db827f9a44412311fa07d30d4e376"
+  },
+  {
+   "path": "experiments/ccpl_parameter_efficient_v1/supports/K8.seed3.json",
+   "category": "selected experiment M3",
+   "bytes": 9093,
+   "sha256": "729b199602c3656ad8885241ae39d805bd0f87d9da6050931dac5666031468e0"
+  },
+  {
+   "path": "experiments/ccpl_progressive_grounding_v1/AGGREGATED_METRICS.csv",
+   "category": "history evidence M4",
+   "bytes": 2017,
+   "sha256": "731013c5bc08e87c7db4e011ae2c8c4fc147a07ca9f009ed5e79a9b96a86d4bc"
+  },
+  {
+   "path": "experiments/ccpl_progressive_grounding_v1/ALL_RUN_METRICS.csv",
+   "category": "history evidence M4",
+   "bytes": 5364,
+   "sha256": "846e6e9e3c57e3be3a012025a6f13c738d767fa8974ab4d9061d7249fae03e68"
+  },
+  {
+   "path": "experiments/ccpl_progressive_grounding_v1/EXPERIMENT_MANIFEST.json",
+   "category": "history evidence M4",
+   "bytes": 1718,
+   "sha256": "f178684943f060a5674d88fbbccbfa0cc351d53c012b2411797cfdf98b0dedfc"
+  },
+  {
+   "path": "experiments/ccpl_progressive_grounding_v1/EXPERIMENT_PROTOCOL.md",
+   "category": "history evidence M4",
+   "bytes": 2293,
+   "sha256": "76bd6403aaf674f828748bb90ecc838b794fa55b6af445afca79b8190ceeedb8"
+  },
+  {
+   "path": "experiments/ccpl_progressive_grounding_v1/PARAMETER_RUNTIME.csv",
+   "category": "history evidence M4",
+   "bytes": 2099,
+   "sha256": "24eab2557527590c97758753585b11f44ae466878e0bf1cac7a71aace78880b0"
+  },
+  {
+   "path": "experiments/ccpl_progressive_grounding_v1/PER_CLASS_METRICS.csv",
+   "category": "history evidence M4",
+   "bytes": 5986,
+   "sha256": "fefcae9aa2c65fe1f7bd9e4f19218718529fa1b8eced7f5ceaaee8aa58598915"
+  },
+  {
+   "path": "experiments/ccpl_progressive_grounding_v1/SUMMARY.md",
+   "category": "history evidence M4",
+   "bytes": 4569,
+   "sha256": "f938677b2d8d58a66c467ac7f4f0a2f67de0e215d190ebae407f7a914a6d1c4e"
+  },
+  {
+   "path": "experiments/ccpl_progressive_grounding_v1/TRAINING_BEHAVIOR.csv",
+   "category": "history evidence M4",
+   "bytes": 95991,
+   "sha256": "694f6b0822fec7283944903ee1d88a905b780fbf4daa38562162a943f7f996cf"
+  },
+  {
+   "path": "experiments/ccpl_teacher_free_knowledge_v1/AGGREGATED_METRICS.csv",
+   "category": "history evidence M7",
+   "bytes": 2006,
+   "sha256": "316db0c3ac6ad90f5a2897f0f45a69fc0113ceb851d819533aaeed79b46b4764"
+  },
+  {
+   "path": "experiments/ccpl_teacher_free_knowledge_v1/ALL_RUN_METRICS.csv",
+   "category": "history evidence M7",
+   "bytes": 8750,
+   "sha256": "1fd83762cf576d96a2c90d88769409dbdd7ddf17e5193911881d15115f953434"
+  },
+  {
+   "path": "experiments/ccpl_teacher_free_knowledge_v1/EXPERIMENT_MANIFEST.json",
+   "category": "history evidence M7",
+   "bytes": 4343,
+   "sha256": "b84495eeec7bc9f9960de9073a823a36a2a789c910c0f5c5ceebd653f3bfae2d"
+  },
+  {
+   "path": "experiments/ccpl_teacher_free_knowledge_v1/EXPERIMENT_PROTOCOL.md",
+   "category": "history evidence M7",
+   "bytes": 7024,
+   "sha256": "e6d0ddfb5cfc5ae88d960ac1173549913245c8b36522d44c4fec799fe1955446"
+  },
+  {
+   "path": "experiments/ccpl_teacher_free_knowledge_v1/GLOBAL_LOCAL_DIAGNOSTICS.csv",
+   "category": "history evidence M7",
+   "bytes": 9378,
+   "sha256": "b900bbe577a46fcfec1ae2fbad07ffb6540de4966cf0f21f56d645e4f9e85712"
+  },
+  {
+   "path": "experiments/ccpl_teacher_free_knowledge_v1/GRADIENT_SUMMARY.csv",
+   "category": "history evidence M7",
+   "bytes": 6661,
+   "sha256": "51b0577be9769706c936a2534acaf984f1fdcae4e98069aa6cbd575ac7bc05e9"
+  },
+  {
+   "path": "experiments/ccpl_teacher_free_knowledge_v1/KNOWLEDGE_PROMPTS.json",
+   "category": "history evidence M7",
+   "bytes": 41599,
+   "sha256": "5c41955aa31b2c70d995e11d1465c48ca4e7ec24a53bab84aa8cd98dd177e8e4"
+  },
+  {
+   "path": "experiments/ccpl_teacher_free_knowledge_v1/PARAMETER_RUNTIME.csv",
+   "category": "history evidence M7",
+   "bytes": 2739,
+   "sha256": "c1d3ff677e4d6fa00a8a979225517dcd159673b295a967f85785bba8885155c1"
+  },
+  {
+   "path": "experiments/ccpl_teacher_free_knowledge_v1/PER_CLASS_METRICS.csv",
+   "category": "history evidence M7",
+   "bytes": 6002,
+   "sha256": "5e3d90d5e1c70c63cd5711640168ae29f6b526260b3b4c9232bbded1ec622aa9"
+  },
+  {
+   "path": "experiments/ccpl_teacher_free_knowledge_v1/SUMMARY.md",
+   "category": "history evidence M7",
+   "bytes": 4828,
+   "sha256": "280fd15658711eff2fb384af6f44a831bd2bce52da9dc4eb2f6556d5ea23bf78"
+  },
+  {
+   "path": "experiments/ccpl_teacher_free_knowledge_v1/TRAINING_BEHAVIOR.csv",
+   "category": "history evidence M7",
+   "bytes": 104491,
+   "sha256": "a6788187aa722c698ff287cdae9b5c09cb1e6ff4328fbbf23c61c245971578f5"
+  },
+  {
+   "path": "experiments/ccpl_teacher_free_knowledge_v1/VALIDATION_REPORT.json",
+   "category": "history evidence M7",
+   "bytes": 2133,
+   "sha256": "c1140e3b55f5289863c6acf3cf8286705859e2ac22810b90dab6603dfa04978c"
+  },
+  {
+   "path": "experiments/ccpl_teacher_free_knowledge_v1/evaluation/predictions/BTMRI.K8.seed2.M7.json",
+   "category": "history evidence M7 (compression case)",
+   "bytes": 376164,
+   "sha256": "595dbf00f68272ee8c84860921d74bf42cba4e47bede2ee89d8ff6abad47c83d"
+  },
+  {
+   "path": "experiments/ccpl_teacher_free_knowledge_v1/evaluation/predictions/BTMRI.K8.seed2.M7.ungrounded_diagnostic.json",
+   "category": "history evidence M7 (compression case)",
+   "bytes": 375151,
+   "sha256": "153cfac61adb849ffc041743008dc7ad64182baaddc3f9a2d81d785e41a1f68f"
+  },
+  {
+   "path": "experiments/srcr_phase_g1_implementation_v1/srcr.py",
+   "category": "code dependency (repo-local import closure)",
+   "bytes": 14731,
+   "sha256": "df7b879d084b88bc24d42d00d89a47b9af609523f079a0b2222a852087bdadd4"
+  },
+  {
+   "path": "knowledge/datasets/BTMRI/gate5_multiseed_v1/supports/K1.seed2.json",
+   "category": "data / protocol provenance",
+   "bytes": 1489,
+   "sha256": "5636d48eeabaa45202f8dace81be5bb2d2d15ce68f09d14aef8b6c2fb459fe38"
+  },
+  {
+   "path": "knowledge/datasets/BTMRI/gate5_multiseed_v1/supports/K1.seed3.json",
+   "category": "data / protocol provenance",
+   "bytes": 1488,
+   "sha256": "76ef774baabdc4c1076b211cba02b848444cbb362252ffc3b48c4b3fcf2f76dd"
+  },
+  {
+   "path": "knowledge/datasets/BTMRI/gate5_multiseed_v1/supports/K2.seed2.json",
+   "category": "data / protocol provenance",
+   "bytes": 2549,
+   "sha256": "6b56137061b84f89d97bae345b3fc20f1a0c5e7cff4fb74fb0a59e51a6851bc6"
+  },
+  {
+   "path": "knowledge/datasets/BTMRI/gate5_multiseed_v1/supports/K2.seed3.json",
+   "category": "data / protocol provenance",
+   "bytes": 2546,
+   "sha256": "e396a459a6ff7aa80d9fe139487b5f50e88ada6174ca97096df884be709e170b"
+  },
+  {
+   "path": "knowledge/datasets/BTMRI/gate5_multiseed_v1/supports/K4.seed2.json",
+   "category": "data / protocol provenance",
+   "bytes": 4668,
+   "sha256": "f5fa04179b78dd3ccc45383328f52551b76f2cda373301cf9bc5fbb40836b8ed"
+  },
+  {
+   "path": "knowledge/datasets/BTMRI/gate5_multiseed_v1/supports/K4.seed3.json",
+   "category": "data / protocol provenance",
+   "bytes": 4667,
+   "sha256": "97312bec35832440acd41aa0024e70bb336fdd2143b62d4a77d27e8a2c550871"
+  },
+  {
+   "path": "knowledge/datasets/BTMRI/gate5_v1/SPLIT.json",
+   "category": "data / protocol provenance",
+   "bytes": 3123435,
+   "sha256": "2584c81ad3b0caaa857bfde1b426ef6772bb4fa984e89952fb026a74a0713ca6"
+  },
+  {
+   "path": "knowledge/datasets/BTMRI/gate5_v1/supports/K1.seed1.json",
+   "category": "data / protocol provenance",
+   "bytes": 1537,
+   "sha256": "ce91b7ed0f2cf2fbd26cb5f525be603cc79c80a85cec19d04f499e0eebbde67e"
+  },
+  {
+   "path": "knowledge/datasets/BTMRI/gate5_v1/supports/K12.seed1.json",
+   "category": "data / protocol provenance",
+   "bytes": 13190,
+   "sha256": "444de18562f4e3922d8638b47a436435e410e05453e43a364e009947e3511742"
+  },
+  {
+   "path": "knowledge/datasets/BTMRI/gate5_v1/supports/K16.seed1.json",
+   "category": "data / protocol provenance",
+   "bytes": 17422,
+   "sha256": "4024653327bbd2bc4a638ed98a7cfd7b4b722fc67d9cde2a8f8a8f91a36b734a"
+  },
+  {
+   "path": "knowledge/datasets/BTMRI/gate5_v1/supports/K2.seed1.json",
+   "category": "data / protocol provenance",
+   "bytes": 2593,
+   "sha256": "e66e33d66729716d18f79817d7ba38f93b871c3e48d7639dd3fe90032c0a1417"
+  },
+  {
+   "path": "knowledge/datasets/BTMRI/gate5_v1/supports/K4.seed1.json",
+   "category": "data / protocol provenance",
+   "bytes": 4712,
+   "sha256": "7d9705a1b8f21bd02f33c9bcf0ee0f8badd5432c7223bd9602455f77fbc3b463"
+  },
+  {
+   "path": "knowledge/datasets/BTMRI/gate5_v1/supports/K8.seed1.json",
+   "category": "data / protocol provenance",
+   "bytes": 8949,
+   "sha256": "9ab92a0786b567a64771eb69603b2635231a33b8cd4a4b42a70f0ddafee8439a"
+  },
+  {
+   "path": "research/discriminative_medical_bank_v1/BANK_MANIFEST.json",
+   "category": "medical knowledge bank",
+   "bytes": 3765,
+   "sha256": "7c6685e0f780d3e6a76123d7bb573930cece9905863b162d5fea99e6ccc6a929"
+  },
+  {
+   "path": "research/discriminative_medical_bank_v1/BANK_REVIEW.md",
+   "category": "medical knowledge bank",
+   "bytes": 6917,
+   "sha256": "bba30495b0e144b669cff93c4f3fe21e58e5ddb4da0e0e1e8741f9484361dac0"
+  },
+  {
+   "path": "research/discriminative_medical_bank_v1/DIFFERENTIAL_DIAGNOSIS_MATRIX.csv",
+   "category": "medical knowledge bank",
+   "bytes": 4192,
+   "sha256": "68cc2f05266101fe8cbcdf22acbf388f0338c4d0757844bce27575eecb1c1e6a"
+  },
+  {
+   "path": "research/discriminative_medical_bank_v1/SELECTED_KNOWLEDGE.json",
+   "category": "medical knowledge bank",
+   "bytes": 65412,
+   "sha256": "085a8ab9efaf42b118aeef42a0081141b956a9bbe845b3102e578de0443d6342"
+  },
+  {
+   "path": "research/discriminative_medical_bank_v1/build_bank.py",
+   "category": "medical knowledge bank",
+   "bytes": 31275,
+   "sha256": "35c0bc3cf27156698c779af11ba88cfccc5d72a3f5f4527a6e8e1a7477fb4e80"
+  },
+  {
+   "path": "research/dual_teacher_ccpl_v1/README.md",
+   "category": "medical knowledge bank",
+   "bytes": 2854,
+   "sha256": "9dd8d150cfa9a024742a1cb6351e58a51f0a71d5587d3bca06d9dd54ae6253d0"
+  },
+  {
+   "path": "research/dual_teacher_ccpl_v1/SELECTED_KNOWLEDGE.json",
+   "category": "medical knowledge bank",
+   "bytes": 256335,
+   "sha256": "c254234cfa57024165c8c852e8da4fad8f99318043a1409751da4cd0388d6974"
+  },
+  {
+   "path": "tools/full_validation_protocol.py",
+   "category": "code dependency (repo-local import closure)",
+   "bytes": 3462,
+   "sha256": "305767212e70379eb59f9d3854066efda67bb2bedf958fbc490fff25bbb4836a"
+  },
+  {
+   "path": "tools/gate5_data.py",
+   "category": "code dependency (repo-local import closure)",
+   "bytes": 2795,
+   "sha256": "0daf017da897227da6107732ca6813e25c32484d141e74e22ae73ac084b62614"
+  },
+  {
+   "path": "tools/local_semantic_knowledge.py",
+   "category": "code dependency (repo-local import closure)",
+   "bytes": 32392,
+   "sha256": "2d281142c425280bd8cb8352fdedfaa3257c29971573a4c888b0cc3e49f5ac63"
+  },
+  {
+   "path": "tools/reconcile_btmri_research.py",
+   "category": "code dependency (repo-local import closure)",
+   "bytes": 46309,
+   "sha256": "1ae7dc7687190e88ec8435afee0d88f0bc0a8275962fce10c2769e01a1114d8c"
+  },
+  {
+   "path": "tools/record_btmri_research_approval.py",
+   "category": "code dependency (repo-local import closure)",
+   "bytes": 17935,
+   "sha256": "49788aaa7e99a0f998c2948bff68f53de15a9947f143964d2081135d328d3a55"
+  },
+  {
+   "path": "train.py",
+   "category": "code dependency (repo-local import closure)",
+   "bytes": 4252,
+   "sha256": "b60a5d52e8be6e0f94f0ed7f1c66af407ee00e3dccc826cba2d6477ece4d2483"
+  },
+  {
+   "path": "trainers/biomedccpl.py",
+   "category": "code dependency (repo-local import closure)",
+   "bytes": 19755,
+   "sha256": "46f0fc4ff636a53d07ab2b2f10e368df4502f828c9bd3f99afa4238f1c7d380d"
+  },
+  {
+   "path": "trainers/research_semantic.py",
+   "category": "code dependency (repo-local import closure)",
+   "bytes": 10877,
+   "sha256": "242251f2d110d18b467042f7ac5266f09247bfaef086157f74755ddb45f9d0e6"
+  },
+  {
+   "path": "trainers/semantic_knowledge.py",
+   "category": "code dependency (repo-local import closure)",
+   "bytes": 21290,
+   "sha256": "0aa7ac51e6b0e8750856bf111bf50699c998421c89a5f38f007b21587957bb31"
+  },
+  {
+   "path": "trainers/srcr_p1.py",
+   "category": "code dependency (repo-local import closure)",
+   "bytes": 3086,
+   "sha256": "b2807533bc24b3a77387c6c6c30e22ba5a5957af6308d0a8e1139bff12a5ef62"
+  }
+ ],
+ "preserved_count": 342,
+ "preserved_bytes": 42677394,
+ "excluded_files": [
+  {
+   "path": "experiments/ccpl_parameter_efficient_v1/checkpoints/BTMRI.K1.seed1.M3.final.pt",
+   "bytes": 7167781,
+   "sha256": "59bf9805b9c3fce496b57733f868372bb7a69143d91e289761adb5e613feef1b",
+   "reason": "model checkpoint (PyTorch weights) - not committed by policy"
+  },
+  {
+   "path": "experiments/ccpl_parameter_efficient_v1/checkpoints/BTMRI.K1.seed2.M3.final.pt",
+   "bytes": 7167781,
+   "sha256": "7f386d52ba11944463708cd10e653f20a5ec31d5bd0781a5fc97e1b63ac1ef6e",
+   "reason": "model checkpoint (PyTorch weights) - not committed by policy"
+  },
+  {
+   "path": "experiments/ccpl_parameter_efficient_v1/checkpoints/BTMRI.K1.seed3.M3.final.pt",
+   "bytes": 7167781,
+   "sha256": "5d32b9fc3beb569bea66e69960c2c81b7bceeb7ba14d45e43ea2b7f2ce580d9d",
+   "reason": "model checkpoint (PyTorch weights) - not committed by policy"
+  },
+  {
+   "path": "experiments/ccpl_parameter_efficient_v1/checkpoints/BTMRI.K16.seed1.M3.final.pt",
+   "bytes": 7167824,
+   "sha256": "03f5ca8245cf068010f2ebd4473cb9ff321cd9798b2c2e2813e1be7b31f12b2f",
+   "reason": "model checkpoint (PyTorch weights) - not committed by policy"
+  },
+  {
+   "path": "experiments/ccpl_parameter_efficient_v1/checkpoints/BTMRI.K16.seed2.M3.final.pt",
+   "bytes": 7167824,
+   "sha256": "066c0bddeb91c1bd3bb3f741126a5029b838a56d7e82857acd8527fbe0ab700e",
+   "reason": "model checkpoint (PyTorch weights) - not committed by policy"
+  },
+  {
+   "path": "experiments/ccpl_parameter_efficient_v1/checkpoints/BTMRI.K16.seed3.M3.final.pt",
+   "bytes": 7167824,
+   "sha256": "1086575cacd9b4f6ac492b226462e3252a642a4cb09f0e4941b8082d60db8dcf",
+   "reason": "model checkpoint (PyTorch weights) - not committed by policy"
+  },
+  {
+   "path": "experiments/ccpl_parameter_efficient_v1/checkpoints/BTMRI.K2.seed1.M3.final.pt",
+   "bytes": 7167781,
+   "sha256": "dfc8386f682484e34bccaebdf04539bbb6980ef8153bd36a2c897227da9a8ba4",
+   "reason": "model checkpoint (PyTorch weights) - not committed by policy"
+  },
+  {
+   "path": "experiments/ccpl_parameter_efficient_v1/checkpoints/BTMRI.K2.seed2.M3.final.pt",
+   "bytes": 7167781,
+   "sha256": "d7e5f44d59cd0d6b4caa230c4abb0a06d66238ce0c298ecbaddda1607bcf2dba",
+   "reason": "model checkpoint (PyTorch weights) - not committed by policy"
+  },
+  {
+   "path": "experiments/ccpl_parameter_efficient_v1/checkpoints/BTMRI.K2.seed3.M3.final.pt",
+   "bytes": 7167781,
+   "sha256": "0f30ba1b00d7cf47441398e1cfdee1b1d1d90bfdd52d351ba9ea9dc7cb690912",
+   "reason": "model checkpoint (PyTorch weights) - not committed by policy"
+  },
+  {
+   "path": "experiments/ccpl_parameter_efficient_v1/checkpoints/BTMRI.K4.seed1.M3.final.pt",
+   "bytes": 7167781,
+   "sha256": "913d8693d6936169b956caa9e161cbcf2913956b316de369af8cb116afb91fbe",
+   "reason": "model checkpoint (PyTorch weights) - not committed by policy"
+  },
+  {
+   "path": "experiments/ccpl_parameter_efficient_v1/checkpoints/BTMRI.K4.seed2.M3.final.pt",
+   "bytes": 7167781,
+   "sha256": "be336d998e4e1c9d04f26b63083211712bf90d17561a95993b17c05c510aa9db",
+   "reason": "model checkpoint (PyTorch weights) - not committed by policy"
+  },
+  {
+   "path": "experiments/ccpl_parameter_efficient_v1/checkpoints/BTMRI.K4.seed3.M3.final.pt",
+   "bytes": 7167781,
+   "sha256": "951d5b7ee531dc773e1cc8084f6e3ffc1780e299d886addf18af7067c7a3f826",
+   "reason": "model checkpoint (PyTorch weights) - not committed by policy"
+  },
+  {
+   "path": "experiments/ccpl_parameter_efficient_v1/checkpoints/BTMRI.K8.seed1.M3.final.pt",
+   "bytes": 7167781,
+   "sha256": "fd59ef9df3f4ed1100e6cb3b278ce48777747161e04a5f4945f7d85f7815df56",
+   "reason": "model checkpoint (PyTorch weights) - not committed by policy"
+  },
+  {
+   "path": "experiments/ccpl_parameter_efficient_v1/checkpoints/BTMRI.K8.seed2.M3.final.pt",
+   "bytes": 7167781,
+   "sha256": "557c6de6e3986fdfd20e63e3169f27676b0736c864c8b2dd90f593304c67d407",
+   "reason": "model checkpoint (PyTorch weights) - not committed by policy"
+  },
+  {
+   "path": "experiments/ccpl_parameter_efficient_v1/checkpoints/BTMRI.K8.seed3.M3.final.pt",
+   "bytes": 7167781,
+   "sha256": "5146b5bd2be7327824a076fb0b9cb20553df28d504a6922b55b5b3a887978b14",
+   "reason": "model checkpoint (PyTorch weights) - not committed by policy"
+  },
+  {
+   "path": "experiments/ccpl_parameter_efficient_v1/evaluation/CCPL_PARAMETER_EFFICIENT_RESULTS_UPLOAD.zip",
+   "bytes": 172389,
+   "sha256": "65fbe3b05df5d95e28a223ad0718d0dbbf3b4c2112d14e5a70a170500abd7c68",
+   "reason": "upload ZIP duplicates files committed individually"
+  },
+  {
+   "path": "experiments/ccpl_parameter_efficient_v1/logs/runner.20261126-155422.stderr.log",
+   "bytes": 1134,
+   "sha256": "NA",
+   "reason": "runner log (operational, not research data)"
+  },
+  {
+   "path": "experiments/ccpl_parameter_efficient_v1/logs/runner.20261126-155422.stdout.log",
+   "bytes": 463882,
+   "sha256": "NA",
+   "reason": "runner log (operational, not research data)"
+  },
+  {
+   "path": "experiments/ccpl_parameter_efficient_v1/logs/runner.log",
+   "bytes": 453847,
+   "sha256": "NA",
+   "reason": "runner log (operational, not research data)"
+  },
+  {
+   "path": "experiments/ccpl_knowledge_guided_v1/checkpoints/BTMRI.K1.seed1.M5.final.pt",
+   "bytes": 7168101,
+   "sha256": "f5110380dcfa43029be0c154ff5221be512d678d08bff89983699a51472ddbda",
+   "reason": "model checkpoint (PyTorch weights) - not committed by policy"
+  },
+  {
+   "path": "experiments/ccpl_knowledge_guided_v1/checkpoints/BTMRI.K1.seed2.M5.final.pt",
+   "bytes": 7168101,
+   "sha256": "da1750ad7d9a488eb1aab1dc5a03e32a429c7bf93930a11a79b86e385cf5d69e",
+   "reason": "model checkpoint (PyTorch weights) - not committed by policy"
+  },
+  {
+   "path": "experiments/ccpl_knowledge_guided_v1/checkpoints/BTMRI.K1.seed3.M5.final.pt",
+   "bytes": 7168101,
+   "sha256": "7f9ac55ace11563639038584d9dfac18ccd51c1e34a1a1883fb7e0e5e94f5b93",
+   "reason": "model checkpoint (PyTorch weights) - not committed by policy"
+  },
+  {
+   "path": "experiments/ccpl_knowledge_guided_v1/checkpoints/BTMRI.K16.seed1.M5.final.pt",
+   "bytes": 7168144,
+   "sha256": "0800e283bbc1164fd215fabff5414e291ad709621da542314f1598c15777f15d",
+   "reason": "model checkpoint (PyTorch weights) - not committed by policy"
+  },
+  {
+   "path": "experiments/ccpl_knowledge_guided_v1/checkpoints/BTMRI.K16.seed2.M5.final.pt",
+   "bytes": 7168144,
+   "sha256": "261ea94c05c0282f2618b4665f77f59524bd8becd4877d372d94c3f4842fa00f",
+   "reason": "model checkpoint (PyTorch weights) - not committed by policy"
+  },
+  {
+   "path": "experiments/ccpl_knowledge_guided_v1/checkpoints/BTMRI.K16.seed3.M5.final.pt",
+   "bytes": 7168144,
+   "sha256": "997297f9673b55b31d0c768f8c5a55d092e87d5b6001a8ae8d068f3a4536f0c4",
+   "reason": "model checkpoint (PyTorch weights) - not committed by policy"
+  },
+  {
+   "path": "experiments/ccpl_knowledge_guided_v1/checkpoints/BTMRI.K2.seed1.M5.final.pt",
+   "bytes": 7168101,
+   "sha256": "477969f0d40dd933abba6de9ee85e7d09f60f658d3e0487339871ce8e04f31e0",
+   "reason": "model checkpoint (PyTorch weights) - not committed by policy"
+  },
+  {
+   "path": "experiments/ccpl_knowledge_guided_v1/checkpoints/BTMRI.K2.seed2.M5.final.pt",
+   "bytes": 7168101,
+   "sha256": "0d67fb18f61e4f26993b987ddee4186f87061a8a2d13aa8cc8ea62f5bc5d824a",
+   "reason": "model checkpoint (PyTorch weights) - not committed by policy"
+  },
+  {
+   "path": "experiments/ccpl_knowledge_guided_v1/checkpoints/BTMRI.K2.seed3.M5.final.pt",
+   "bytes": 7168101,
+   "sha256": "1aefe190b4850bcef5e34c66714821ba9b38bafec41ef6c4005f6806a0556ba1",
+   "reason": "model checkpoint (PyTorch weights) - not committed by policy"
+  },
+  {
+   "path": "experiments/ccpl_knowledge_guided_v1/checkpoints/BTMRI.K4.seed1.M5.final.pt",
+   "bytes": 7168101,
+   "sha256": "009af3f8edc0f9235c604109a50319f5d76976214300316ede5675c885645139",
+   "reason": "model checkpoint (PyTorch weights) - not committed by policy"
+  },
+  {
+   "path": "experiments/ccpl_knowledge_guided_v1/checkpoints/BTMRI.K4.seed2.M5.final.pt",
+   "bytes": 7168101,
+   "sha256": "b6811c51393ddd50d9e5398c9c2c298028f27a15b36eeeabd339b8496a5cd505",
+   "reason": "model checkpoint (PyTorch weights) - not committed by policy"
+  },
+  {
+   "path": "experiments/ccpl_knowledge_guided_v1/checkpoints/BTMRI.K4.seed3.M5.final.pt",
+   "bytes": 7168101,
+   "sha256": "022f43912cae7823b5a43459e306a814da07b6fb14f74b33878e1c433ab3fb71",
+   "reason": "model checkpoint (PyTorch weights) - not committed by policy"
+  },
+  {
+   "path": "experiments/ccpl_knowledge_guided_v1/checkpoints/BTMRI.K8.seed1.M5.final.pt",
+   "bytes": 7168101,
+   "sha256": "ee992f4847a7b7c4b707040f79e78f9604a01352bb319579e4d78127ac0cfbb2",
+   "reason": "model checkpoint (PyTorch weights) - not committed by policy"
+  },
+  {
+   "path": "experiments/ccpl_knowledge_guided_v1/checkpoints/BTMRI.K8.seed2.M5.final.pt",
+   "bytes": 7168101,
+   "sha256": "f2ce3c6ba34bd84871e051dd8f9745c690115db84de02b382994b0aa6b657e02",
+   "reason": "model checkpoint (PyTorch weights) - not committed by policy"
+  },
+  {
+   "path": "experiments/ccpl_knowledge_guided_v1/checkpoints/BTMRI.K8.seed3.M5.final.pt",
+   "bytes": 7168101,
+   "sha256": "cfe0a73e581033be2bfd9f421ee43a7bb5c1072d5a5e360036d5c70aae86b46b",
+   "reason": "model checkpoint (PyTorch weights) - not committed by policy"
+  },
+  {
+   "path": "experiments/ccpl_knowledge_guided_v1/CCPL_KNOWLEDGE_GUIDED_RESULTS_UPLOAD.zip",
+   "bytes": 200545,
+   "sha256": "f8ce5708c7be5cddcd68199bd0d8abdff966c98b59088f92fd536b28cce4c95d",
+   "reason": "upload ZIP duplicates files committed individually"
+  },
+  {
+   "path": "experiments/ccpl_knowledge_guided_v1/logs/evaluate.log",
+   "bytes": 6242,
+   "sha256": "NA",
+   "reason": "runner log (operational, not research data)"
+  },
+  {
+   "path": "experiments/ccpl_knowledge_guided_v1/logs/runner.20261127-003327.stderr.log",
+   "bytes": 1134,
+   "sha256": "NA",
+   "reason": "runner log (operational, not research data)"
+  },
+  {
+   "path": "experiments/ccpl_knowledge_guided_v1/logs/runner.20261127-003327.stdout.log",
+   "bytes": 160516,
+   "sha256": "NA",
+   "reason": "runner log (operational, not research data)"
+  },
+  {
+   "path": "experiments/ccpl_knowledge_guided_v1/logs/runner.log",
+   "bytes": 157171,
+   "sha256": "NA",
+   "reason": "runner log (operational, not research data)"
+  },
+  {
+   "path": "experiments/ccpl_global_anchored_grounding_v1/checkpoints/BTMRI.K1.seed1.M8.final.pt",
+   "bytes": 7176565,
+   "sha256": "7d9a20cbd97ef8ddcf02fe096679409f55b4f7d9005fe6cc877c8b0192f89b20",
+   "reason": "model checkpoint (PyTorch weights) - not committed by policy"
+  },
+  {
+   "path": "experiments/ccpl_global_anchored_grounding_v1/checkpoints/BTMRI.K1.seed2.M8.final.pt",
+   "bytes": 7176629,
+   "sha256": "090962beeb1fff9a477f981ba0f0554867efab43f9ab4797c879893704a18a0f",
+   "reason": "model checkpoint (PyTorch weights) - not committed by policy"
+  },
+  {
+   "path": "experiments/ccpl_global_anchored_grounding_v1/checkpoints/BTMRI.K1.seed3.M8.final.pt",
+   "bytes": 7176629,
+   "sha256": "bbb6f111539ad11adddc98dc4b30b8589acd3a3f7bad3bcc4395d4eb389759bb",
+   "reason": "model checkpoint (PyTorch weights) - not committed by policy"
+  },
+  {
+   "path": "experiments/ccpl_global_anchored_grounding_v1/checkpoints/BTMRI.K16.seed1.M8.final.pt",
+   "bytes": 7176673,
+   "sha256": "f48484b30d0b158bd2fc0beab213de077f0497c070bda77475e80d3d03fffe40",
+   "reason": "model checkpoint (PyTorch weights) - not committed by policy"
+  },
+  {
+   "path": "experiments/ccpl_global_anchored_grounding_v1/checkpoints/BTMRI.K16.seed2.M8.final.pt",
+   "bytes": 7176673,
+   "sha256": "71f52743f5579da25f5050324a2b948ece3a65fb371c2c00979a4814579ad911",
+   "reason": "model checkpoint (PyTorch weights) - not committed by policy"
+  },
+  {
+   "path": "experiments/ccpl_global_anchored_grounding_v1/checkpoints/BTMRI.K16.seed3.M8.final.pt",
+   "bytes": 7176673,
+   "sha256": "677954c4ddc28e1eb3d13c3f13136c4950bb9387502b1b75dd5fb0432bf87104",
+   "reason": "model checkpoint (PyTorch weights) - not committed by policy"
+  },
+  {
+   "path": "experiments/ccpl_global_anchored_grounding_v1/checkpoints/BTMRI.K2.seed1.M8.final.pt",
+   "bytes": 7176565,
+   "sha256": "295543b2ddf16184d88800a261e2ac26791871c514083e85c64dce861dc94799",
+   "reason": "model checkpoint (PyTorch weights) - not committed by policy"
+  },
+  {
+   "path": "experiments/ccpl_global_anchored_grounding_v1/checkpoints/BTMRI.K2.seed2.M8.final.pt",
+   "bytes": 7176629,
+   "sha256": "3378ef86c4b3204e01041b1ece7f4b0244f5bc1c6528ff66b40938378033daf6",
+   "reason": "model checkpoint (PyTorch weights) - not committed by policy"
+  },
+  {
+   "path": "experiments/ccpl_global_anchored_grounding_v1/checkpoints/BTMRI.K2.seed3.M8.final.pt",
+   "bytes": 7176629,
+   "sha256": "c74fcb49e03bc31fa7e4207a3c9a70f08f6407afd715853276c2a746af28eb69",
+   "reason": "model checkpoint (PyTorch weights) - not committed by policy"
+  },
+  {
+   "path": "experiments/ccpl_global_anchored_grounding_v1/checkpoints/BTMRI.K4.seed1.M8.final.pt",
+   "bytes": 7176565,
+   "sha256": "46e9a6c420d2f7feef51aad4b6d8f45dd4be2ef37db0dda613c5682b0d6e5709",
+   "reason": "model checkpoint (PyTorch weights) - not committed by policy"
+  },
+  {
+   "path": "experiments/ccpl_global_anchored_grounding_v1/checkpoints/BTMRI.K4.seed2.M8.final.pt",
+   "bytes": 7176629,
+   "sha256": "c95cbba70a3b5691550e6766bb4e4f785580fc665556e834c1534fded5ed9db8",
+   "reason": "model checkpoint (PyTorch weights) - not committed by policy"
+  },
+  {
+   "path": "experiments/ccpl_global_anchored_grounding_v1/checkpoints/BTMRI.K4.seed3.M8.final.pt",
+   "bytes": 7176629,
+   "sha256": "cdd83a04ce552e67c2575ec66a648c19fa1c23dfddc7ce2ed02e6e3ab5f6fe62",
+   "reason": "model checkpoint (PyTorch weights) - not committed by policy"
+  },
+  {
+   "path": "experiments/ccpl_global_anchored_grounding_v1/checkpoints/BTMRI.K8.seed1.M8.final.pt",
+   "bytes": 7176629,
+   "sha256": "3243f1eee564ffe6c8b23dabc6d298426b9f89b2ec03baf873895477a9133018",
+   "reason": "model checkpoint (PyTorch weights) - not committed by policy"
+  },
+  {
+   "path": "experiments/ccpl_global_anchored_grounding_v1/checkpoints/BTMRI.K8.seed2.M8.final.pt",
+   "bytes": 7176629,
+   "sha256": "ed93cdcf97ba0cb58a2c516d90ab3d2ec9f9e79920d67d69e3f4e5487fd7603b",
+   "reason": "model checkpoint (PyTorch weights) - not committed by policy"
+  },
+  {
+   "path": "experiments/ccpl_global_anchored_grounding_v1/checkpoints/BTMRI.K8.seed3.M8.final.pt",
+   "bytes": 7176629,
+   "sha256": "c00d988f3a9c449b2eb7e9e2c55da09d56a21910bed002b1fb94c80c936819c9",
+   "reason": "model checkpoint (PyTorch weights) - not committed by policy"
+  },
+  {
+   "path": "experiments/ccpl_global_anchored_grounding_v1/CCPL_GLOBAL_ANCHORED_GROUNDING_RESULTS_UPLOAD.zip",
+   "bytes": 3179139,
+   "sha256": "8d3d7d03c50966efa81a00110569e05d145a067d9e19bd4ba03de24cf36f987f",
+   "reason": "upload ZIP duplicates files committed individually"
+  },
+  {
+   "path": "experiments/ccpl_global_anchored_grounding_v1/logs/runner.20261127-093714.stderr.log",
+   "bytes": 4813,
+   "sha256": "NA",
+   "reason": "runner log (operational, not research data)"
+  },
+  {
+   "path": "experiments/ccpl_global_anchored_grounding_v1/logs/runner.20261127-093714.stdout.log",
+   "bytes": 95880,
+   "sha256": "NA",
+   "reason": "runner log (operational, not research data)"
+  },
+  {
+   "path": "experiments/ccpl_global_anchored_grounding_v1/logs/runner.20261127-102040.stderr.log",
+   "bytes": 1134,
+   "sha256": "NA",
+   "reason": "runner log (operational, not research data)"
+  },
+  {
+   "path": "experiments/ccpl_global_anchored_grounding_v1/logs/runner.20261127-102040.stdout.log",
+   "bytes": 8471,
+   "sha256": "NA",
+   "reason": "runner log (operational, not research data)"
+  },
+  {
+   "path": "experiments/ccpl_global_anchored_grounding_v1/logs/runner.log",
+   "bytes": 100345,
+   "sha256": "NA",
+   "reason": "runner log (operational, not research data)"
+  },
+  {
+   "path": "experiments/ccpl_class_balanced_learning_v1/checkpoints/BTMRI.K1.seed1.M9.final.pt",
+   "bytes": 7176885,
+   "sha256": "723bbdb18900e67a971167ae8b5b0074ab5d04ca994dd0f766cd14c53c82edd9",
+   "reason": "model checkpoint (PyTorch weights) - not committed by policy"
+  },
+  {
+   "path": "experiments/ccpl_class_balanced_learning_v1/checkpoints/BTMRI.K1.seed2.M9.final.pt",
+   "bytes": 7176885,
+   "sha256": "59ddde15be23191a54e6bba2b64e5f65619f65afa0dc732dfaee1c25101e9403",
+   "reason": "model checkpoint (PyTorch weights) - not committed by policy"
+  },
+  {
+   "path": "experiments/ccpl_class_balanced_learning_v1/checkpoints/BTMRI.K1.seed3.M9.final.pt",
+   "bytes": 7176885,
+   "sha256": "f8bbc970c9fe310f9ea3cda4f3d32e8bc92d7e7f00885e6e5df2adfd2c5f89ac",
+   "reason": "model checkpoint (PyTorch weights) - not committed by policy"
+  },
+  {
+   "path": "experiments/ccpl_class_balanced_learning_v1/checkpoints/BTMRI.K16.seed1.M9.final.pt",
+   "bytes": 7176929,
+   "sha256": "a7a11555134758300d2cee3ec85bda105c5be1bca5f4c2c544fb1539d708587d",
+   "reason": "model checkpoint (PyTorch weights) - not committed by policy"
+  },
+  {
+   "path": "experiments/ccpl_class_balanced_learning_v1/checkpoints/BTMRI.K16.seed2.M9.final.pt",
+   "bytes": 7176929,
+   "sha256": "6ee71ed893c97d4a84a903d4c61269d9d529a7d327f849c659ab18aad28eddc5",
+   "reason": "model checkpoint (PyTorch weights) - not committed by policy"
+  },
+  {
+   "path": "experiments/ccpl_class_balanced_learning_v1/checkpoints/BTMRI.K16.seed3.M9.final.pt",
+   "bytes": 7176929,
+   "sha256": "c18d0482f6fcf4a517f275addd6687bb044019dbac156ddff19e0d1466e97f6f",
+   "reason": "model checkpoint (PyTorch weights) - not committed by policy"
+  },
+  {
+   "path": "experiments/ccpl_class_balanced_learning_v1/checkpoints/BTMRI.K2.seed1.M9.final.pt",
+   "bytes": 7176885,
+   "sha256": "afcf4287508f1e716a6465bca4aa2922ee230978811bee00f6f42f9b273c2644",
+   "reason": "model checkpoint (PyTorch weights) - not committed by policy"
+  },
+  {
+   "path": "experiments/ccpl_class_balanced_learning_v1/checkpoints/BTMRI.K2.seed2.M9.final.pt",
+   "bytes": 7176885,
+   "sha256": "a29442ea3a49f7e875d5ac4441fb40052a21bdb75af9685a9d73e380031a63b0",
+   "reason": "model checkpoint (PyTorch weights) - not committed by policy"
+  },
+  {
+   "path": "experiments/ccpl_class_balanced_learning_v1/checkpoints/BTMRI.K2.seed3.M9.final.pt",
+   "bytes": 7176885,
+   "sha256": "de5472bc85a05f40eee4936fd578ca126776033eb5db37440a90530f943734e8",
+   "reason": "model checkpoint (PyTorch weights) - not committed by policy"
+  },
+  {
+   "path": "experiments/ccpl_class_balanced_learning_v1/checkpoints/BTMRI.K4.seed1.M9.final.pt",
+   "bytes": 7176885,
+   "sha256": "3794159839cb0e87664bd13429e3b098506d7d4f67d545924682b514eeb52e36",
+   "reason": "model checkpoint (PyTorch weights) - not committed by policy"
+  },
+  {
+   "path": "experiments/ccpl_class_balanced_learning_v1/checkpoints/BTMRI.K4.seed2.M9.final.pt",
+   "bytes": 7176885,
+   "sha256": "22dc37ed9fd0cffb2b305970af6a8b63eb22a206081a89274771736d938fc1e6",
+   "reason": "model checkpoint (PyTorch weights) - not committed by policy"
+  },
+  {
+   "path": "experiments/ccpl_class_balanced_learning_v1/checkpoints/BTMRI.K4.seed3.M9.final.pt",
+   "bytes": 7176885,
+   "sha256": "8dfb78030e88dc6178e06ec955801d9c829341f7f10a5e4dad3a1b11b3f4bb65",
+   "reason": "model checkpoint (PyTorch weights) - not committed by policy"
+  },
+  {
+   "path": "experiments/ccpl_class_balanced_learning_v1/checkpoints/BTMRI.K8.seed1.M9.final.pt",
+   "bytes": 7176885,
+   "sha256": "aa4acd145016a557bd5034b466cc80f3ee671eb8db1046c8e26758c9fbf42be9",
+   "reason": "model checkpoint (PyTorch weights) - not committed by policy"
+  },
+  {
+   "path": "experiments/ccpl_class_balanced_learning_v1/checkpoints/BTMRI.K8.seed2.M9.final.pt",
+   "bytes": 7176885,
+   "sha256": "79109e8756cef7806760f154ad4a00707c01bb1627a8f9e15c9a4540dec52dc1",
+   "reason": "model checkpoint (PyTorch weights) - not committed by policy"
+  },
+  {
+   "path": "experiments/ccpl_class_balanced_learning_v1/checkpoints/BTMRI.K8.seed3.M9.final.pt",
+   "bytes": 7176885,
+   "sha256": "d30ee40e3a34461847dd20c7599b8a3c65d34aebbf5ae7c0a55c9fad912f3fb5",
+   "reason": "model checkpoint (PyTorch weights) - not committed by policy"
+  },
+  {
+   "path": "experiments/ccpl_class_balanced_learning_v1/CCPL_CLASS_BALANCED_LEARNING_RESULTS_UPLOAD.zip",
+   "bytes": 3395570,
+   "sha256": "eb0198293101acba2db699920069bd94bcc189432061958a20dbc772fe3f4fd2",
+   "reason": "upload ZIP duplicates files committed individually"
+  },
+  {
+   "path": "experiments/ccpl_class_balanced_learning_v1/logs/runner.20261127-115340.stderr.log",
+   "bytes": 1134,
+   "sha256": "NA",
+   "reason": "runner log (operational, not research data)"
+  },
+  {
+   "path": "experiments/ccpl_class_balanced_learning_v1/logs/runner.20261127-115340.stdout.log",
+   "bytes": 38311,
+   "sha256": "NA",
+   "reason": "runner log (operational, not research data)"
+  },
+  {
+   "path": "experiments/ccpl_class_balanced_learning_v1/logs/runner.20261127-145429.stderr.log",
+   "bytes": 5576,
+   "sha256": "NA",
+   "reason": "runner log (operational, not research data)"
+  },
+  {
+   "path": "experiments/ccpl_class_balanced_learning_v1/logs/runner.20261127-145429.stdout.log",
+   "bytes": 93028,
+   "sha256": "NA",
+   "reason": "runner log (operational, not research data)"
+  },
+  {
+   "path": "experiments/ccpl_class_balanced_learning_v1/logs/runner.log",
+   "bytes": 127552,
+   "sha256": "NA",
+   "reason": "runner log (operational, not research data)"
+  },
+  {
+   "path": "experiments/ccpl_knowledge_guided_v1/bank/medical_bank.pt",
+   "bytes": 51788,
+   "sha256": "cc49b7afadc7975440b37a023f1cd20669cf9ab4192536922d9f8c7855d8dc30",
+   "reason": "encoded bank tensor (.pt); re-derivable from SELECTED_KNOWLEDGE.json"
+  },
+  {
+   "path": "experiments/ccpl_discriminative_knowledge_v1/bank/medical_bank.pt",
+   "bytes": 51788,
+   "sha256": "e7687b5dabb696763d7d75463bc53a1c76d1e2ebdbff4586212717312fad0240",
+   "reason": "encoded bank tensor (.pt); re-derivable from SELECTED_KNOWLEDGE.json"
+  },
+  {
+   "path": "experiments/ccpl_parameter_efficient_v1/evaluation/predictions/BTMRI.K1.seed1.M1.json",
+   "bytes": 375889,
+   "sha256": "5374e9712448adbf7979751c3a878e6555341f4c24370b32b890e5a6dc05341f",
+   "reason": "M1/M2 predictions - not a selected variant (summary metrics are committed)"
+  },
+  {
+   "path": "experiments/ccpl_parameter_efficient_v1/evaluation/predictions/BTMRI.K1.seed1.M2.json",
+   "bytes": 375555,
+   "sha256": "6e1ee9405cd2872230c48c5dcb548e6ed04861b58a048a7fcef1ab4f96f4924d",
+   "reason": "M1/M2 predictions - not a selected variant (summary metrics are committed)"
+  },
+  {
+   "path": "experiments/ccpl_parameter_efficient_v1/evaluation/predictions/BTMRI.K1.seed2.M1.json",
+   "bytes": 375779,
+   "sha256": "f98a90d2d8c181a76e17dfb85674735a2bc39cf7eb137a2a01f491bf22aa92a9",
+   "reason": "M1/M2 predictions - not a selected variant (summary metrics are committed)"
+  },
+  {
+   "path": "experiments/ccpl_parameter_efficient_v1/evaluation/predictions/BTMRI.K1.seed2.M2.json",
+   "bytes": 376452,
+   "sha256": "7e472f690b9910a825e44376048ce35b173022fa4607151afecc9156eb46bb6a",
+   "reason": "M1/M2 predictions - not a selected variant (summary metrics are committed)"
+  },
+  {
+   "path": "experiments/ccpl_parameter_efficient_v1/evaluation/predictions/BTMRI.K1.seed3.M1.json",
+   "bytes": 375770,
+   "sha256": "e60228ea9d3e08645261915893e268edebd614fbda2360f22327cc202c10a454",
+   "reason": "M1/M2 predictions - not a selected variant (summary metrics are committed)"
+  },
+  {
+   "path": "experiments/ccpl_parameter_efficient_v1/evaluation/predictions/BTMRI.K1.seed3.M2.json",
+   "bytes": 375872,
+   "sha256": "010656b60c0aa44e6af70c6d968dd9403865c40b3190d0380abd638690b976cf",
+   "reason": "M1/M2 predictions - not a selected variant (summary metrics are committed)"
+  },
+  {
+   "path": "experiments/ccpl_parameter_efficient_v1/evaluation/predictions/BTMRI.K16.seed1.M1.json",
+   "bytes": 375400,
+   "sha256": "d65ba0adf55efd51d81b7aa42fcee8ca884afac3b87b0257fa9fd0bdacbd7a94",
+   "reason": "M1/M2 predictions - not a selected variant (summary metrics are committed)"
+  },
+  {
+   "path": "experiments/ccpl_parameter_efficient_v1/evaluation/predictions/BTMRI.K16.seed1.M2.json",
+   "bytes": 376475,
+   "sha256": "e7573d15f27ace5fe800c603f958c375c0ae255c101fc1febee16ebebcca5c86",
+   "reason": "M1/M2 predictions - not a selected variant (summary metrics are committed)"
+  },
+  {
+   "path": "experiments/ccpl_parameter_efficient_v1/evaluation/predictions/BTMRI.K16.seed2.M1.json",
+   "bytes": 376154,
+   "sha256": "f73b5f4d868142d4dcd8f044cbfb5d75430a27666752e7714d5a398485fd1521",
+   "reason": "M1/M2 predictions - not a selected variant (summary metrics are committed)"
+  },
+  {
+   "path": "experiments/ccpl_parameter_efficient_v1/evaluation/predictions/BTMRI.K16.seed2.M2.json",
+   "bytes": 376786,
+   "sha256": "9bfdf3a2b153f68fbc33835aa152d24e79f0ca19a9e6b4a81e218869ed5a3f18",
+   "reason": "M1/M2 predictions - not a selected variant (summary metrics are committed)"
+  },
+  {
+   "path": "experiments/ccpl_parameter_efficient_v1/evaluation/predictions/BTMRI.K16.seed3.M1.json",
+   "bytes": 376297,
+   "sha256": "abb8fa0ca437e317843c5f92f05e8a7e174140360770a464eb0897e72f122b2d",
+   "reason": "M1/M2 predictions - not a selected variant (summary metrics are committed)"
+  },
+  {
+   "path": "experiments/ccpl_parameter_efficient_v1/evaluation/predictions/BTMRI.K16.seed3.M2.json",
+   "bytes": 376633,
+   "sha256": "92b2c66bdc6fe28d0e85a02ff28156188e79f386e29720b386f9630ba59dd325",
+   "reason": "M1/M2 predictions - not a selected variant (summary metrics are committed)"
+  },
+  {
+   "path": "experiments/ccpl_parameter_efficient_v1/evaluation/predictions/BTMRI.K2.seed1.M1.json",
+   "bytes": 375900,
+   "sha256": "fb0ed7ea48b3c308efe25d9b424fe4e91209b70ca334499c62bbe77c4bce5237",
+   "reason": "M1/M2 predictions - not a selected variant (summary metrics are committed)"
+  },
+  {
+   "path": "experiments/ccpl_parameter_efficient_v1/evaluation/predictions/BTMRI.K2.seed1.M2.json",
+   "bytes": 378121,
+   "sha256": "1b115305ab46e63c41e877b5d1dffeec0cb1d79b56cb43e42a7c2d6225c85053",
+   "reason": "M1/M2 predictions - not a selected variant (summary metrics are committed)"
+  },
+  {
+   "path": "experiments/ccpl_parameter_efficient_v1/evaluation/predictions/BTMRI.K2.seed2.M1.json",
+   "bytes": 375899,
+   "sha256": "6e9d675e67e71a0bb24f2f5ae0e0c971d6e8588f4f4809625801d6b4f513e5c3",
+   "reason": "M1/M2 predictions - not a selected variant (summary metrics are committed)"
+  },
+  {
+   "path": "experiments/ccpl_parameter_efficient_v1/evaluation/predictions/BTMRI.K2.seed2.M2.json",
+   "bytes": 377095,
+   "sha256": "3e115b0dc54b3097a1228f26f12d6695911c8f5696a14094e033b0d2f6bf5a78",
+   "reason": "M1/M2 predictions - not a selected variant (summary metrics are committed)"
+  },
+  {
+   "path": "experiments/ccpl_parameter_efficient_v1/evaluation/predictions/BTMRI.K2.seed3.M1.json",
+   "bytes": 376085,
+   "sha256": "48f9b4f7867a7cf9b2d000d77c083dc5256a9de7dc22dab8d45dd1658f1d3152",
+   "reason": "M1/M2 predictions - not a selected variant (summary metrics are committed)"
+  },
+  {
+   "path": "experiments/ccpl_parameter_efficient_v1/evaluation/predictions/BTMRI.K2.seed3.M2.json",
+   "bytes": 375688,
+   "sha256": "6939edb2cac3e33930b113a47a441bf358bb70016f1e9149f3640b6bfcbe144e",
+   "reason": "M1/M2 predictions - not a selected variant (summary metrics are committed)"
+  },
+  {
+   "path": "experiments/ccpl_parameter_efficient_v1/evaluation/predictions/BTMRI.K4.seed1.M1.json",
+   "bytes": 375909,
+   "sha256": "43899f9fc69936c746cefa865df4ea2a778b3aa210a777d860e513813ebec893",
+   "reason": "M1/M2 predictions - not a selected variant (summary metrics are committed)"
+  },
+  {
+   "path": "experiments/ccpl_parameter_efficient_v1/evaluation/predictions/BTMRI.K4.seed1.M2.json",
+   "bytes": 378539,
+   "sha256": "c6a7f8ee542a2befbc1d2a0e515838f570ea46ea143f3b7eb44962a291547fbf",
+   "reason": "M1/M2 predictions - not a selected variant (summary metrics are committed)"
+  },
+  {
+   "path": "experiments/ccpl_parameter_efficient_v1/evaluation/predictions/BTMRI.K4.seed2.M1.json",
+   "bytes": 379239,
+   "sha256": "aac0aac4c5f01a8419978f5f997c0eaabb4579f43a7582ccd0e10a2dbf9f3ce0",
+   "reason": "M1/M2 predictions - not a selected variant (summary metrics are committed)"
+  },
+  {
+   "path": "experiments/ccpl_parameter_efficient_v1/evaluation/predictions/BTMRI.K4.seed2.M2.json",
+   "bytes": 376070,
+   "sha256": "e3470e6ae93ba0c8a894a9860d349fedf9e918cbf7cb3a5ad5ad683002ee0da3",
+   "reason": "M1/M2 predictions - not a selected variant (summary metrics are committed)"
+  },
+  {
+   "path": "experiments/ccpl_parameter_efficient_v1/evaluation/predictions/BTMRI.K4.seed3.M1.json",
+   "bytes": 375805,
+   "sha256": "4b113f4f320cc8a78683d1b0ba523a96a7aaf8ae2f7d418a33af5fdb59ccece9",
+   "reason": "M1/M2 predictions - not a selected variant (summary metrics are committed)"
+  },
+  {
+   "path": "experiments/ccpl_parameter_efficient_v1/evaluation/predictions/BTMRI.K4.seed3.M2.json",
+   "bytes": 377495,
+   "sha256": "4ab5f3895bfee973393796534719d27586dceec00d1d950a10b554990a90b95f",
+   "reason": "M1/M2 predictions - not a selected variant (summary metrics are committed)"
+  },
+  {
+   "path": "experiments/ccpl_parameter_efficient_v1/evaluation/predictions/BTMRI.K8.seed1.M1.json",
+   "bytes": 375742,
+   "sha256": "5381dd2fe9b2ad805f39af09ab417e9000d5b6403acd844ecae6819b3ed922a5",
+   "reason": "M1/M2 predictions - not a selected variant (summary metrics are committed)"
+  },
+  {
+   "path": "experiments/ccpl_parameter_efficient_v1/evaluation/predictions/BTMRI.K8.seed1.M2.json",
+   "bytes": 376762,
+   "sha256": "796873837c7504a4da332085494a72e29d3c28aeab49d89efbce905b988b9276",
+   "reason": "M1/M2 predictions - not a selected variant (summary metrics are committed)"
+  },
+  {
+   "path": "experiments/ccpl_parameter_efficient_v1/evaluation/predictions/BTMRI.K8.seed2.M1.json",
+   "bytes": 375802,
+   "sha256": "302cd20239bea4929aa78aefdaf2a45fb67371857cb408b30987bbe5ebe45a50",
+   "reason": "M1/M2 predictions - not a selected variant (summary metrics are committed)"
+  },
+  {
+   "path": "experiments/ccpl_parameter_efficient_v1/evaluation/predictions/BTMRI.K8.seed2.M2.json",
+   "bytes": 376737,
+   "sha256": "27d3c600a669d67249ae048199e98c50ea01baca69af38be1602640af604b2b6",
+   "reason": "M1/M2 predictions - not a selected variant (summary metrics are committed)"
+  },
+  {
+   "path": "experiments/ccpl_parameter_efficient_v1/evaluation/predictions/BTMRI.K8.seed3.M1.json",
+   "bytes": 375878,
+   "sha256": "61b30883f9dab351b909559454e6605c61e627a5f93234930f72ff286b97fcde",
+   "reason": "M1/M2 predictions - not a selected variant (summary metrics are committed)"
+  },
+  {
+   "path": "experiments/ccpl_parameter_efficient_v1/evaluation/predictions/BTMRI.K8.seed3.M2.json",
+   "bytes": 376220,
+   "sha256": "772996f74b59ea6c7be13b7a784f0ca47d3e3cba6d6f4f2c78422a8c963f2ee8",
+   "reason": "M1/M2 predictions - not a selected variant (summary metrics are committed)"
+  },
+  {
+   "path": "experiments/ccpl_parameter_efficient_v1/evaluation/predictions/EVALUATION_MANIFEST.json",
+   "bytes": 234943,
+   "sha256": "f50b225032387322aeae519a463a1ebea0bb5a45d41a55e7ef118010588f82ca",
+   "reason": "M1/M2 predictions - not a selected variant (summary metrics are committed)"
+  },
+  {
+   "path": "experiments/ccpl_parameter_efficient_v1/evaluation/raw/analysis_summary.json",
+   "bytes": 25562,
+   "sha256": "3f100314ac9769e6614d23e33b523bb0335e0969c2d24d222591db80cf7e462a",
+   "reason": "M0 re-evaluation raw outputs / raw eval log - M0 is not a selected variant"
+  },
+  {
+   "path": "experiments/ccpl_parameter_efficient_v1/evaluation/raw/inference_results.json",
+   "bytes": 500695,
+   "sha256": "dbebdcd76169cb06761241d27e5288031b14d9a5dd8edb7b2c9b4b59e76b986e",
+   "reason": "M0 re-evaluation raw outputs / raw eval log - M0 is not a selected variant"
+  },
+  {
+   "path": "experiments/ccpl_parameter_efficient_v1/evaluation/raw/M0.K1.seed1.reevaluated.json",
+   "bytes": 375718,
+   "sha256": "63f496540ebaff22d5b9fd34a4fc91f6f066c2ea6642c14c04efa3b02eb3c96d",
+   "reason": "M0 re-evaluation raw outputs / raw eval log - M0 is not a selected variant"
+  },
+  {
+   "path": "experiments/ccpl_parameter_efficient_v1/evaluation/raw/M0.K1.seed2.reevaluated.json",
+   "bytes": 376169,
+   "sha256": "4fbb29d480ae83340f515b60935cd00d61c648b00efec900cc20d53235d77a26",
+   "reason": "M0 re-evaluation raw outputs / raw eval log - M0 is not a selected variant"
+  },
+  {
+   "path": "experiments/ccpl_parameter_efficient_v1/evaluation/raw/M0.K1.seed3.reevaluated.json",
+   "bytes": 375571,
+   "sha256": "f540c99684c06935df296e1aa20b1267cf3c19fa94d885d4438f196f39f6fc6e",
+   "reason": "M0 re-evaluation raw outputs / raw eval log - M0 is not a selected variant"
+  },
+  {
+   "path": "experiments/ccpl_parameter_efficient_v1/evaluation/raw/M0.K2.seed1.reevaluated.json",
+   "bytes": 375380,
+   "sha256": "941ff3168ce80caaeb4d7eef755172e3f9dfcf69f9472a57e0eca4a3d6aeb9ca",
+   "reason": "M0 re-evaluation raw outputs / raw eval log - M0 is not a selected variant"
+  },
+  {
+   "path": "experiments/ccpl_parameter_efficient_v1/evaluation/raw/M0.K2.seed2.reevaluated.json",
+   "bytes": 375819,
+   "sha256": "1e880677f543e1cb483b28a6afdca1ef4006756f35179776ec8ffec899331460",
+   "reason": "M0 re-evaluation raw outputs / raw eval log - M0 is not a selected variant"
+  },
+  {
+   "path": "experiments/ccpl_parameter_efficient_v1/evaluation/raw/M0.K2.seed3.reevaluated.json",
+   "bytes": 375564,
+   "sha256": "5c7f4c2e2b407cde10c733a3dc8ee4988ffbfc46b458dc95943b011b6cf02063",
+   "reason": "M0 re-evaluation raw outputs / raw eval log - M0 is not a selected variant"
+  },
+  {
+   "path": "experiments/ccpl_parameter_efficient_v1/evaluation/raw/M0.K4.seed1.reevaluated.json",
+   "bytes": 375551,
+   "sha256": "1d6d00025a6c08fe00a260695af14f2bafeac6b1c31acffa516754c5659c74db",
+   "reason": "M0 re-evaluation raw outputs / raw eval log - M0 is not a selected variant"
+  },
+  {
+   "path": "experiments/ccpl_parameter_efficient_v1/evaluation/raw/M0.K4.seed2.reevaluated.json",
+   "bytes": 375537,
+   "sha256": "e54e9937d5488b8685a6a90b4133db40e93e433622aad54b39ffd2c3a82686ff",
+   "reason": "M0 re-evaluation raw outputs / raw eval log - M0 is not a selected variant"
+  },
+  {
+   "path": "research/dual_teacher_ccpl_v1/teacher_bank.pt",
+   "bytes": 147924,
+   "sha256": "93808ab63f3c2f65b13bb640efd79f741c005e38faa21c9a157160593b314efe",
+   "reason": "feature cache / tensor file from an earlier study (large or binary)"
+  },
+  {
+   "path": "research/dual_teacher_ccpl_v1/TRAIN_TEACHER_CACHE.pt",
+   "bytes": 1638188,
+   "sha256": "f6d0e3dfa3967d04950c3c1622c40f365fc2e4a6ab0d4507b9f1636207e6b211",
+   "reason": "feature cache / tensor file from an earlier study (large or binary)"
+  }
+ ],
+ "excluded_directories": [
+  {
+   "path": "experiments/ccpl_parameter_efficient_v1/runs/",
+   "reason": "per-run train logs and per-step JSONL (large raw logs; gitignored 'runs/'). Key provenance fields are extracted into run_provenance below."
+  },
+  {
+   "path": "experiments/ccpl_knowledge_guided_v1/runs/",
+   "reason": "per-run train logs and per-step JSONL (large raw logs; gitignored 'runs/'). Key provenance fields are extracted into run_provenance below."
+  },
+  {
+   "path": "experiments/ccpl_global_anchored_grounding_v1/runs/",
+   "reason": "per-run train logs and per-step JSONL (large raw logs; gitignored 'runs/'). Key provenance fields are extracted into run_provenance below."
+  },
+  {
+   "path": "experiments/ccpl_class_balanced_learning_v1/runs/",
+   "reason": "per-run train logs and per-step JSONL (large raw logs; gitignored 'runs/'). Key provenance fields are extracted into run_provenance below."
+  },
+  {
+   "path": "experiments/biomedccpl_paper_reproduction_v1/",
+   "reason": "~285 GB reproduction outputs (datasets, checkpoints)"
+  },
+  {
+   "path": "research/dual_teacher_ccpl_v1/ (other than SELECTED_KNOWLEDGE.json, README.md)",
+   "reason": "~6.7 GB earlier study (checkpoints, caches); only the bank source is needed"
+  },
+  {
+   "path": "outputs/btmri_gate5_v1/, outputs/btmri_gate5_multiseed_v1/",
+   "reason": "historical M0 checkpoints and logs (gitignored 'outputs/'); hashes listed in BASELINE_REFERENCE.json"
+  },
+  {
+   "path": "dataset images (F:\\FewShotMedicalVLM\\datasets\\biomedcoop_official\\BTMRI)",
+   "reason": "medical images are never committed; identified by file_sha256 in SPLIT.json and support manifests"
+  }
+ ],
+ "run_provenance": [
+  {
+   "run_id": "BTMRI.K1.seed1.M3",
+   "support_content_sha256": "e4549c48d533fec9dde8d1ea32d6ebf4eccb9e0e4c0e47654b2f90aa072efdfd",
+   "support_path": "F:\\BiomedCCPL\\knowledge\\datasets\\BTMRI\\gate5_v1\\supports\\K1.seed1.json",
+   "initial_adaptable_sha256": "97afa8a115ef326fe3fba92537dd4fca7dc1cc414b2969458bc7bb6ef8b29796",
+   "final_adaptable_sha256": "663146b00e57829436c6ad4dde5116d63a22f0bc1580fa9dbad2a7c715a2d226",
+   "checkpoint_sha256": "59bf9805b9c3fce496b57733f868372bb7a69143d91e289761adb5e613feef1b",
+   "data_stream_sha256": "54882b38cd9b35a71b1511206de7c6a683de01eca697cc59f8f9dab06023a823",
+   "split_content_sha256": "e08dbc2a43d32c0e3760711b8533d9002c61b318c7de09dc1be2f108d2260e78",
+   "resumed_from_epoch": 0,
+   "gpu": "NVIDIA GeForce RTX 5060 Ti",
+   "record": "experiments/ccpl_parameter_efficient_v1/runs/BTMRI.K1.seed1.M3/COMPLETE.json",
+   "checkpoint_file_sha256": "59bf9805b9c3fce496b57733f868372bb7a69143d91e289761adb5e613feef1b",
+   "checkpoint_hash_matches_record": true
+  },
+  {
+   "run_id": "BTMRI.K1.seed2.M3",
+   "support_content_sha256": "f7626191488af077846b43af26b76a63c750e9dbcfb2f21117f103d17a2283bf",
+   "support_path": "F:\\BiomedCCPL\\knowledge\\datasets\\BTMRI\\gate5_multiseed_v1\\supports\\K1.seed2.json",
+   "initial_adaptable_sha256": "04ac5e86fd6cce3d9833aea01c4e2613d93a6f89a29cb410b962145565b95d56",
+   "final_adaptable_sha256": "31b4b4e7e1957a98c16b4fcc195a4f17bce7b4dd0a134e99955798ba111ea68c",
+   "checkpoint_sha256": "7f386d52ba11944463708cd10e653f20a5ec31d5bd0781a5fc97e1b63ac1ef6e",
+   "data_stream_sha256": "0bcb22fb72bcd74399969d826b90fc483675702471ccd0bf9a2d74b9708f3f7f",
+   "split_content_sha256": "e08dbc2a43d32c0e3760711b8533d9002c61b318c7de09dc1be2f108d2260e78",
+   "resumed_from_epoch": 0,
+   "gpu": "NVIDIA GeForce RTX 5060 Ti",
+   "record": "experiments/ccpl_parameter_efficient_v1/runs/BTMRI.K1.seed2.M3/COMPLETE.json",
+   "checkpoint_file_sha256": "7f386d52ba11944463708cd10e653f20a5ec31d5bd0781a5fc97e1b63ac1ef6e",
+   "checkpoint_hash_matches_record": true
+  },
+  {
+   "run_id": "BTMRI.K1.seed3.M3",
+   "support_content_sha256": "1d9a5cf5d5103ff74766a6cb02375b047373d12d673c0b26a1f9292c52c12ab0",
+   "support_path": "F:\\BiomedCCPL\\knowledge\\datasets\\BTMRI\\gate5_multiseed_v1\\supports\\K1.seed3.json",
+   "initial_adaptable_sha256": "9833451d027db3f78454e17429cbfd2954534a07c2aa62b3e0f915b6039b29a1",
+   "final_adaptable_sha256": "239b61a945229934b33a1fc92040a56a39cf63685318bc603670fffa37633aa1",
+   "checkpoint_sha256": "5d32b9fc3beb569bea66e69960c2c81b7bceeb7ba14d45e43ea2b7f2ce580d9d",
+   "data_stream_sha256": "dd816731e342b862bde89c8d9e6275df88eee0e40c69a862ecec6bb4a649c2ec",
+   "split_content_sha256": "e08dbc2a43d32c0e3760711b8533d9002c61b318c7de09dc1be2f108d2260e78",
+   "resumed_from_epoch": 0,
+   "gpu": "NVIDIA GeForce RTX 5060 Ti",
+   "record": "experiments/ccpl_parameter_efficient_v1/runs/BTMRI.K1.seed3.M3/COMPLETE.json",
+   "checkpoint_file_sha256": "5d32b9fc3beb569bea66e69960c2c81b7bceeb7ba14d45e43ea2b7f2ce580d9d",
+   "checkpoint_hash_matches_record": true
+  },
+  {
+   "run_id": "BTMRI.K2.seed1.M3",
+   "support_content_sha256": "1ca0b3a6967a376c1ac75e65118fef15ea5aa7c0d89e8b0a352fca5589330eab",
+   "support_path": "F:\\BiomedCCPL\\knowledge\\datasets\\BTMRI\\gate5_v1\\supports\\K2.seed1.json",
+   "initial_adaptable_sha256": "97afa8a115ef326fe3fba92537dd4fca7dc1cc414b2969458bc7bb6ef8b29796",
+   "final_adaptable_sha256": "51d5cc4facb232d50bb399ee40fc742118c61df2dddca70b3f390e7d857d5b3a",
+   "checkpoint_sha256": "dfc8386f682484e34bccaebdf04539bbb6980ef8153bd36a2c897227da9a8ba4",
+   "data_stream_sha256": "520eff2bb62eff8886a07496560ceefb3b87cfdb1da0a62c41b6257420ffb9bf",
+   "split_content_sha256": "e08dbc2a43d32c0e3760711b8533d9002c61b318c7de09dc1be2f108d2260e78",
+   "resumed_from_epoch": 0,
+   "gpu": "NVIDIA GeForce RTX 5060 Ti",
+   "record": "experiments/ccpl_parameter_efficient_v1/runs/BTMRI.K2.seed1.M3/COMPLETE.json",
+   "checkpoint_file_sha256": "dfc8386f682484e34bccaebdf04539bbb6980ef8153bd36a2c897227da9a8ba4",
+   "checkpoint_hash_matches_record": true
+  },
+  {
+   "run_id": "BTMRI.K2.seed2.M3",
+   "support_content_sha256": "30e9018a0daa7a2134c24246cb511dc0015bb3e13fff61f93e17f04f94559e3b",
+   "support_path": "F:\\BiomedCCPL\\knowledge\\datasets\\BTMRI\\gate5_multiseed_v1\\supports\\K2.seed2.json",
+   "initial_adaptable_sha256": "04ac5e86fd6cce3d9833aea01c4e2613d93a6f89a29cb410b962145565b95d56",
+   "final_adaptable_sha256": "9ab9aa73e72269dc008744ff3df52b626242f0fc8c8518b5ccb157d5ff3293c9",
+   "checkpoint_sha256": "d7e5f44d59cd0d6b4caa230c4abb0a06d66238ce0c298ecbaddda1607bcf2dba",
+   "data_stream_sha256": "aaefc63e6535b9bf7407eaef01512852adda820bb80374eafd51d714ef48428d",
+   "split_content_sha256": "e08dbc2a43d32c0e3760711b8533d9002c61b318c7de09dc1be2f108d2260e78",
+   "resumed_from_epoch": 0,
+   "gpu": "NVIDIA GeForce RTX 5060 Ti",
+   "record": "experiments/ccpl_parameter_efficient_v1/runs/BTMRI.K2.seed2.M3/COMPLETE.json",
+   "checkpoint_file_sha256": "d7e5f44d59cd0d6b4caa230c4abb0a06d66238ce0c298ecbaddda1607bcf2dba",
+   "checkpoint_hash_matches_record": true
+  },
+  {
+   "run_id": "BTMRI.K2.seed3.M3",
+   "support_content_sha256": "0996e626cd9f3f66c49c3cb0ec5ff98e107adf99f5fc0f2d3dcfda559e7038e2",
+   "support_path": "F:\\BiomedCCPL\\knowledge\\datasets\\BTMRI\\gate5_multiseed_v1\\supports\\K2.seed3.json",
+   "initial_adaptable_sha256": "9833451d027db3f78454e17429cbfd2954534a07c2aa62b3e0f915b6039b29a1",
+   "final_adaptable_sha256": "ed617cd986714780b2960adefa823ecfdf64a90af229d6b4fb9985bb11e62516",
+   "checkpoint_sha256": "0f30ba1b00d7cf47441398e1cfdee1b1d1d90bfdd52d351ba9ea9dc7cb690912",
+   "data_stream_sha256": "093d6ad2b948f89f15014ab22b8ce4baca7ac0dfba6712d7396ccabc376b2249",
+   "split_content_sha256": "e08dbc2a43d32c0e3760711b8533d9002c61b318c7de09dc1be2f108d2260e78",
+   "resumed_from_epoch": 0,
+   "gpu": "NVIDIA GeForce RTX 5060 Ti",
+   "record": "experiments/ccpl_parameter_efficient_v1/runs/BTMRI.K2.seed3.M3/COMPLETE.json",
+   "checkpoint_file_sha256": "0f30ba1b00d7cf47441398e1cfdee1b1d1d90bfdd52d351ba9ea9dc7cb690912",
+   "checkpoint_hash_matches_record": true
+  },
+  {
+   "run_id": "BTMRI.K4.seed1.M3",
+   "support_content_sha256": "788fcd8f68ac88f86c32808e1bd2794ca8dc53468cc061c74590d470fac6ee87",
+   "support_path": "F:\\BiomedCCPL\\knowledge\\datasets\\BTMRI\\gate5_v1\\supports\\K4.seed1.json",
+   "initial_adaptable_sha256": "97afa8a115ef326fe3fba92537dd4fca7dc1cc414b2969458bc7bb6ef8b29796",
+   "final_adaptable_sha256": "656520f1aeb4f20833cb66668a03107d50336c6cf461b974ee9195a94d5b2b39",
+   "checkpoint_sha256": "913d8693d6936169b956caa9e161cbcf2913956b316de369af8cb116afb91fbe",
+   "data_stream_sha256": "834dce51684e59d77c43440680150a56d2e1bc0f1975d05a9dbd598bff1db780",
+   "split_content_sha256": "e08dbc2a43d32c0e3760711b8533d9002c61b318c7de09dc1be2f108d2260e78",
+   "resumed_from_epoch": 0,
+   "gpu": "NVIDIA GeForce RTX 5060 Ti",
+   "record": "experiments/ccpl_parameter_efficient_v1/runs/BTMRI.K4.seed1.M3/COMPLETE.json",
+   "checkpoint_file_sha256": "913d8693d6936169b956caa9e161cbcf2913956b316de369af8cb116afb91fbe",
+   "checkpoint_hash_matches_record": true
+  },
+  {
+   "run_id": "BTMRI.K4.seed2.M3",
+   "support_content_sha256": "47dd3c0c531237b7cecd6fab1b3a00932a8fc63e75188770206a9118620e289c",
+   "support_path": "F:\\BiomedCCPL\\knowledge\\datasets\\BTMRI\\gate5_multiseed_v1\\supports\\K4.seed2.json",
+   "initial_adaptable_sha256": "04ac5e86fd6cce3d9833aea01c4e2613d93a6f89a29cb410b962145565b95d56",
+   "final_adaptable_sha256": "dcef0e25ea240589ef7a763575c2136903dafab512fa5a9557be62e54dff5dd2",
+   "checkpoint_sha256": "be336d998e4e1c9d04f26b63083211712bf90d17561a95993b17c05c510aa9db",
+   "data_stream_sha256": "a93ab362d05ee18b631455e39ee728118a910f5b7cd4807735780f69888d82b8",
+   "split_content_sha256": "e08dbc2a43d32c0e3760711b8533d9002c61b318c7de09dc1be2f108d2260e78",
+   "resumed_from_epoch": 0,
+   "gpu": "NVIDIA GeForce RTX 5060 Ti",
+   "record": "experiments/ccpl_parameter_efficient_v1/runs/BTMRI.K4.seed2.M3/COMPLETE.json",
+   "checkpoint_file_sha256": "be336d998e4e1c9d04f26b63083211712bf90d17561a95993b17c05c510aa9db",
+   "checkpoint_hash_matches_record": true
+  },
+  {
+   "run_id": "BTMRI.K4.seed3.M3",
+   "support_content_sha256": "b03c7a4b014749babab7d051a3a68b761dfcfe6c2f2e6571e005ca0605e561e2",
+   "support_path": "F:\\BiomedCCPL\\knowledge\\datasets\\BTMRI\\gate5_multiseed_v1\\supports\\K4.seed3.json",
+   "initial_adaptable_sha256": "9833451d027db3f78454e17429cbfd2954534a07c2aa62b3e0f915b6039b29a1",
+   "final_adaptable_sha256": "5381c72d522286b042ac7f9d107802cf36efdb0eebfef1a44043b047a9b55810",
+   "checkpoint_sha256": "951d5b7ee531dc773e1cc8084f6e3ffc1780e299d886addf18af7067c7a3f826",
+   "data_stream_sha256": "f4018681c956c4d3ea6f4b90c3c30e8b11257fddf53c045da1d7ea59b4e18d5d",
+   "split_content_sha256": "e08dbc2a43d32c0e3760711b8533d9002c61b318c7de09dc1be2f108d2260e78",
+   "resumed_from_epoch": 0,
+   "gpu": "NVIDIA GeForce RTX 5060 Ti",
+   "record": "experiments/ccpl_parameter_efficient_v1/runs/BTMRI.K4.seed3.M3/COMPLETE.json",
+   "checkpoint_file_sha256": "951d5b7ee531dc773e1cc8084f6e3ffc1780e299d886addf18af7067c7a3f826",
+   "checkpoint_hash_matches_record": true
+  },
+  {
+   "run_id": "BTMRI.K8.seed1.M3",
+   "support_content_sha256": "480ed61bff3ffc2f5af83cc5427bb04a81474b4e83cc7a68c43ef058b3c01204",
+   "support_path": "F:\\BiomedCCPL\\knowledge\\datasets\\BTMRI\\gate5_v1\\supports\\K8.seed1.json",
+   "initial_adaptable_sha256": "97afa8a115ef326fe3fba92537dd4fca7dc1cc414b2969458bc7bb6ef8b29796",
+   "final_adaptable_sha256": "1ddacfa4e02f7a0a532da847143846975aae011926519bd4ef36314497a3fd00",
+   "checkpoint_sha256": "fd59ef9df3f4ed1100e6cb3b278ce48777747161e04a5f4945f7d85f7815df56",
+   "data_stream_sha256": "6ec1f87293fa9117e8c80f65808eae5c956a903816df9942373a2642cd482392",
+   "split_content_sha256": "e08dbc2a43d32c0e3760711b8533d9002c61b318c7de09dc1be2f108d2260e78",
+   "resumed_from_epoch": 0,
+   "gpu": "NVIDIA GeForce RTX 5060 Ti",
+   "record": "experiments/ccpl_parameter_efficient_v1/runs/BTMRI.K8.seed1.M3/COMPLETE.json",
+   "checkpoint_file_sha256": "fd59ef9df3f4ed1100e6cb3b278ce48777747161e04a5f4945f7d85f7815df56",
+   "checkpoint_hash_matches_record": true
+  },
+  {
+   "run_id": "BTMRI.K8.seed2.M3",
+   "support_content_sha256": "52188ce2da92555b069e9a7cb7fa1aa97e708de7e8a48b66d468a31d74715ce2",
+   "support_path": "F:\\BiomedCCPL\\experiments\\ccpl_parameter_efficient_v1\\supports\\K8.seed2.json",
+   "initial_adaptable_sha256": "04ac5e86fd6cce3d9833aea01c4e2613d93a6f89a29cb410b962145565b95d56",
+   "final_adaptable_sha256": "05b79187ade10e8062952336ef06bca7804656411101ce3465e1f098664024a7",
+   "checkpoint_sha256": "557c6de6e3986fdfd20e63e3169f27676b0736c864c8b2dd90f593304c67d407",
+   "data_stream_sha256": "52e7a61a9eb6929f2f87641b470a8ec0f6579d4da683be5954e5d194a1672225",
+   "split_content_sha256": "e08dbc2a43d32c0e3760711b8533d9002c61b318c7de09dc1be2f108d2260e78",
+   "resumed_from_epoch": 0,
+   "gpu": "NVIDIA GeForce RTX 5060 Ti",
+   "record": "experiments/ccpl_parameter_efficient_v1/runs/BTMRI.K8.seed2.M3/COMPLETE.json",
+   "checkpoint_file_sha256": "557c6de6e3986fdfd20e63e3169f27676b0736c864c8b2dd90f593304c67d407",
+   "checkpoint_hash_matches_record": true
+  },
+  {
+   "run_id": "BTMRI.K8.seed3.M3",
+   "support_content_sha256": "2d0cae6024d45714f5cc8bcd8f6a6947a41047a6f33895cb467873ef106a6bf4",
+   "support_path": "F:\\BiomedCCPL\\experiments\\ccpl_parameter_efficient_v1\\supports\\K8.seed3.json",
+   "initial_adaptable_sha256": "9833451d027db3f78454e17429cbfd2954534a07c2aa62b3e0f915b6039b29a1",
+   "final_adaptable_sha256": "4e37538e901144c69e823c3bea8748a524c673a01c6393c919d26864cfe0484d",
+   "checkpoint_sha256": "5146b5bd2be7327824a076fb0b9cb20553df28d504a6922b55b5b3a887978b14",
+   "data_stream_sha256": "d4b624324fb35a6af3ce51b68910d7ddcea2029f82f091bd5f9cee6946101c77",
+   "split_content_sha256": "e08dbc2a43d32c0e3760711b8533d9002c61b318c7de09dc1be2f108d2260e78",
+   "resumed_from_epoch": 0,
+   "gpu": "NVIDIA GeForce RTX 5060 Ti",
+   "record": "experiments/ccpl_parameter_efficient_v1/runs/BTMRI.K8.seed3.M3/COMPLETE.json",
+   "checkpoint_file_sha256": "5146b5bd2be7327824a076fb0b9cb20553df28d504a6922b55b5b3a887978b14",
+   "checkpoint_hash_matches_record": true
+  },
+  {
+   "run_id": "BTMRI.K16.seed1.M3",
+   "support_content_sha256": "40f88827b97fe98f3ca28d43a376912d1838fc385cc78c7ed0a2c44afdccdb11",
+   "support_path": "F:\\BiomedCCPL\\knowledge\\datasets\\BTMRI\\gate5_v1\\supports\\K16.seed1.json",
+   "initial_adaptable_sha256": "97afa8a115ef326fe3fba92537dd4fca7dc1cc414b2969458bc7bb6ef8b29796",
+   "final_adaptable_sha256": "571f7840d0491287607f3411d79709a12811456554ef8b4efcc323d9e21dd7c4",
+   "checkpoint_sha256": "03f5ca8245cf068010f2ebd4473cb9ff321cd9798b2c2e2813e1be7b31f12b2f",
+   "data_stream_sha256": "2e5932f48d0a0322e229f4cd205c2fc689ec71930d42979d47999470e7310a21",
+   "split_content_sha256": "e08dbc2a43d32c0e3760711b8533d9002c61b318c7de09dc1be2f108d2260e78",
+   "resumed_from_epoch": 0,
+   "gpu": "NVIDIA GeForce RTX 5060 Ti",
+   "record": "experiments/ccpl_parameter_efficient_v1/runs/BTMRI.K16.seed1.M3/COMPLETE.json",
+   "checkpoint_file_sha256": "03f5ca8245cf068010f2ebd4473cb9ff321cd9798b2c2e2813e1be7b31f12b2f",
+   "checkpoint_hash_matches_record": true
+  },
+  {
+   "run_id": "BTMRI.K16.seed2.M3",
+   "support_content_sha256": "b849450ebda1ebf745661a1789e65939e8b9875aef189b5ba098393a4340c392",
+   "support_path": "F:\\BiomedCCPL\\experiments\\ccpl_parameter_efficient_v1\\supports\\K16.seed2.json",
+   "initial_adaptable_sha256": "04ac5e86fd6cce3d9833aea01c4e2613d93a6f89a29cb410b962145565b95d56",
+   "final_adaptable_sha256": "d82cde20e777d6b210220c243b005a2c33a944b63a85d6184de1ce39171df9bd",
+   "checkpoint_sha256": "066c0bddeb91c1bd3bb3f741126a5029b838a56d7e82857acd8527fbe0ab700e",
+   "data_stream_sha256": "d20aba75aa4ee0159277ae451a60bb529025f8817418c8f74c35a8e96dd02a32",
+   "split_content_sha256": "e08dbc2a43d32c0e3760711b8533d9002c61b318c7de09dc1be2f108d2260e78",
+   "resumed_from_epoch": 0,
+   "gpu": "NVIDIA GeForce RTX 5060 Ti",
+   "record": "experiments/ccpl_parameter_efficient_v1/runs/BTMRI.K16.seed2.M3/COMPLETE.json",
+   "checkpoint_file_sha256": "066c0bddeb91c1bd3bb3f741126a5029b838a56d7e82857acd8527fbe0ab700e",
+   "checkpoint_hash_matches_record": true
+  },
+  {
+   "run_id": "BTMRI.K16.seed3.M3",
+   "support_content_sha256": "784904e48ff9ac62453270c80bb07b195cce0101c86db6b71c4a62b0e419b5d9",
+   "support_path": "F:\\BiomedCCPL\\experiments\\ccpl_parameter_efficient_v1\\supports\\K16.seed3.json",
+   "initial_adaptable_sha256": "9833451d027db3f78454e17429cbfd2954534a07c2aa62b3e0f915b6039b29a1",
+   "final_adaptable_sha256": "791ab781542a6780b357ed41290a8dbc2264ff6aa139af7191508f6f071483cd",
+   "checkpoint_sha256": "1086575cacd9b4f6ac492b226462e3252a642a4cb09f0e4941b8082d60db8dcf",
+   "data_stream_sha256": "517ad93ea97d5b3e0d33c530c043d391dabe391cfeb8b16de34b09d008c4771a",
+   "split_content_sha256": "e08dbc2a43d32c0e3760711b8533d9002c61b318c7de09dc1be2f108d2260e78",
+   "resumed_from_epoch": 0,
+   "gpu": "NVIDIA GeForce RTX 5060 Ti",
+   "record": "experiments/ccpl_parameter_efficient_v1/runs/BTMRI.K16.seed3.M3/COMPLETE.json",
+   "checkpoint_file_sha256": "1086575cacd9b4f6ac492b226462e3252a642a4cb09f0e4941b8082d60db8dcf",
+   "checkpoint_hash_matches_record": true
+  },
+  {
+   "run_id": "BTMRI.K1.seed1.M5",
+   "support_content_sha256": "e4549c48d533fec9dde8d1ea32d6ebf4eccb9e0e4c0e47654b2f90aa072efdfd",
+   "support_path": "F:\\BiomedCCPL\\knowledge\\datasets\\BTMRI\\gate5_v1\\supports\\K1.seed1.json",
+   "initial_adaptable_sha256": "97afa8a115ef326fe3fba92537dd4fca7dc1cc414b2969458bc7bb6ef8b29796",
+   "final_adaptable_sha256": "05f892f6903c331a6a2a58511f5048d295d40a353afad1953cd6b3fe44c53801",
+   "checkpoint_sha256": "f5110380dcfa43029be0c154ff5221be512d678d08bff89983699a51472ddbda",
+   "data_stream_sha256": "54882b38cd9b35a71b1511206de7c6a683de01eca697cc59f8f9dab06023a823",
+   "split_content_sha256": "e08dbc2a43d32c0e3760711b8533d9002c61b318c7de09dc1be2f108d2260e78",
+   "resumed_from_epoch": 0,
+   "gpu": "NVIDIA GeForce RTX 5060 Ti",
+   "record": "experiments/ccpl_knowledge_guided_v1/runs/BTMRI.K1.seed1.M5/COMPLETE.json",
+   "checkpoint_file_sha256": "f5110380dcfa43029be0c154ff5221be512d678d08bff89983699a51472ddbda",
+   "checkpoint_hash_matches_record": true
+  },
+  {
+   "run_id": "BTMRI.K1.seed2.M5",
+   "support_content_sha256": "f7626191488af077846b43af26b76a63c750e9dbcfb2f21117f103d17a2283bf",
+   "support_path": "F:\\BiomedCCPL\\knowledge\\datasets\\BTMRI\\gate5_multiseed_v1\\supports\\K1.seed2.json",
+   "initial_adaptable_sha256": "04ac5e86fd6cce3d9833aea01c4e2613d93a6f89a29cb410b962145565b95d56",
+   "final_adaptable_sha256": "654a483c96d73f95ff879f01cf6bc625a8d8ef74bc54c1ee8c5767d1db903d10",
+   "checkpoint_sha256": "da1750ad7d9a488eb1aab1dc5a03e32a429c7bf93930a11a79b86e385cf5d69e",
+   "data_stream_sha256": "0bcb22fb72bcd74399969d826b90fc483675702471ccd0bf9a2d74b9708f3f7f",
+   "split_content_sha256": "e08dbc2a43d32c0e3760711b8533d9002c61b318c7de09dc1be2f108d2260e78",
+   "resumed_from_epoch": 0,
+   "gpu": "NVIDIA GeForce RTX 5060 Ti",
+   "record": "experiments/ccpl_knowledge_guided_v1/runs/BTMRI.K1.seed2.M5/COMPLETE.json",
+   "checkpoint_file_sha256": "da1750ad7d9a488eb1aab1dc5a03e32a429c7bf93930a11a79b86e385cf5d69e",
+   "checkpoint_hash_matches_record": true
+  },
+  {
+   "run_id": "BTMRI.K1.seed3.M5",
+   "support_content_sha256": "1d9a5cf5d5103ff74766a6cb02375b047373d12d673c0b26a1f9292c52c12ab0",
+   "support_path": "F:\\BiomedCCPL\\knowledge\\datasets\\BTMRI\\gate5_multiseed_v1\\supports\\K1.seed3.json",
+   "initial_adaptable_sha256": "9833451d027db3f78454e17429cbfd2954534a07c2aa62b3e0f915b6039b29a1",
+   "final_adaptable_sha256": "4db7f43bc4731ff16347f4e052ea6a362a975d837bb7eba52d38c36a476f8cc1",
+   "checkpoint_sha256": "7f9ac55ace11563639038584d9dfac18ccd51c1e34a1a1883fb7e0e5e94f5b93",
+   "data_stream_sha256": "dd816731e342b862bde89c8d9e6275df88eee0e40c69a862ecec6bb4a649c2ec",
+   "split_content_sha256": "e08dbc2a43d32c0e3760711b8533d9002c61b318c7de09dc1be2f108d2260e78",
+   "resumed_from_epoch": 0,
+   "gpu": "NVIDIA GeForce RTX 5060 Ti",
+   "record": "experiments/ccpl_knowledge_guided_v1/runs/BTMRI.K1.seed3.M5/COMPLETE.json",
+   "checkpoint_file_sha256": "7f9ac55ace11563639038584d9dfac18ccd51c1e34a1a1883fb7e0e5e94f5b93",
+   "checkpoint_hash_matches_record": true
+  },
+  {
+   "run_id": "BTMRI.K2.seed1.M5",
+   "support_content_sha256": "1ca0b3a6967a376c1ac75e65118fef15ea5aa7c0d89e8b0a352fca5589330eab",
+   "support_path": "F:\\BiomedCCPL\\knowledge\\datasets\\BTMRI\\gate5_v1\\supports\\K2.seed1.json",
+   "initial_adaptable_sha256": "97afa8a115ef326fe3fba92537dd4fca7dc1cc414b2969458bc7bb6ef8b29796",
+   "final_adaptable_sha256": "cd0425a25d3286cfd1fa13f0137698469b64a0c88cfefadc55d34683e8368ea9",
+   "checkpoint_sha256": "477969f0d40dd933abba6de9ee85e7d09f60f658d3e0487339871ce8e04f31e0",
+   "data_stream_sha256": "520eff2bb62eff8886a07496560ceefb3b87cfdb1da0a62c41b6257420ffb9bf",
+   "split_content_sha256": "e08dbc2a43d32c0e3760711b8533d9002c61b318c7de09dc1be2f108d2260e78",
+   "resumed_from_epoch": 0,
+   "gpu": "NVIDIA GeForce RTX 5060 Ti",
+   "record": "experiments/ccpl_knowledge_guided_v1/runs/BTMRI.K2.seed1.M5/COMPLETE.json",
+   "checkpoint_file_sha256": "477969f0d40dd933abba6de9ee85e7d09f60f658d3e0487339871ce8e04f31e0",
+   "checkpoint_hash_matches_record": true
+  },
+  {
+   "run_id": "BTMRI.K2.seed2.M5",
+   "support_content_sha256": "30e9018a0daa7a2134c24246cb511dc0015bb3e13fff61f93e17f04f94559e3b",
+   "support_path": "F:\\BiomedCCPL\\knowledge\\datasets\\BTMRI\\gate5_multiseed_v1\\supports\\K2.seed2.json",
+   "initial_adaptable_sha256": "04ac5e86fd6cce3d9833aea01c4e2613d93a6f89a29cb410b962145565b95d56",
+   "final_adaptable_sha256": "cb7079948d0b8ae79c06a86811296ea05f64462039be384aecd2cf33d2c9bdee",
+   "checkpoint_sha256": "0d67fb18f61e4f26993b987ddee4186f87061a8a2d13aa8cc8ea62f5bc5d824a",
+   "data_stream_sha256": "aaefc63e6535b9bf7407eaef01512852adda820bb80374eafd51d714ef48428d",
+   "split_content_sha256": "e08dbc2a43d32c0e3760711b8533d9002c61b318c7de09dc1be2f108d2260e78",
+   "resumed_from_epoch": 0,
+   "gpu": "NVIDIA GeForce RTX 5060 Ti",
+   "record": "experiments/ccpl_knowledge_guided_v1/runs/BTMRI.K2.seed2.M5/COMPLETE.json",
+   "checkpoint_file_sha256": "0d67fb18f61e4f26993b987ddee4186f87061a8a2d13aa8cc8ea62f5bc5d824a",
+   "checkpoint_hash_matches_record": true
+  },
+  {
+   "run_id": "BTMRI.K2.seed3.M5",
+   "support_content_sha256": "0996e626cd9f3f66c49c3cb0ec5ff98e107adf99f5fc0f2d3dcfda559e7038e2",
+   "support_path": "F:\\BiomedCCPL\\knowledge\\datasets\\BTMRI\\gate5_multiseed_v1\\supports\\K2.seed3.json",
+   "initial_adaptable_sha256": "9833451d027db3f78454e17429cbfd2954534a07c2aa62b3e0f915b6039b29a1",
+   "final_adaptable_sha256": "621c38e0a2fb86ed0579eccaa24246349e3ffc428d50b50fa228dde9d660ecac",
+   "checkpoint_sha256": "1aefe190b4850bcef5e34c66714821ba9b38bafec41ef6c4005f6806a0556ba1",
+   "data_stream_sha256": "093d6ad2b948f89f15014ab22b8ce4baca7ac0dfba6712d7396ccabc376b2249",
+   "split_content_sha256": "e08dbc2a43d32c0e3760711b8533d9002c61b318c7de09dc1be2f108d2260e78",
+   "resumed_from_epoch": 0,
+   "gpu": "NVIDIA GeForce RTX 5060 Ti",
+   "record": "experiments/ccpl_knowledge_guided_v1/runs/BTMRI.K2.seed3.M5/COMPLETE.json",
+   "checkpoint_file_sha256": "1aefe190b4850bcef5e34c66714821ba9b38bafec41ef6c4005f6806a0556ba1",
+   "checkpoint_hash_matches_record": true
+  },
+  {
+   "run_id": "BTMRI.K4.seed1.M5",
+   "support_content_sha256": "788fcd8f68ac88f86c32808e1bd2794ca8dc53468cc061c74590d470fac6ee87",
+   "support_path": "F:\\BiomedCCPL\\knowledge\\datasets\\BTMRI\\gate5_v1\\supports\\K4.seed1.json",
+   "initial_adaptable_sha256": "97afa8a115ef326fe3fba92537dd4fca7dc1cc414b2969458bc7bb6ef8b29796",
+   "final_adaptable_sha256": "217c26b7c72b01fb534a2e9ada9c610e50be89585c4deb2d9ef71a2310396541",
+   "checkpoint_sha256": "009af3f8edc0f9235c604109a50319f5d76976214300316ede5675c885645139",
+   "data_stream_sha256": "834dce51684e59d77c43440680150a56d2e1bc0f1975d05a9dbd598bff1db780",
+   "split_content_sha256": "e08dbc2a43d32c0e3760711b8533d9002c61b318c7de09dc1be2f108d2260e78",
+   "resumed_from_epoch": 0,
+   "gpu": "NVIDIA GeForce RTX 5060 Ti",
+   "record": "experiments/ccpl_knowledge_guided_v1/runs/BTMRI.K4.seed1.M5/COMPLETE.json",
+   "checkpoint_file_sha256": "009af3f8edc0f9235c604109a50319f5d76976214300316ede5675c885645139",
+   "checkpoint_hash_matches_record": true
+  },
+  {
+   "run_id": "BTMRI.K4.seed2.M5",
+   "support_content_sha256": "47dd3c0c531237b7cecd6fab1b3a00932a8fc63e75188770206a9118620e289c",
+   "support_path": "F:\\BiomedCCPL\\knowledge\\datasets\\BTMRI\\gate5_multiseed_v1\\supports\\K4.seed2.json",
+   "initial_adaptable_sha256": "04ac5e86fd6cce3d9833aea01c4e2613d93a6f89a29cb410b962145565b95d56",
+   "final_adaptable_sha256": "ae1aed92ab699abdbf29ca196f13d8ca393b395bf8fda50c2bfdaf782124f348",
+   "checkpoint_sha256": "b6811c51393ddd50d9e5398c9c2c298028f27a15b36eeeabd339b8496a5cd505",
+   "data_stream_sha256": "a93ab362d05ee18b631455e39ee728118a910f5b7cd4807735780f69888d82b8",
+   "split_content_sha256": "e08dbc2a43d32c0e3760711b8533d9002c61b318c7de09dc1be2f108d2260e78",
+   "resumed_from_epoch": 0,
+   "gpu": "NVIDIA GeForce RTX 5060 Ti",
+   "record": "experiments/ccpl_knowledge_guided_v1/runs/BTMRI.K4.seed2.M5/COMPLETE.json",
+   "checkpoint_file_sha256": "b6811c51393ddd50d9e5398c9c2c298028f27a15b36eeeabd339b8496a5cd505",
+   "checkpoint_hash_matches_record": true
+  },
+  {
+   "run_id": "BTMRI.K4.seed3.M5",
+   "support_content_sha256": "b03c7a4b014749babab7d051a3a68b761dfcfe6c2f2e6571e005ca0605e561e2",
+   "support_path": "F:\\BiomedCCPL\\knowledge\\datasets\\BTMRI\\gate5_multiseed_v1\\supports\\K4.seed3.json",
+   "initial_adaptable_sha256": "9833451d027db3f78454e17429cbfd2954534a07c2aa62b3e0f915b6039b29a1",
+   "final_adaptable_sha256": "e2c4e3e099f41a424c56642d0c02dca76f1b3f05f82a59a1d2e295012db1868e",
+   "checkpoint_sha256": "022f43912cae7823b5a43459e306a814da07b6fb14f74b33878e1c433ab3fb71",
+   "data_stream_sha256": "f4018681c956c4d3ea6f4b90c3c30e8b11257fddf53c045da1d7ea59b4e18d5d",
+   "split_content_sha256": "e08dbc2a43d32c0e3760711b8533d9002c61b318c7de09dc1be2f108d2260e78",
+   "resumed_from_epoch": 0,
+   "gpu": "NVIDIA GeForce RTX 5060 Ti",
+   "record": "experiments/ccpl_knowledge_guided_v1/runs/BTMRI.K4.seed3.M5/COMPLETE.json",
+   "checkpoint_file_sha256": "022f43912cae7823b5a43459e306a814da07b6fb14f74b33878e1c433ab3fb71",
+   "checkpoint_hash_matches_record": true
+  },
+  {
+   "run_id": "BTMRI.K8.seed1.M5",
+   "support_content_sha256": "480ed61bff3ffc2f5af83cc5427bb04a81474b4e83cc7a68c43ef058b3c01204",
+   "support_path": "F:\\BiomedCCPL\\knowledge\\datasets\\BTMRI\\gate5_v1\\supports\\K8.seed1.json",
+   "initial_adaptable_sha256": "97afa8a115ef326fe3fba92537dd4fca7dc1cc414b2969458bc7bb6ef8b29796",
+   "final_adaptable_sha256": "a4a2266326e56f60c100f3c1a36bb8ed5515fa318f3f346c6c61a7a49c0ca061",
+   "checkpoint_sha256": "ee992f4847a7b7c4b707040f79e78f9604a01352bb319579e4d78127ac0cfbb2",
+   "data_stream_sha256": "6ec1f87293fa9117e8c80f65808eae5c956a903816df9942373a2642cd482392",
+   "split_content_sha256": "e08dbc2a43d32c0e3760711b8533d9002c61b318c7de09dc1be2f108d2260e78",
+   "resumed_from_epoch": 0,
+   "gpu": "NVIDIA GeForce RTX 5060 Ti",
+   "record": "experiments/ccpl_knowledge_guided_v1/runs/BTMRI.K8.seed1.M5/COMPLETE.json",
+   "checkpoint_file_sha256": "ee992f4847a7b7c4b707040f79e78f9604a01352bb319579e4d78127ac0cfbb2",
+   "checkpoint_hash_matches_record": true
+  },
+  {
+   "run_id": "BTMRI.K8.seed2.M5",
+   "support_content_sha256": "52188ce2da92555b069e9a7cb7fa1aa97e708de7e8a48b66d468a31d74715ce2",
+   "support_path": "F:\\BiomedCCPL\\experiments\\ccpl_parameter_efficient_v1\\supports\\K8.seed2.json",
+   "initial_adaptable_sha256": "04ac5e86fd6cce3d9833aea01c4e2613d93a6f89a29cb410b962145565b95d56",
+   "final_adaptable_sha256": "fcea86537301cf96f649f3c94731389f53e6bc3ce001c33488b74ad9fe292c32",
+   "checkpoint_sha256": "f2ce3c6ba34bd84871e051dd8f9745c690115db84de02b382994b0aa6b657e02",
+   "data_stream_sha256": "52e7a61a9eb6929f2f87641b470a8ec0f6579d4da683be5954e5d194a1672225",
+   "split_content_sha256": "e08dbc2a43d32c0e3760711b8533d9002c61b318c7de09dc1be2f108d2260e78",
+   "resumed_from_epoch": 0,
+   "gpu": "NVIDIA GeForce RTX 5060 Ti",
+   "record": "experiments/ccpl_knowledge_guided_v1/runs/BTMRI.K8.seed2.M5/COMPLETE.json",
+   "checkpoint_file_sha256": "f2ce3c6ba34bd84871e051dd8f9745c690115db84de02b382994b0aa6b657e02",
+   "checkpoint_hash_matches_record": true
+  },
+  {
+   "run_id": "BTMRI.K8.seed3.M5",
+   "support_content_sha256": "2d0cae6024d45714f5cc8bcd8f6a6947a41047a6f33895cb467873ef106a6bf4",
+   "support_path": "F:\\BiomedCCPL\\experiments\\ccpl_parameter_efficient_v1\\supports\\K8.seed3.json",
+   "initial_adaptable_sha256": "9833451d027db3f78454e17429cbfd2954534a07c2aa62b3e0f915b6039b29a1",
+   "final_adaptable_sha256": "31ffdc32978629da9fe37d1d64bd5bd052679af24060196f576fdbaddf753d03",
+   "checkpoint_sha256": "cfe0a73e581033be2bfd9f421ee43a7bb5c1072d5a5e360036d5c70aae86b46b",
+   "data_stream_sha256": "d4b624324fb35a6af3ce51b68910d7ddcea2029f82f091bd5f9cee6946101c77",
+   "split_content_sha256": "e08dbc2a43d32c0e3760711b8533d9002c61b318c7de09dc1be2f108d2260e78",
+   "resumed_from_epoch": 0,
+   "gpu": "NVIDIA GeForce RTX 5060 Ti",
+   "record": "experiments/ccpl_knowledge_guided_v1/runs/BTMRI.K8.seed3.M5/COMPLETE.json",
+   "checkpoint_file_sha256": "cfe0a73e581033be2bfd9f421ee43a7bb5c1072d5a5e360036d5c70aae86b46b",
+   "checkpoint_hash_matches_record": true
+  },
+  {
+   "run_id": "BTMRI.K16.seed1.M5",
+   "support_content_sha256": "40f88827b97fe98f3ca28d43a376912d1838fc385cc78c7ed0a2c44afdccdb11",
+   "support_path": "F:\\BiomedCCPL\\knowledge\\datasets\\BTMRI\\gate5_v1\\supports\\K16.seed1.json",
+   "initial_adaptable_sha256": "97afa8a115ef326fe3fba92537dd4fca7dc1cc414b2969458bc7bb6ef8b29796",
+   "final_adaptable_sha256": "cb28e9ee5477ed65aa6e8d4a0ac3795b34a4f6c9db8cdaf7b7bea7797ddf4d18",
+   "checkpoint_sha256": "0800e283bbc1164fd215fabff5414e291ad709621da542314f1598c15777f15d",
+   "data_stream_sha256": "2e5932f48d0a0322e229f4cd205c2fc689ec71930d42979d47999470e7310a21",
+   "split_content_sha256": "e08dbc2a43d32c0e3760711b8533d9002c61b318c7de09dc1be2f108d2260e78",
+   "resumed_from_epoch": 0,
+   "gpu": "NVIDIA GeForce RTX 5060 Ti",
+   "record": "experiments/ccpl_knowledge_guided_v1/runs/BTMRI.K16.seed1.M5/COMPLETE.json",
+   "checkpoint_file_sha256": "0800e283bbc1164fd215fabff5414e291ad709621da542314f1598c15777f15d",
+   "checkpoint_hash_matches_record": true
+  },
+  {
+   "run_id": "BTMRI.K16.seed2.M5",
+   "support_content_sha256": "b849450ebda1ebf745661a1789e65939e8b9875aef189b5ba098393a4340c392",
+   "support_path": "F:\\BiomedCCPL\\experiments\\ccpl_parameter_efficient_v1\\supports\\K16.seed2.json",
+   "initial_adaptable_sha256": "04ac5e86fd6cce3d9833aea01c4e2613d93a6f89a29cb410b962145565b95d56",
+   "final_adaptable_sha256": "9ed5ef52f34cd35aa48d3bc4f2ab43d21ff6ae41af94110489850235b616f1b1",
+   "checkpoint_sha256": "261ea94c05c0282f2618b4665f77f59524bd8becd4877d372d94c3f4842fa00f",
+   "data_stream_sha256": "d20aba75aa4ee0159277ae451a60bb529025f8817418c8f74c35a8e96dd02a32",
+   "split_content_sha256": "e08dbc2a43d32c0e3760711b8533d9002c61b318c7de09dc1be2f108d2260e78",
+   "resumed_from_epoch": 0,
+   "gpu": "NVIDIA GeForce RTX 5060 Ti",
+   "record": "experiments/ccpl_knowledge_guided_v1/runs/BTMRI.K16.seed2.M5/COMPLETE.json",
+   "checkpoint_file_sha256": "261ea94c05c0282f2618b4665f77f59524bd8becd4877d372d94c3f4842fa00f",
+   "checkpoint_hash_matches_record": true
+  },
+  {
+   "run_id": "BTMRI.K16.seed3.M5",
+   "support_content_sha256": "784904e48ff9ac62453270c80bb07b195cce0101c86db6b71c4a62b0e419b5d9",
+   "support_path": "F:\\BiomedCCPL\\experiments\\ccpl_parameter_efficient_v1\\supports\\K16.seed3.json",
+   "initial_adaptable_sha256": "9833451d027db3f78454e17429cbfd2954534a07c2aa62b3e0f915b6039b29a1",
+   "final_adaptable_sha256": "d4957d96248ac1f2d08a76f16961c15d8799c774a7722ee9ef482604b7a85a1c",
+   "checkpoint_sha256": "997297f9673b55b31d0c768f8c5a55d092e87d5b6001a8ae8d068f3a4536f0c4",
+   "data_stream_sha256": "517ad93ea97d5b3e0d33c530c043d391dabe391cfeb8b16de34b09d008c4771a",
+   "split_content_sha256": "e08dbc2a43d32c0e3760711b8533d9002c61b318c7de09dc1be2f108d2260e78",
+   "resumed_from_epoch": 0,
+   "gpu": "NVIDIA GeForce RTX 5060 Ti",
+   "record": "experiments/ccpl_knowledge_guided_v1/runs/BTMRI.K16.seed3.M5/COMPLETE.json",
+   "checkpoint_file_sha256": "997297f9673b55b31d0c768f8c5a55d092e87d5b6001a8ae8d068f3a4536f0c4",
+   "checkpoint_hash_matches_record": true
+  },
+  {
+   "run_id": "BTMRI.K1.seed1.M8",
+   "support_content_sha256": "e4549c48d533fec9dde8d1ea32d6ebf4eccb9e0e4c0e47654b2f90aa072efdfd",
+   "support_path": "F:\\BiomedCCPL\\knowledge\\datasets\\BTMRI\\gate5_v1\\supports\\K1.seed1.json",
+   "initial_adaptable_sha256": "97afa8a115ef326fe3fba92537dd4fca7dc1cc414b2969458bc7bb6ef8b29796",
+   "final_adaptable_sha256": "2cb696e8ba910987bafc98e41f5d34e29f14b043a85e2729529f2b51743aab27",
+   "checkpoint_sha256": "7d9a20cbd97ef8ddcf02fe096679409f55b4f7d9005fe6cc877c8b0192f89b20",
+   "data_stream_sha256": "54882b38cd9b35a71b1511206de7c6a683de01eca697cc59f8f9dab06023a823",
+   "split_content_sha256": "e08dbc2a43d32c0e3760711b8533d9002c61b318c7de09dc1be2f108d2260e78",
+   "resumed_from_epoch": 0,
+   "gpu": "NVIDIA GeForce RTX 5060 Ti",
+   "record": "experiments/ccpl_global_anchored_grounding_v1/runs/BTMRI.K1.seed1.M8/COMPLETE.json",
+   "checkpoint_file_sha256": "7d9a20cbd97ef8ddcf02fe096679409f55b4f7d9005fe6cc877c8b0192f89b20",
+   "checkpoint_hash_matches_record": true
+  },
+  {
+   "run_id": "BTMRI.K1.seed2.M8",
+   "support_content_sha256": "f7626191488af077846b43af26b76a63c750e9dbcfb2f21117f103d17a2283bf",
+   "support_path": "F:\\BiomedCCPL\\knowledge\\datasets\\BTMRI\\gate5_multiseed_v1\\supports\\K1.seed2.json",
+   "initial_adaptable_sha256": "04ac5e86fd6cce3d9833aea01c4e2613d93a6f89a29cb410b962145565b95d56",
+   "final_adaptable_sha256": "be3742793b2078887346f4dc9fca6ca87dded790b7df2216207e54cc7f55f506",
+   "checkpoint_sha256": "090962beeb1fff9a477f981ba0f0554867efab43f9ab4797c879893704a18a0f",
+   "data_stream_sha256": "0bcb22fb72bcd74399969d826b90fc483675702471ccd0bf9a2d74b9708f3f7f",
+   "split_content_sha256": "e08dbc2a43d32c0e3760711b8533d9002c61b318c7de09dc1be2f108d2260e78",
+   "resumed_from_epoch": 0,
+   "gpu": "NVIDIA GeForce RTX 5060 Ti",
+   "record": "experiments/ccpl_global_anchored_grounding_v1/runs/BTMRI.K1.seed2.M8/COMPLETE.json",
+   "checkpoint_file_sha256": "090962beeb1fff9a477f981ba0f0554867efab43f9ab4797c879893704a18a0f",
+   "checkpoint_hash_matches_record": true
+  },
+  {
+   "run_id": "BTMRI.K1.seed3.M8",
+   "support_content_sha256": "1d9a5cf5d5103ff74766a6cb02375b047373d12d673c0b26a1f9292c52c12ab0",
+   "support_path": "F:\\BiomedCCPL\\knowledge\\datasets\\BTMRI\\gate5_multiseed_v1\\supports\\K1.seed3.json",
+   "initial_adaptable_sha256": "9833451d027db3f78454e17429cbfd2954534a07c2aa62b3e0f915b6039b29a1",
+   "final_adaptable_sha256": "0ec42d7c152afe2a2699d930117b06c080d5d763696febdfe895beb83f319416",
+   "checkpoint_sha256": "bbb6f111539ad11adddc98dc4b30b8589acd3a3f7bad3bcc4395d4eb389759bb",
+   "data_stream_sha256": "dd816731e342b862bde89c8d9e6275df88eee0e40c69a862ecec6bb4a649c2ec",
+   "split_content_sha256": "e08dbc2a43d32c0e3760711b8533d9002c61b318c7de09dc1be2f108d2260e78",
+   "resumed_from_epoch": 0,
+   "gpu": "NVIDIA GeForce RTX 5060 Ti",
+   "record": "experiments/ccpl_global_anchored_grounding_v1/runs/BTMRI.K1.seed3.M8/COMPLETE.json",
+   "checkpoint_file_sha256": "bbb6f111539ad11adddc98dc4b30b8589acd3a3f7bad3bcc4395d4eb389759bb",
+   "checkpoint_hash_matches_record": true
+  },
+  {
+   "run_id": "BTMRI.K2.seed1.M8",
+   "support_content_sha256": "1ca0b3a6967a376c1ac75e65118fef15ea5aa7c0d89e8b0a352fca5589330eab",
+   "support_path": "F:\\BiomedCCPL\\knowledge\\datasets\\BTMRI\\gate5_v1\\supports\\K2.seed1.json",
+   "initial_adaptable_sha256": "97afa8a115ef326fe3fba92537dd4fca7dc1cc414b2969458bc7bb6ef8b29796",
+   "final_adaptable_sha256": "02b2a383e4e599e6a02de04d9bc4e745f9d1ac87b777dfca44a3a8b7b7e91b82",
+   "checkpoint_sha256": "295543b2ddf16184d88800a261e2ac26791871c514083e85c64dce861dc94799",
+   "data_stream_sha256": "520eff2bb62eff8886a07496560ceefb3b87cfdb1da0a62c41b6257420ffb9bf",
+   "split_content_sha256": "e08dbc2a43d32c0e3760711b8533d9002c61b318c7de09dc1be2f108d2260e78",
+   "resumed_from_epoch": 0,
+   "gpu": "NVIDIA GeForce RTX 5060 Ti",
+   "record": "experiments/ccpl_global_anchored_grounding_v1/runs/BTMRI.K2.seed1.M8/COMPLETE.json",
+   "checkpoint_file_sha256": "295543b2ddf16184d88800a261e2ac26791871c514083e85c64dce861dc94799",
+   "checkpoint_hash_matches_record": true
+  },
+  {
+   "run_id": "BTMRI.K2.seed2.M8",
+   "support_content_sha256": "30e9018a0daa7a2134c24246cb511dc0015bb3e13fff61f93e17f04f94559e3b",
+   "support_path": "F:\\BiomedCCPL\\knowledge\\datasets\\BTMRI\\gate5_multiseed_v1\\supports\\K2.seed2.json",
+   "initial_adaptable_sha256": "04ac5e86fd6cce3d9833aea01c4e2613d93a6f89a29cb410b962145565b95d56",
+   "final_adaptable_sha256": "27421b61036294775af1382531a9ff78524200fa7a23ea348e50d5899992239e",
+   "checkpoint_sha256": "3378ef86c4b3204e01041b1ece7f4b0244f5bc1c6528ff66b40938378033daf6",
+   "data_stream_sha256": "aaefc63e6535b9bf7407eaef01512852adda820bb80374eafd51d714ef48428d",
+   "split_content_sha256": "e08dbc2a43d32c0e3760711b8533d9002c61b318c7de09dc1be2f108d2260e78",
+   "resumed_from_epoch": 0,
+   "gpu": "NVIDIA GeForce RTX 5060 Ti",
+   "record": "experiments/ccpl_global_anchored_grounding_v1/runs/BTMRI.K2.seed2.M8/COMPLETE.json",
+   "checkpoint_file_sha256": "3378ef86c4b3204e01041b1ece7f4b0244f5bc1c6528ff66b40938378033daf6",
+   "checkpoint_hash_matches_record": true
+  },
+  {
+   "run_id": "BTMRI.K2.seed3.M8",
+   "support_content_sha256": "0996e626cd9f3f66c49c3cb0ec5ff98e107adf99f5fc0f2d3dcfda559e7038e2",
+   "support_path": "F:\\BiomedCCPL\\knowledge\\datasets\\BTMRI\\gate5_multiseed_v1\\supports\\K2.seed3.json",
+   "initial_adaptable_sha256": "9833451d027db3f78454e17429cbfd2954534a07c2aa62b3e0f915b6039b29a1",
+   "final_adaptable_sha256": "4515aeadef92bd4f9d4e8ac9d1cf3cd0b886d4900545317177755aae9edb398a",
+   "checkpoint_sha256": "c74fcb49e03bc31fa7e4207a3c9a70f08f6407afd715853276c2a746af28eb69",
+   "data_stream_sha256": "093d6ad2b948f89f15014ab22b8ce4baca7ac0dfba6712d7396ccabc376b2249",
+   "split_content_sha256": "e08dbc2a43d32c0e3760711b8533d9002c61b318c7de09dc1be2f108d2260e78",
+   "resumed_from_epoch": 0,
+   "gpu": "NVIDIA GeForce RTX 5060 Ti",
+   "record": "experiments/ccpl_global_anchored_grounding_v1/runs/BTMRI.K2.seed3.M8/COMPLETE.json",
+   "checkpoint_file_sha256": "c74fcb49e03bc31fa7e4207a3c9a70f08f6407afd715853276c2a746af28eb69",
+   "checkpoint_hash_matches_record": true
+  },
+  {
+   "run_id": "BTMRI.K4.seed1.M8",
+   "support_content_sha256": "788fcd8f68ac88f86c32808e1bd2794ca8dc53468cc061c74590d470fac6ee87",
+   "support_path": "F:\\BiomedCCPL\\knowledge\\datasets\\BTMRI\\gate5_v1\\supports\\K4.seed1.json",
+   "initial_adaptable_sha256": "97afa8a115ef326fe3fba92537dd4fca7dc1cc414b2969458bc7bb6ef8b29796",
+   "final_adaptable_sha256": "e0e2191afe268046cc30cdd6ee1b612544e5da61f86a2cbce52657fe3fb63685",
+   "checkpoint_sha256": "46e9a6c420d2f7feef51aad4b6d8f45dd4be2ef37db0dda613c5682b0d6e5709",
+   "data_stream_sha256": "834dce51684e59d77c43440680150a56d2e1bc0f1975d05a9dbd598bff1db780",
+   "split_content_sha256": "e08dbc2a43d32c0e3760711b8533d9002c61b318c7de09dc1be2f108d2260e78",
+   "resumed_from_epoch": 0,
+   "gpu": "NVIDIA GeForce RTX 5060 Ti",
+   "record": "experiments/ccpl_global_anchored_grounding_v1/runs/BTMRI.K4.seed1.M8/COMPLETE.json",
+   "checkpoint_file_sha256": "46e9a6c420d2f7feef51aad4b6d8f45dd4be2ef37db0dda613c5682b0d6e5709",
+   "checkpoint_hash_matches_record": true
+  },
+  {
+   "run_id": "BTMRI.K4.seed2.M8",
+   "support_content_sha256": "47dd3c0c531237b7cecd6fab1b3a00932a8fc63e75188770206a9118620e289c",
+   "support_path": "F:\\BiomedCCPL\\knowledge\\datasets\\BTMRI\\gate5_multiseed_v1\\supports\\K4.seed2.json",
+   "initial_adaptable_sha256": "04ac5e86fd6cce3d9833aea01c4e2613d93a6f89a29cb410b962145565b95d56",
+   "final_adaptable_sha256": "1ff747e490e60e9bd1b5d154b1bf4f0f01c5d09fd4ea6d8cf3b9a1bce1ef6c99",
+   "checkpoint_sha256": "c95cbba70a3b5691550e6766bb4e4f785580fc665556e834c1534fded5ed9db8",
+   "data_stream_sha256": "a93ab362d05ee18b631455e39ee728118a910f5b7cd4807735780f69888d82b8",
+   "split_content_sha256": "e08dbc2a43d32c0e3760711b8533d9002c61b318c7de09dc1be2f108d2260e78",
+   "resumed_from_epoch": 0,
+   "gpu": "NVIDIA GeForce RTX 5060 Ti",
+   "record": "experiments/ccpl_global_anchored_grounding_v1/runs/BTMRI.K4.seed2.M8/COMPLETE.json",
+   "checkpoint_file_sha256": "c95cbba70a3b5691550e6766bb4e4f785580fc665556e834c1534fded5ed9db8",
+   "checkpoint_hash_matches_record": true
+  },
+  {
+   "run_id": "BTMRI.K4.seed3.M8",
+   "support_content_sha256": "b03c7a4b014749babab7d051a3a68b761dfcfe6c2f2e6571e005ca0605e561e2",
+   "support_path": "F:\\BiomedCCPL\\knowledge\\datasets\\BTMRI\\gate5_multiseed_v1\\supports\\K4.seed3.json",
+   "initial_adaptable_sha256": "9833451d027db3f78454e17429cbfd2954534a07c2aa62b3e0f915b6039b29a1",
+   "final_adaptable_sha256": "03c4e95b75de4b3ec3f6962209b96114ae78cf3f5d977df6d5ffb46bf484efed",
+   "checkpoint_sha256": "cdd83a04ce552e67c2575ec66a648c19fa1c23dfddc7ce2ed02e6e3ab5f6fe62",
+   "data_stream_sha256": "f4018681c956c4d3ea6f4b90c3c30e8b11257fddf53c045da1d7ea59b4e18d5d",
+   "split_content_sha256": "e08dbc2a43d32c0e3760711b8533d9002c61b318c7de09dc1be2f108d2260e78",
+   "resumed_from_epoch": 0,
+   "gpu": "NVIDIA GeForce RTX 5060 Ti",
+   "record": "experiments/ccpl_global_anchored_grounding_v1/runs/BTMRI.K4.seed3.M8/COMPLETE.json",
+   "checkpoint_file_sha256": "cdd83a04ce552e67c2575ec66a648c19fa1c23dfddc7ce2ed02e6e3ab5f6fe62",
+   "checkpoint_hash_matches_record": true
+  },
+  {
+   "run_id": "BTMRI.K8.seed1.M8",
+   "support_content_sha256": "480ed61bff3ffc2f5af83cc5427bb04a81474b4e83cc7a68c43ef058b3c01204",
+   "support_path": "F:\\BiomedCCPL\\knowledge\\datasets\\BTMRI\\gate5_v1\\supports\\K8.seed1.json",
+   "initial_adaptable_sha256": "97afa8a115ef326fe3fba92537dd4fca7dc1cc414b2969458bc7bb6ef8b29796",
+   "final_adaptable_sha256": "0754c3c5d03c47aebbdc53af041bb54f7d7995517d0a87722bdb0df0949b7bc0",
+   "checkpoint_sha256": "3243f1eee564ffe6c8b23dabc6d298426b9f89b2ec03baf873895477a9133018",
+   "data_stream_sha256": "6ec1f87293fa9117e8c80f65808eae5c956a903816df9942373a2642cd482392",
+   "split_content_sha256": "e08dbc2a43d32c0e3760711b8533d9002c61b318c7de09dc1be2f108d2260e78",
+   "resumed_from_epoch": 0,
+   "gpu": "NVIDIA GeForce RTX 5060 Ti",
+   "record": "experiments/ccpl_global_anchored_grounding_v1/runs/BTMRI.K8.seed1.M8/COMPLETE.json",
+   "checkpoint_file_sha256": "3243f1eee564ffe6c8b23dabc6d298426b9f89b2ec03baf873895477a9133018",
+   "checkpoint_hash_matches_record": true
+  },
+  {
+   "run_id": "BTMRI.K8.seed2.M8",
+   "support_content_sha256": "52188ce2da92555b069e9a7cb7fa1aa97e708de7e8a48b66d468a31d74715ce2",
+   "support_path": "F:\\BiomedCCPL\\experiments\\ccpl_parameter_efficient_v1\\supports\\K8.seed2.json",
+   "initial_adaptable_sha256": "04ac5e86fd6cce3d9833aea01c4e2613d93a6f89a29cb410b962145565b95d56",
+   "final_adaptable_sha256": "703f64bf31c7bdf5acd90af1760303321698908e6c3581c4d1a82a95bd31d923",
+   "checkpoint_sha256": "ed93cdcf97ba0cb58a2c516d90ab3d2ec9f9e79920d67d69e3f4e5487fd7603b",
+   "data_stream_sha256": "52e7a61a9eb6929f2f87641b470a8ec0f6579d4da683be5954e5d194a1672225",
+   "split_content_sha256": "e08dbc2a43d32c0e3760711b8533d9002c61b318c7de09dc1be2f108d2260e78",
+   "resumed_from_epoch": 0,
+   "gpu": "NVIDIA GeForce RTX 5060 Ti",
+   "record": "experiments/ccpl_global_anchored_grounding_v1/runs/BTMRI.K8.seed2.M8/COMPLETE.json",
+   "checkpoint_file_sha256": "ed93cdcf97ba0cb58a2c516d90ab3d2ec9f9e79920d67d69e3f4e5487fd7603b",
+   "checkpoint_hash_matches_record": true
+  },
+  {
+   "run_id": "BTMRI.K8.seed3.M8",
+   "support_content_sha256": "2d0cae6024d45714f5cc8bcd8f6a6947a41047a6f33895cb467873ef106a6bf4",
+   "support_path": "F:\\BiomedCCPL\\experiments\\ccpl_parameter_efficient_v1\\supports\\K8.seed3.json",
+   "initial_adaptable_sha256": "9833451d027db3f78454e17429cbfd2954534a07c2aa62b3e0f915b6039b29a1",
+   "final_adaptable_sha256": "71349a3f1ea4818bc1b18fd30d01bea3cb1fe6d84bfb8355100785e0a600196e",
+   "checkpoint_sha256": "c00d988f3a9c449b2eb7e9e2c55da09d56a21910bed002b1fb94c80c936819c9",
+   "data_stream_sha256": "d4b624324fb35a6af3ce51b68910d7ddcea2029f82f091bd5f9cee6946101c77",
+   "split_content_sha256": "e08dbc2a43d32c0e3760711b8533d9002c61b318c7de09dc1be2f108d2260e78",
+   "resumed_from_epoch": 0,
+   "gpu": "NVIDIA GeForce RTX 5060 Ti",
+   "record": "experiments/ccpl_global_anchored_grounding_v1/runs/BTMRI.K8.seed3.M8/COMPLETE.json",
+   "checkpoint_file_sha256": "c00d988f3a9c449b2eb7e9e2c55da09d56a21910bed002b1fb94c80c936819c9",
+   "checkpoint_hash_matches_record": true
+  },
+  {
+   "run_id": "BTMRI.K16.seed1.M8",
+   "support_content_sha256": "40f88827b97fe98f3ca28d43a376912d1838fc385cc78c7ed0a2c44afdccdb11",
+   "support_path": "F:\\BiomedCCPL\\knowledge\\datasets\\BTMRI\\gate5_v1\\supports\\K16.seed1.json",
+   "initial_adaptable_sha256": "97afa8a115ef326fe3fba92537dd4fca7dc1cc414b2969458bc7bb6ef8b29796",
+   "final_adaptable_sha256": "67c8088ca870b1f95bae4d49024f0c7e7f1dce04cfc580965b7eb9457f188451",
+   "checkpoint_sha256": "f48484b30d0b158bd2fc0beab213de077f0497c070bda77475e80d3d03fffe40",
+   "data_stream_sha256": "2e5932f48d0a0322e229f4cd205c2fc689ec71930d42979d47999470e7310a21",
+   "split_content_sha256": "e08dbc2a43d32c0e3760711b8533d9002c61b318c7de09dc1be2f108d2260e78",
+   "resumed_from_epoch": 0,
+   "gpu": "NVIDIA GeForce RTX 5060 Ti",
+   "record": "experiments/ccpl_global_anchored_grounding_v1/runs/BTMRI.K16.seed1.M8/COMPLETE.json",
+   "checkpoint_file_sha256": "f48484b30d0b158bd2fc0beab213de077f0497c070bda77475e80d3d03fffe40",
+   "checkpoint_hash_matches_record": true
+  },
+  {
+   "run_id": "BTMRI.K16.seed2.M8",
+   "support_content_sha256": "b849450ebda1ebf745661a1789e65939e8b9875aef189b5ba098393a4340c392",
+   "support_path": "F:\\BiomedCCPL\\experiments\\ccpl_parameter_efficient_v1\\supports\\K16.seed2.json",
+   "initial_adaptable_sha256": "04ac5e86fd6cce3d9833aea01c4e2613d93a6f89a29cb410b962145565b95d56",
+   "final_adaptable_sha256": "3b9eba94fc713148d6494b7f7e67d91db87f7a2cea58b70fd35db291fd48661f",
+   "checkpoint_sha256": "71f52743f5579da25f5050324a2b948ece3a65fb371c2c00979a4814579ad911",
+   "data_stream_sha256": "d20aba75aa4ee0159277ae451a60bb529025f8817418c8f74c35a8e96dd02a32",
+   "split_content_sha256": "e08dbc2a43d32c0e3760711b8533d9002c61b318c7de09dc1be2f108d2260e78",
+   "resumed_from_epoch": 0,
+   "gpu": "NVIDIA GeForce RTX 5060 Ti",
+   "record": "experiments/ccpl_global_anchored_grounding_v1/runs/BTMRI.K16.seed2.M8/COMPLETE.json",
+   "checkpoint_file_sha256": "71f52743f5579da25f5050324a2b948ece3a65fb371c2c00979a4814579ad911",
+   "checkpoint_hash_matches_record": true
+  },
+  {
+   "run_id": "BTMRI.K16.seed3.M8",
+   "support_content_sha256": "784904e48ff9ac62453270c80bb07b195cce0101c86db6b71c4a62b0e419b5d9",
+   "support_path": "F:\\BiomedCCPL\\experiments\\ccpl_parameter_efficient_v1\\supports\\K16.seed3.json",
+   "initial_adaptable_sha256": "9833451d027db3f78454e17429cbfd2954534a07c2aa62b3e0f915b6039b29a1",
+   "final_adaptable_sha256": "e8ec69c4adff0b44a533956de2fd909f5ec920b1beae28fe298177da4a870d41",
+   "checkpoint_sha256": "677954c4ddc28e1eb3d13c3f13136c4950bb9387502b1b75dd5fb0432bf87104",
+   "data_stream_sha256": "517ad93ea97d5b3e0d33c530c043d391dabe391cfeb8b16de34b09d008c4771a",
+   "split_content_sha256": "e08dbc2a43d32c0e3760711b8533d9002c61b318c7de09dc1be2f108d2260e78",
+   "resumed_from_epoch": 0,
+   "gpu": "NVIDIA GeForce RTX 5060 Ti",
+   "record": "experiments/ccpl_global_anchored_grounding_v1/runs/BTMRI.K16.seed3.M8/COMPLETE.json",
+   "checkpoint_file_sha256": "677954c4ddc28e1eb3d13c3f13136c4950bb9387502b1b75dd5fb0432bf87104",
+   "checkpoint_hash_matches_record": true
+  },
+  {
+   "run_id": "BTMRI.K1.seed1.M9",
+   "support_content_sha256": "e4549c48d533fec9dde8d1ea32d6ebf4eccb9e0e4c0e47654b2f90aa072efdfd",
+   "support_path": "F:\\BiomedCCPL\\knowledge\\datasets\\BTMRI\\gate5_v1\\supports\\K1.seed1.json",
+   "initial_adaptable_sha256": "97afa8a115ef326fe3fba92537dd4fca7dc1cc414b2969458bc7bb6ef8b29796",
+   "final_adaptable_sha256": "5e15f626578e8bff5b3aef1de79efde89425c0cf8fa51625d0f4d046a115a4c3",
+   "checkpoint_sha256": "723bbdb18900e67a971167ae8b5b0074ab5d04ca994dd0f766cd14c53c82edd9",
+   "data_stream_sha256": "59eae4377b567fef154f4d669fb3dcda8c29d8440875287907c61e601014ac36",
+   "split_content_sha256": "e08dbc2a43d32c0e3760711b8533d9002c61b318c7de09dc1be2f108d2260e78",
+   "resumed_from_epoch": 0,
+   "gpu": "NVIDIA GeForce RTX 5060 Ti",
+   "record": "experiments/ccpl_class_balanced_learning_v1/runs/BTMRI.K1.seed1.M9/COMPLETE.json",
+   "checkpoint_file_sha256": "723bbdb18900e67a971167ae8b5b0074ab5d04ca994dd0f766cd14c53c82edd9",
+   "checkpoint_hash_matches_record": true
+  },
+  {
+   "run_id": "BTMRI.K1.seed2.M9",
+   "support_content_sha256": "f7626191488af077846b43af26b76a63c750e9dbcfb2f21117f103d17a2283bf",
+   "support_path": "F:\\BiomedCCPL\\knowledge\\datasets\\BTMRI\\gate5_multiseed_v1\\supports\\K1.seed2.json",
+   "initial_adaptable_sha256": "04ac5e86fd6cce3d9833aea01c4e2613d93a6f89a29cb410b962145565b95d56",
+   "final_adaptable_sha256": "eccb09f24d13b849554014cb9c7eb1fe1d931d8d5ad0c9ae3d2827a3bb5ef591",
+   "checkpoint_sha256": "59ddde15be23191a54e6bba2b64e5f65619f65afa0dc732dfaee1c25101e9403",
+   "data_stream_sha256": "5b8f1fedb36e5d00e87fd2216c4321d33513ef9bca621f8519d331577d28c79a",
+   "split_content_sha256": "e08dbc2a43d32c0e3760711b8533d9002c61b318c7de09dc1be2f108d2260e78",
+   "resumed_from_epoch": 0,
+   "gpu": "NVIDIA GeForce RTX 5060 Ti",
+   "record": "experiments/ccpl_class_balanced_learning_v1/runs/BTMRI.K1.seed2.M9/COMPLETE.json",
+   "checkpoint_file_sha256": "59ddde15be23191a54e6bba2b64e5f65619f65afa0dc732dfaee1c25101e9403",
+   "checkpoint_hash_matches_record": true
+  },
+  {
+   "run_id": "BTMRI.K1.seed3.M9",
+   "support_content_sha256": "1d9a5cf5d5103ff74766a6cb02375b047373d12d673c0b26a1f9292c52c12ab0",
+   "support_path": "F:\\BiomedCCPL\\knowledge\\datasets\\BTMRI\\gate5_multiseed_v1\\supports\\K1.seed3.json",
+   "initial_adaptable_sha256": "9833451d027db3f78454e17429cbfd2954534a07c2aa62b3e0f915b6039b29a1",
+   "final_adaptable_sha256": "4af188d2842f6858276c972e234dd44bb978dda77d04ea766aa03fa4ccdee224",
+   "checkpoint_sha256": "f8bbc970c9fe310f9ea3cda4f3d32e8bc92d7e7f00885e6e5df2adfd2c5f89ac",
+   "data_stream_sha256": "5ca5d34e9c14d91de177fdb85da854b36e6d4bd1f24b1528ecb2f0ee53b9cd64",
+   "split_content_sha256": "e08dbc2a43d32c0e3760711b8533d9002c61b318c7de09dc1be2f108d2260e78",
+   "resumed_from_epoch": 0,
+   "gpu": "NVIDIA GeForce RTX 5060 Ti",
+   "record": "experiments/ccpl_class_balanced_learning_v1/runs/BTMRI.K1.seed3.M9/COMPLETE.json",
+   "checkpoint_file_sha256": "f8bbc970c9fe310f9ea3cda4f3d32e8bc92d7e7f00885e6e5df2adfd2c5f89ac",
+   "checkpoint_hash_matches_record": true
+  },
+  {
+   "run_id": "BTMRI.K2.seed1.M9",
+   "support_content_sha256": "1ca0b3a6967a376c1ac75e65118fef15ea5aa7c0d89e8b0a352fca5589330eab",
+   "support_path": "F:\\BiomedCCPL\\knowledge\\datasets\\BTMRI\\gate5_v1\\supports\\K2.seed1.json",
+   "initial_adaptable_sha256": "97afa8a115ef326fe3fba92537dd4fca7dc1cc414b2969458bc7bb6ef8b29796",
+   "final_adaptable_sha256": "e81b5681e1d88fd1e7b2d137fbb3ede96eb563ba65a20b1550f6e4ab2d64ceb9",
+   "checkpoint_sha256": "afcf4287508f1e716a6465bca4aa2922ee230978811bee00f6f42f9b273c2644",
+   "data_stream_sha256": "d8fe47fc85185c16eac970fe9fb6747b7e883ed72d8f6233988ff9cd17f977f0",
+   "split_content_sha256": "e08dbc2a43d32c0e3760711b8533d9002c61b318c7de09dc1be2f108d2260e78",
+   "resumed_from_epoch": 0,
+   "gpu": "NVIDIA GeForce RTX 5060 Ti",
+   "record": "experiments/ccpl_class_balanced_learning_v1/runs/BTMRI.K2.seed1.M9/COMPLETE.json",
+   "checkpoint_file_sha256": "afcf4287508f1e716a6465bca4aa2922ee230978811bee00f6f42f9b273c2644",
+   "checkpoint_hash_matches_record": true
+  },
+  {
+   "run_id": "BTMRI.K2.seed2.M9",
+   "support_content_sha256": "30e9018a0daa7a2134c24246cb511dc0015bb3e13fff61f93e17f04f94559e3b",
+   "support_path": "F:\\BiomedCCPL\\knowledge\\datasets\\BTMRI\\gate5_multiseed_v1\\supports\\K2.seed2.json",
+   "initial_adaptable_sha256": "04ac5e86fd6cce3d9833aea01c4e2613d93a6f89a29cb410b962145565b95d56",
+   "final_adaptable_sha256": "f4469f6334482716b26a617b0e6c7879f75ba2c8feca0ae79752a7d0ee3472d3",
+   "checkpoint_sha256": "a29442ea3a49f7e875d5ac4441fb40052a21bdb75af9685a9d73e380031a63b0",
+   "data_stream_sha256": "03315bd3ab648f6fe56be1e39cf7aac8ef4d28fad32d985be00329aa308e05c5",
+   "split_content_sha256": "e08dbc2a43d32c0e3760711b8533d9002c61b318c7de09dc1be2f108d2260e78",
+   "resumed_from_epoch": 25,
+   "gpu": "NVIDIA GeForce RTX 5060 Ti",
+   "record": "experiments/ccpl_class_balanced_learning_v1/runs/BTMRI.K2.seed2.M9/COMPLETE.json",
+   "checkpoint_file_sha256": "a29442ea3a49f7e875d5ac4441fb40052a21bdb75af9685a9d73e380031a63b0",
+   "checkpoint_hash_matches_record": true
+  },
+  {
+   "run_id": "BTMRI.K2.seed3.M9",
+   "support_content_sha256": "0996e626cd9f3f66c49c3cb0ec5ff98e107adf99f5fc0f2d3dcfda559e7038e2",
+   "support_path": "F:\\BiomedCCPL\\knowledge\\datasets\\BTMRI\\gate5_multiseed_v1\\supports\\K2.seed3.json",
+   "initial_adaptable_sha256": "9833451d027db3f78454e17429cbfd2954534a07c2aa62b3e0f915b6039b29a1",
+   "final_adaptable_sha256": "110d5f9147a57f5535932cc24ec272891b373ad6c707a93d67f7be5ec9228f02",
+   "checkpoint_sha256": "de5472bc85a05f40eee4936fd578ca126776033eb5db37440a90530f943734e8",
+   "data_stream_sha256": "798597e27bdc8baca14354ec54ae894dcc3999625161c529a4162639a401d477",
+   "split_content_sha256": "e08dbc2a43d32c0e3760711b8533d9002c61b318c7de09dc1be2f108d2260e78",
+   "resumed_from_epoch": 0,
+   "gpu": "NVIDIA GeForce RTX 5060 Ti",
+   "record": "experiments/ccpl_class_balanced_learning_v1/runs/BTMRI.K2.seed3.M9/COMPLETE.json",
+   "checkpoint_file_sha256": "de5472bc85a05f40eee4936fd578ca126776033eb5db37440a90530f943734e8",
+   "checkpoint_hash_matches_record": true
+  },
+  {
+   "run_id": "BTMRI.K4.seed1.M9",
+   "support_content_sha256": "788fcd8f68ac88f86c32808e1bd2794ca8dc53468cc061c74590d470fac6ee87",
+   "support_path": "F:\\BiomedCCPL\\knowledge\\datasets\\BTMRI\\gate5_v1\\supports\\K4.seed1.json",
+   "initial_adaptable_sha256": "97afa8a115ef326fe3fba92537dd4fca7dc1cc414b2969458bc7bb6ef8b29796",
+   "final_adaptable_sha256": "38a6f92d4d4475136f69c6c0d0ba2dd29cbad326579c5caed221ee9bbf354231",
+   "checkpoint_sha256": "3794159839cb0e87664bd13429e3b098506d7d4f67d545924682b514eeb52e36",
+   "data_stream_sha256": "b50fa0d1189289e433dc6cfd83967e7347836633bbd94bd0a38c06f585f50bdd",
+   "split_content_sha256": "e08dbc2a43d32c0e3760711b8533d9002c61b318c7de09dc1be2f108d2260e78",
+   "resumed_from_epoch": 0,
+   "gpu": "NVIDIA GeForce RTX 5060 Ti",
+   "record": "experiments/ccpl_class_balanced_learning_v1/runs/BTMRI.K4.seed1.M9/COMPLETE.json",
+   "checkpoint_file_sha256": "3794159839cb0e87664bd13429e3b098506d7d4f67d545924682b514eeb52e36",
+   "checkpoint_hash_matches_record": true
+  },
+  {
+   "run_id": "BTMRI.K4.seed2.M9",
+   "support_content_sha256": "47dd3c0c531237b7cecd6fab1b3a00932a8fc63e75188770206a9118620e289c",
+   "support_path": "F:\\BiomedCCPL\\knowledge\\datasets\\BTMRI\\gate5_multiseed_v1\\supports\\K4.seed2.json",
+   "initial_adaptable_sha256": "04ac5e86fd6cce3d9833aea01c4e2613d93a6f89a29cb410b962145565b95d56",
+   "final_adaptable_sha256": "ba2a01b76bd45e9fb0aa26fc3ad24515d5252e4958c005a68040a8052825db2a",
+   "checkpoint_sha256": "22dc37ed9fd0cffb2b305970af6a8b63eb22a206081a89274771736d938fc1e6",
+   "data_stream_sha256": "15acc5b9a75169829dcac14887d916b17abd57df51a9555eb47d279ef438e50f",
+   "split_content_sha256": "e08dbc2a43d32c0e3760711b8533d9002c61b318c7de09dc1be2f108d2260e78",
+   "resumed_from_epoch": 0,
+   "gpu": "NVIDIA GeForce RTX 5060 Ti",
+   "record": "experiments/ccpl_class_balanced_learning_v1/runs/BTMRI.K4.seed2.M9/COMPLETE.json",
+   "checkpoint_file_sha256": "22dc37ed9fd0cffb2b305970af6a8b63eb22a206081a89274771736d938fc1e6",
+   "checkpoint_hash_matches_record": true
+  },
+  {
+   "run_id": "BTMRI.K4.seed3.M9",
+   "support_content_sha256": "b03c7a4b014749babab7d051a3a68b761dfcfe6c2f2e6571e005ca0605e561e2",
+   "support_path": "F:\\BiomedCCPL\\knowledge\\datasets\\BTMRI\\gate5_multiseed_v1\\supports\\K4.seed3.json",
+   "initial_adaptable_sha256": "9833451d027db3f78454e17429cbfd2954534a07c2aa62b3e0f915b6039b29a1",
+   "final_adaptable_sha256": "dae07e8c8a292903bfcecd534fa50761ce571d0e5c5aaf4e520cdbe6ae2b3940",
+   "checkpoint_sha256": "8dfb78030e88dc6178e06ec955801d9c829341f7f10a5e4dad3a1b11b3f4bb65",
+   "data_stream_sha256": "bf2ad6519f6aaf9d4eedbb425f75da85f7c5f37bf8776a413abb8b05bb4524ae",
+   "split_content_sha256": "e08dbc2a43d32c0e3760711b8533d9002c61b318c7de09dc1be2f108d2260e78",
+   "resumed_from_epoch": 0,
+   "gpu": "NVIDIA GeForce RTX 5060 Ti",
+   "record": "experiments/ccpl_class_balanced_learning_v1/runs/BTMRI.K4.seed3.M9/COMPLETE.json",
+   "checkpoint_file_sha256": "8dfb78030e88dc6178e06ec955801d9c829341f7f10a5e4dad3a1b11b3f4bb65",
+   "checkpoint_hash_matches_record": true
+  },
+  {
+   "run_id": "BTMRI.K8.seed1.M9",
+   "support_content_sha256": "480ed61bff3ffc2f5af83cc5427bb04a81474b4e83cc7a68c43ef058b3c01204",
+   "support_path": "F:\\BiomedCCPL\\knowledge\\datasets\\BTMRI\\gate5_v1\\supports\\K8.seed1.json",
+   "initial_adaptable_sha256": "97afa8a115ef326fe3fba92537dd4fca7dc1cc414b2969458bc7bb6ef8b29796",
+   "final_adaptable_sha256": "e10bf45647efdf5942e50a60a2088ff560fca1235ad04d4541c9f43b253c274f",
+   "checkpoint_sha256": "aa4acd145016a557bd5034b466cc80f3ee671eb8db1046c8e26758c9fbf42be9",
+   "data_stream_sha256": "5066483bdec953f60371480d643a2ef5b7baaa1742d8829a52355e7f7832442c",
+   "split_content_sha256": "e08dbc2a43d32c0e3760711b8533d9002c61b318c7de09dc1be2f108d2260e78",
+   "resumed_from_epoch": 0,
+   "gpu": "NVIDIA GeForce RTX 5060 Ti",
+   "record": "experiments/ccpl_class_balanced_learning_v1/runs/BTMRI.K8.seed1.M9/COMPLETE.json",
+   "checkpoint_file_sha256": "aa4acd145016a557bd5034b466cc80f3ee671eb8db1046c8e26758c9fbf42be9",
+   "checkpoint_hash_matches_record": true
+  },
+  {
+   "run_id": "BTMRI.K8.seed2.M9",
+   "support_content_sha256": "52188ce2da92555b069e9a7cb7fa1aa97e708de7e8a48b66d468a31d74715ce2",
+   "support_path": "F:\\BiomedCCPL\\experiments\\ccpl_parameter_efficient_v1\\supports\\K8.seed2.json",
+   "initial_adaptable_sha256": "04ac5e86fd6cce3d9833aea01c4e2613d93a6f89a29cb410b962145565b95d56",
+   "final_adaptable_sha256": "b4342860653a3dad394cfb4545fb9315a49f6af4af85de2bbe37dff241bf3a58",
+   "checkpoint_sha256": "79109e8756cef7806760f154ad4a00707c01bb1627a8f9e15c9a4540dec52dc1",
+   "data_stream_sha256": "4940fd26c3142071e9833c307b106b71fa45a92b358271f8fb502dedde7309a9",
+   "split_content_sha256": "e08dbc2a43d32c0e3760711b8533d9002c61b318c7de09dc1be2f108d2260e78",
+   "resumed_from_epoch": 0,
+   "gpu": "NVIDIA GeForce RTX 5060 Ti",
+   "record": "experiments/ccpl_class_balanced_learning_v1/runs/BTMRI.K8.seed2.M9/COMPLETE.json",
+   "checkpoint_file_sha256": "79109e8756cef7806760f154ad4a00707c01bb1627a8f9e15c9a4540dec52dc1",
+   "checkpoint_hash_matches_record": true
+  },
+  {
+   "run_id": "BTMRI.K8.seed3.M9",
+   "support_content_sha256": "2d0cae6024d45714f5cc8bcd8f6a6947a41047a6f33895cb467873ef106a6bf4",
+   "support_path": "F:\\BiomedCCPL\\experiments\\ccpl_parameter_efficient_v1\\supports\\K8.seed3.json",
+   "initial_adaptable_sha256": "9833451d027db3f78454e17429cbfd2954534a07c2aa62b3e0f915b6039b29a1",
+   "final_adaptable_sha256": "29148214003316f7b9142903fe57b3354a79c4662bfe6bef9a7fd0e1c6a7fc76",
+   "checkpoint_sha256": "d30ee40e3a34461847dd20c7599b8a3c65d34aebbf5ae7c0a55c9fad912f3fb5",
+   "data_stream_sha256": "71feb8c90d5cf071e0de166d83f413fbeb375e275a0d3a121c04e6c464b11592",
+   "split_content_sha256": "e08dbc2a43d32c0e3760711b8533d9002c61b318c7de09dc1be2f108d2260e78",
+   "resumed_from_epoch": 0,
+   "gpu": "NVIDIA GeForce RTX 5060 Ti",
+   "record": "experiments/ccpl_class_balanced_learning_v1/runs/BTMRI.K8.seed3.M9/COMPLETE.json",
+   "checkpoint_file_sha256": "d30ee40e3a34461847dd20c7599b8a3c65d34aebbf5ae7c0a55c9fad912f3fb5",
+   "checkpoint_hash_matches_record": true
+  },
+  {
+   "run_id": "BTMRI.K16.seed1.M9",
+   "support_content_sha256": "40f88827b97fe98f3ca28d43a376912d1838fc385cc78c7ed0a2c44afdccdb11",
+   "support_path": "F:\\BiomedCCPL\\knowledge\\datasets\\BTMRI\\gate5_v1\\supports\\K16.seed1.json",
+   "initial_adaptable_sha256": "97afa8a115ef326fe3fba92537dd4fca7dc1cc414b2969458bc7bb6ef8b29796",
+   "final_adaptable_sha256": "8074b9180877f0d5885c5b87479f3f585b3f3843646758554093d6a278d97b27",
+   "checkpoint_sha256": "a7a11555134758300d2cee3ec85bda105c5be1bca5f4c2c544fb1539d708587d",
+   "data_stream_sha256": "7fcbccbf6665a5c02f19d4b4d8fb02f9dfb80133ec8515046b2ba74c0632c439",
+   "split_content_sha256": "e08dbc2a43d32c0e3760711b8533d9002c61b318c7de09dc1be2f108d2260e78",
+   "resumed_from_epoch": 0,
+   "gpu": "NVIDIA GeForce RTX 5060 Ti",
+   "record": "experiments/ccpl_class_balanced_learning_v1/runs/BTMRI.K16.seed1.M9/COMPLETE.json",
+   "checkpoint_file_sha256": "a7a11555134758300d2cee3ec85bda105c5be1bca5f4c2c544fb1539d708587d",
+   "checkpoint_hash_matches_record": true
+  },
+  {
+   "run_id": "BTMRI.K16.seed2.M9",
+   "support_content_sha256": "b849450ebda1ebf745661a1789e65939e8b9875aef189b5ba098393a4340c392",
+   "support_path": "F:\\BiomedCCPL\\experiments\\ccpl_parameter_efficient_v1\\supports\\K16.seed2.json",
+   "initial_adaptable_sha256": "04ac5e86fd6cce3d9833aea01c4e2613d93a6f89a29cb410b962145565b95d56",
+   "final_adaptable_sha256": "d0fa992ce83ebdecb28663dec0247d2d7b8e12c661a0572a916cdcdcb07a1450",
+   "checkpoint_sha256": "6ee71ed893c97d4a84a903d4c61269d9d529a7d327f849c659ab18aad28eddc5",
+   "data_stream_sha256": "ef664a38cbf3a0517dfbd57dd2e06417b089b55a866a222d2fc7fa0642b6fa80",
+   "split_content_sha256": "e08dbc2a43d32c0e3760711b8533d9002c61b318c7de09dc1be2f108d2260e78",
+   "resumed_from_epoch": 0,
+   "gpu": "NVIDIA GeForce RTX 5060 Ti",
+   "record": "experiments/ccpl_class_balanced_learning_v1/runs/BTMRI.K16.seed2.M9/COMPLETE.json",
+   "checkpoint_file_sha256": "6ee71ed893c97d4a84a903d4c61269d9d529a7d327f849c659ab18aad28eddc5",
+   "checkpoint_hash_matches_record": true
+  },
+  {
+   "run_id": "BTMRI.K16.seed3.M9",
+   "support_content_sha256": "784904e48ff9ac62453270c80bb07b195cce0101c86db6b71c4a62b0e419b5d9",
+   "support_path": "F:\\BiomedCCPL\\experiments\\ccpl_parameter_efficient_v1\\supports\\K16.seed3.json",
+   "initial_adaptable_sha256": "9833451d027db3f78454e17429cbfd2954534a07c2aa62b3e0f915b6039b29a1",
+   "final_adaptable_sha256": "0d00382ce2b9bdff718d05e85bb70fe1a5006b0cc02ea47feb9a7025184fd0ab",
+   "checkpoint_sha256": "c18d0482f6fcf4a517f275addd6687bb044019dbac156ddff19e0d1466e97f6f",
+   "data_stream_sha256": "4cd6100fb08029ed6e0685e87de015680fac2dfeb6848de03d52c7a970d9f013",
+   "split_content_sha256": "e08dbc2a43d32c0e3760711b8533d9002c61b318c7de09dc1be2f108d2260e78",
+   "resumed_from_epoch": 0,
+   "gpu": "NVIDIA GeForce RTX 5060 Ti",
+   "record": "experiments/ccpl_class_balanced_learning_v1/runs/BTMRI.K16.seed3.M9/COMPLETE.json",
+   "checkpoint_file_sha256": "c18d0482f6fcf4a517f275addd6687bb044019dbac156ddff19e0d1466e97f6f",
+   "checkpoint_hash_matches_record": true
+  }
+ ],
+ "notes": [
+  "Prediction JSONs contain dataset-relative image paths (e.g. 'glioma_tumor/image01.jpg'), file SHA-256, labels and logits only; no patient identifiers exist in the dataset metadata. They also contain the local absolute checkpoint path (machine path, no credentials).",
+  "Modified tracked files trainers/biomedccpl.py, train.py and datasets/biomedical.py are committed in their working-tree state because the archived experiment code imports them; trainers/biomedccpl.py equals the SHA-256 recorded in the M3 EXPERIMENT_MANIFEST.json."
+ ]
+}

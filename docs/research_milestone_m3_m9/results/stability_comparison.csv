@@ -1,0 +1,11 @@
+model,n_runs,mean_accuracy,mean_macro_f1,mean_balanced_accuracy,avg_per_K_sd_accuracy,n_K_with_sd,avg_per_K_sd_macro_f1,avg_per_K_sd_balanced_accuracy,worst_run,worst_run_accuracy,dK1_K2,dK2_K4,dK4_K8,dK8_K16,monotone_accuracy,milestone_role
+M0,11,69.41,67.1,68.6,2.41,3,3.91,2.34,BTMRI.K1.seed1.M0,61.57,8.05,-1.96,8.83,1.99,False,history only
+M1,15,66.07,63.81,65.64,7.0,5,8.58,6.63,BTMRI.K4.seed2.M1,28.75,7.78,-13.11,19.44,7.35,False,history only
+M2,15,68.92,67.25,68.2,6.7,5,8.12,6.75,BTMRI.K4.seed3.M2,51.81,4.46,-3.44,16.73,-1.87,False,history only
+M3,15,72.36,71.55,71.76,3.61,5,3.44,3.65,BTMRI.K1.seed3.M3,57.87,6.57,-1.24,10.97,5.67,False,selected
+M4,15,69.71,68.3,69.1,5.45,5,4.89,5.21,BTMRI.K1.seed3.M4,38.25,17.24,-0.03,7.2,8.5,False,history only
+M5,15,72.07,69.6,71.21,4.2,5,4.17,4.07,BTMRI.K1.seed2.M5,54.61,5.33,-1.72,12.99,3.71,False,selected
+M6,15,70.07,68.39,69.36,6.93,5,7.65,6.77,BTMRI.K1.seed2.M6,50.99,7.35,-4.28,9.73,10.52,False,history only
+M7,15,70.11,68.83,69.41,4.58,5,5.18,4.48,BTMRI.K1.seed1.M7,57.32,8.32,1.99,3.8,10.79,True,history only
+M8,15,71.51,69.57,70.63,3.03,5,4.21,3.2,BTMRI.K2.seed3.M8,60.22,4.31,3.59,7.53,4.67,True,selected
+M9,15,71.63,69.66,70.66,5.27,5,6.39,5.46,BTMRI.K1.seed3.M9,60.22,5.09,5.12,4.16,3.04,True,selected
