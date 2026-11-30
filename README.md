@@ -26,6 +26,12 @@ On 11 datasets across 9 biomedical imaging modalities, BiomedCCPL achieves an av
 
 Results are averaged over the datasets and three random seeds as described in the paper.
 
+## Research consolidation (M1–M17)
+
+Our follow-up research on parameter-efficient grounding, evidence utilization and classifier readouts is
+summarized in [docs/research_consolidation/](docs/research_consolidation/README.md): architecture and results,
+established findings, research decisions, and a handover for future work.
+
 ## Repository structure
 
 ```text
